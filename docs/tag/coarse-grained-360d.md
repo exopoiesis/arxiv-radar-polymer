@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>coarse-grained — 360d</h1>
-  <span class="paper-count">186 papers</span>
+  <span class="paper-count">183 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <strong>360d</strong> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1112,23 +1112,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07772.html">Universal bounds on entropy production from fluctuating coarse-grained trajectories</a></div><div class="paper-tags"><a href="soft-matter-360d.html">soft-matter</a></div></td>
 <td>Udo Seifert</td>
 <td><a href="http://arxiv.org/abs/2512.07772">2512.07772</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.13689.html">Purely quantum memory in closed systems observed via imperfect measurements</a></div></td>
-<td>Jorge Tabanera-Bravo et al.</td>
-<td><a href="http://arxiv.org/abs/2506.13689">2506.13689</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.24970.html">ChromRec: Self-Assembly of Nucleosomes Driven by Directional Recognition</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
-<td>Hesam Arabzadeh et al.</td>
-<td><a href="http://arxiv.org/abs/2509.24970">2509.24970</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03380.html">Constraints on Reversing the Thermodynamic Arrow of Time from Black Hole Thermodynamics, Wormholes, and Time-Symmetric Quantum Mechanics</a></div></td>
-<td>Kevin Song et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03380">2512.03380</a></td>
 </tr>
 </tbody></table>
