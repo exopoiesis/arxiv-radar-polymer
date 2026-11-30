@@ -4600,5 +4600,294 @@
    "Property Prediction & QSPR"
   ],
   "updated": "2026-11-25"
+ },
+ "2611.35228": {
+  "abstract": "Nanometre-resolution images acquired with cryogenic electron tomography (cryo-ET) provide unprecedented insights into sub-cellular architecture and the 3D spatial organization of macromolecules in their native environment. Yet, there remains an unmet need for computational pipelines that generalize across experimental conditions and downstream tasks while remaining robust to extremely low signal-to-noise ratios and reconstruction artifacts. We present CryoDINO, a general-purpose foundation model for cryo-ET, pretrained through self-supervised teacher-student distillation on an exceptionally large and diverse corpus of 1,658 tomograms and 425,852 3D patches spanning 37 species and diverse experimental conditions. CryoDINO learns transferable representations that capture biologically meaningful structural information across molecular and cellular scales. Coupling a shared pretrained backbone with task-specific decoders enables both semantic segmentation and particle detection. Across multiple downstream benchmarks, CryoDINO achieved the strongest overall performance among the evaluated methods and demonstrated high label efficiency, outperforming supervised baselines trained with substantially more annotations. CryoDINO establishes a scalable and transferable representation backbone for generalizable computational pipelines in structural biology.",
+  "authors": [
+   "Ahmadreza Attarpour",
+   "Sumin Kim",
+   "Tony Xu",
+   "Charles Chen",
+   "Daphne Baron",
+   "Ching-Yuan Yu",
+   "Yeonwoo Seo",
+   "Baidu Li",
+   "Elnaz Khalili Samani",
+   "Mohammad T. Mazhab-Jafari",
+   "Maged Goubran",
+   "Barry Rubin",
+   "Jun Ma",
+   "Bo Wang"
+  ],
+  "categories": [
+   "eess.IV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Ahmadreza Attarpour",
+  "pdf_url": "http://arxiv.org/pdf/2611.35228",
+  "primary_category": "eess.IV",
+  "published": "2026-11-25",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "CryoDINO: A generalizable 3D foundation model for cryo-electron tomography",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-11-25"
+ },
+ "2611.35267": {
+  "abstract": "Accurate numerical modelling of wave propagation in brain magnetic resonance elastography (MRE) requires an appropriate representation of the mechanical interaction between viscoelastic brain tissue and cerebrospinal fluid (CSF). In this work, a monolithic mixed displacement-pressure $u-p$ finite element formulation is developed for time-harmonic wave propagation in coupled viscoelastic solid-fluid domains in the frequency domain. The brain parenchyma is modelled as a linear viscoelastic solid, while the ventricular CSF is represented by an incompressible fluid governed by the unsteady Stokes equations. A residual-based stabilization derived from the Variational Multiscale Method (VMS) is introduced in the fluid subdomain to accommodate computationally efficient equal-order $P_1/P_1$ discretizations. The proposed framework is verified through manufactured-solution benchmarks involving individual solid and fluid problems and a coupled configuration with an embedded fluid inclusion. The results demonstrate convergence and a substantial reduction in computational time compared with the Taylor-Hood $P_2/P_1$ formulation. Subsequently, the framework is applied to an anatomical brain model considering excitation frequencies in the range 15-45 Hz. Comparisons with a simplified model employing uniform traction on the ventricular wall reveal differences in the spatial distribution of tissue displacement and highlight the role of the non-uniform CSF pressure and the kinematic constraints associated with fluid incompressibility. The findings of the present work demonstrate the importance of explicitly taking into account the effect of CSF for the investigation of viscoelastic wave propagation in brain MRE.",
+  "authors": [
+   "Dimitrios C. Rodopoulos",
+   "Felipe Galarce",
+   "Alfonso Caiazzo",
+   "Ingolf Sack",
+   "Vasileios Vavourakis"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "math.NA"
+  ],
+  "comment": "27 pages, 8 figures",
+  "first_author": "Dimitrios C. Rodopoulos",
+  "pdf_url": "http://arxiv.org/pdf/2611.35267",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-11-25",
+  "tags": [
+   "benchmarking",
+   "mechanical-properties"
+  ],
+  "title": "A stabilized finite element formulation for investigating the influence of cerebrospinal fluid on wave propagation in brain MR elastography",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-11-25"
+ },
+ "2611.35525": {
+  "abstract": "Marzo, Nitzan, and Olsen established sharp density criteria for sampling and interpolation in de Branges spaces with doubling phase measures. We show that these criteria remain valid for a family of Hermite Biehler functions with nondoubling phase measures when the sequences lie in regions where phase separation is equivalent to Euclidean separation.",
+  "authors": [
+   " Anjali",
+   "R. K. Srivastava"
+  ],
+  "categories": [
+   "math.CV"
+  ],
+  "comment": "23 pages",
+  "first_author": " Anjali",
+  "pdf_url": "http://arxiv.org/pdf/2611.35525",
+  "primary_category": "math.CV",
+  "published": "2026-11-26",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35661": {
+  "abstract": "Measurements without nanoscale spatial resolution have shown that the structural relaxation of metallic glasses can consist of multiple components, but it remains unclear whether these components coexist locally or appear only after averaging over regions that each relax with one component. Using in situ five-dimensional scanning transmission electron microscopy with a sub-nanometer probe, we measured the local relaxation of the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ near its glass transition temperature and tested at each position whether one or two Kohlrausch-Williams-Watts components are required. At 558 K most positions require two components, so the relaxation within nanometer-scale volumes consists of two distinct processes rather than one process. As the temperature is increased toward the glass transition, the fraction of positions requiring two components decreases, and the local relaxation changes from two-component to one-component. Positions with a higher degree of structural order show a larger contribution from the slow component, which indicates that the two-component relaxation is linked to the local atomic structure.",
+  "authors": [
+   "Katsuaki Nakazawa",
+   "Hidemi Kato",
+   "Tetsu Ichitsubo",
+   "Shinji Kohara",
+   "Kazutaka Mitsuishi",
+   "Koichi Tsuchiya"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.dis-nn",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "9 pages, 6 figures; Supplemental Material (26 pages, 21 figures, 1 table) included",
+  "first_author": "Katsuaki Nakazawa",
+  "pdf_url": "http://arxiv.org/pdf/2611.35661",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-11-26",
+  "tags": [
+   "glass-transition",
+   "tem"
+  ],
+  "title": "Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36158": {
+  "abstract": "Hydrogels are soft, porous materials with the ability to absorb large amounts of water, swelling to many times their original volume. Modelling of hydrogel swelling is typically based on a free energy comprising a `mixing' (or osmotic) term and an elastic term. Here, we show that significant analytical reductions to the model can be made by exploiting the typically very small ratio between the characteristic scales of these osmotic and elastic energies, deriving a reduced set of governing equations which we term the `osmosis-dominated' regime. In the case of small deformation, we show that the osmosis-dominated equations can be reduced to a set of linear partial differential equations (a diffusion equation, a Poisson equation, and a Stokes-like set of equations) between which there is only one-way coupling, meaning they may be solved sequentially using classical techniques. In the nonlinear case, we propose new finite element formulations based on techniques from incompressible hyperelasticity.",
+  "authors": [
+   "Ellen M. Jolley",
+   "Tom D. Montenegro-Johnson"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Ellen M. Jolley",
+  "pdf_url": "http://arxiv.org/pdf/2611.36158",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-11-26",
+  "tags": [
+   "hydrogels"
+  ],
+  "title": "Hydrogel swelling in the osmosis-dominated regime",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36270": {
+  "abstract": "We develop associative colloids to investigate the role of dynamic associations on the physics of jammed suspensions. The particles are soft polymeric microgels functionalized with n-alkyl chains responsible for short-ranged hydrophobic associations when particles come into contact. Above the jamming transition, dynamic interactions are responsible for thermally-activated cage relaxation that controls the linear viscoelasticity, the yielding properties and the flow behavior. Jammed suspensions exhibit high elasticity and double yielding above a characteristic frequency ω0, whereas they behave like repulsive Soft Particle Glasses (SPG) below ω0. This frequency-dependent microscopic dynamic dictates the steady flow behavior. A constant stress plateau associated with shear-banding separates a low shear-rate region where associations increases the stress and a high shear-rate region where associations are fully disrupted and the stress coincides with that in repulsive SPGs. A microscopic model provides a physical interpretation of the shear-banding instability and a universal description of the flow properties in terms of the relaxation time and high frequency modulus. Our results demonstrate that the presence of dynamic attractive interactions strongly alters the viscoelasticity and the flow properties of jammed suspensions providing new routes to tune the rheology of soft jammed suspensions.",
+  "authors": [
+   "Maddalena Mattiello",
+   "Paolo Edera",
+   "Jean-Marc Suau",
+   "Michel Cloitre"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Maddalena Mattiello",
+  "pdf_url": "http://arxiv.org/pdf/2611.36270",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-11-26",
+  "tags": [
+   "mechanical-properties",
+   "rheology"
+  ],
+  "title": "Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36794": {
+  "abstract": "Nonequilibrium assembly of colloids with short-range attractive and long-range repulsive interactions can produce a wide variety of microstructures, but predicting assembly outcomes remains challenging, limiting opportunities to engineer materials with targeted properties. Here, we use Brownian dynamics simulations and experiments to study the formation of colloidal clusters that emerge in quasi-two-dimensional mixtures of large and small nonmagnetic microsphere monolayers immersed in a magnetized ferrofluid. Application of a magnetic field normal to the monolayer allows for dynamic modulation of the competition between attractions and repulsions, and hence the emergent structure and dynamics, in a manner that depends on the microsphere sizes and mixing ratio. To characterize these complex assemblies, we develop and compare complementary structural and topological cluster descriptors: a geometric classifier that resolves local symmetry via identification of crystalline alloy motifs and a force-weighted graph analysis that quantifies Olivier--Ricci curvature. We find that dynamic persistence of clusters depends nonmonotonically on microsphere size ratio, but correlates with the emergence of close-packed large-particle motifs or binary alloy structures in which large-particle cages tightly enclose small microspheres to maximize attractions. We further show that characteristic persistence times strongly anticorrelate with Ollivier-Ricci curvature of force-weighted cluster graphs across the simulated dataset. Clusters dissociate at high magnetic fields, except for in microsphere mixtures with a 2:1 radius ratio, which projects to the magic radius ratio for the stable S1 square phase in the quasi-two-dimensional monolayer.",
+  "authors": [
+   "Chieh-Chih George Yeh",
+   "Jin Gyun Lee",
+   "Paul Bogdan",
+   "Bhuvnesh Bharti",
+   "Thomas M. Truskett"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "54 pages, 26 figures",
+  "first_author": "Chieh-Chih George Yeh",
+  "pdf_url": "http://arxiv.org/pdf/2611.36794",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-11-27",
+  "tags": [],
+  "title": "Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.36845": {
+  "abstract": "We consider a critical superprocess on $\\mathbb R^d$, $d\\ge3$, in a Gaussian environment that is white in time and has spatial covariance $κ(1+|x-y|^2)^{-α/2}$, with $α>2$. Starting from Lebesgue measure, the process persists for $0\\leκ\\leκ_c$, where $κ_c\\in(0,\\infty)$. For $κ>κ_c$, each fixed compact set almost surely carries no mass from some finite time onwards. The last time of positive mass in such a set has an exponential tail bound whose decay rate can be chosen independently of the set. By linearizing the limiting Laplace functional at zero, we show that the limiting law of the superprocess has mean measure $\\mathbb E[Z_\\infty^κ] dx$, where $Z^κ$ is the associated Brownian polymer martingale. For this polymer, the thresholds for strong disorder and strictly negative normalized free energy both equal $κ_c$. Weak disorder holds at $κ_c$, which lies strictly above the second-moment threshold.",
+  "authors": [
+   "Jieliang Hong",
+   "Jie Xiong",
+   "Wen Xu"
+  ],
+  "categories": [
+   "math.PR"
+  ],
+  "comment": null,
+  "first_author": "Jieliang Hong",
+  "pdf_url": "http://arxiv.org/pdf/2611.36845",
+  "primary_category": "math.PR",
+  "published": "2026-11-27",
+  "tags": [],
+  "title": "A phase transition and critical persistence for superprocesses in random environments",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37196": {
+  "abstract": "Multiplicative noise is commonly associated with the problem of stochastic integral interpretation. In general, changing the interpretation introduces an additional deterministic drift into a stochastic differential equation driven by multiplicative noise. The interpretation, stationary distribution and fluctuation-dissipation relation (FDR) must be chosen consistently to describe a physical system. Here, I discuss the construction of noise that is multiplicative, but has the vanishing correction under the change of interpretation. In other words, the noise is multiplicative, but behaves as additive. Yet, it still requires spatially dependent FDR. Three methods to construct such noise are discussed, accompanied by the examples of physical systems where the accordingly constructed noise naturally arise. These include: active Brownian particle, spatially homogeneous correlated diffusion and the diffusion of a `membrane protein' it the suitably designed viscosity landscape. Finally, the methods for restoring the consistency without adjusting the interpretation are discussed.",
+  "authors": [
+   "M. Majka"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "first version submitted to a journal",
+  "first_author": "M. Majka",
+  "pdf_url": "http://arxiv.org/pdf/2611.37196",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-11-27",
+  "tags": [],
+  "title": "Multiplicative noise without the interpretation dilemma: spatially correlated diffusion and diffusion in viscosity landscapes",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37225": {
+  "abstract": "Dynamic video recognition requires efficient extraction of spatiotemporal information from evolving scenes. Conventional CMOS image sensors read out pixels independently, requiring intensive downstream calculations to extract correlations across pixels and frames. Here we exploit the intrinsic physics of a hydrogen bonded water molecule field to couple photoactive pixels and preprocess optical inputs through physical integration before readout. A Green's function formulation of the polarization transfer function (PTF) describes how light-induced responses from different regions are spatially weighted and superposed, with a nonlocal response kernel spanning the photoactive area. In a graphene-hydrogel-silicon chip, a patterned graphene photoactive array produces complementary current-time signals collected through eight peripheral readouts at zero external bias. This readout parallels neural population decoding in brain computer interfaces, where distinct signal patterns across electrodes distinguish different movements. A multiscale temporal neural network decodes these signals to recognize moving light sources, evolving contours and internal patterns, including low contrast actions, ambient light gestures and human actions in dense fog. By harnessing the natural physical integration of the water molecule field, this approach offers a route towards low power, noise tolerant recognition of dynamic scenes.",
+  "authors": [
+   "Kangchen Xiong",
+   "Minhui Yang",
+   "Xiaokai Bai",
+   "Tengfei Wu",
+   "Wanyu Zhang",
+   "Haoxin Wu",
+   "Shisheng Lin"
+  ],
+  "categories": [
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Kangchen Xiong",
+  "pdf_url": "http://arxiv.org/pdf/2611.37225",
+  "primary_category": "physics.app-ph",
+  "published": "2026-11-27",
+  "tags": [
+   "hydrogels"
+  ],
+  "title": "Dynamic Video Recognition from Water Chip",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37252": {
+  "abstract": "Accurate polymer property prediction requires representations that capture both the chemical environments of constituent monomers and the connectivity of polymer chains. Although graph neural networks have been adapted to model stochastic polymer connectivity, incorporating higher-level chemical context while retaining the underlying graph topology remains an important challenge. Here, we introduce an interface-conditioned extension of the weighted directed message passing neural network that enriches atom representations at polymerization interfaces through message regeneration, incorporating contextual information from recurring chemical motifs. We refer to our approach as IC-wD-MPNN and evaluate it on electron affinity (EA) and ionization potential (IP) prediction using the VIPEA dataset, and on glass-transition temperature (Tg) prediction using the PolyMetriX dataset. On VIPEA, the proposed formulation reduces mean RMSE by 36.3% for EA and 40.7% for IP relative to the baseline wD-MPNN on a comparable parameter budget. In contrast, no overall improvement is observed for Tg prediction. Ablation studies show that regenerating interface messages using contextualized atom embeddings already provides substantial gains, while incorporating motif information into these embeddings yields a further improvement. A random-message regeneration control further indicates that these gains depend on selecting messages originating from polymerization interfaces, rather than simply regenerating an equivalent number of messages. These results highlight the potential of localized interface conditioning to enrich polymer representations and improve the prediction of electronic properties.",
+  "authors": [
+   "Varun Ajith",
+   "Rocío Mercado"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Varun Ajith",
+  "pdf_url": "http://arxiv.org/pdf/2611.37252",
+  "primary_category": "cs.LG",
+  "published": "2026-11-27",
+  "tags": [
+   "glass-transition",
+   "gnn",
+   "polymerization"
+  ],
+  "title": "Interface-Conditioned Message Passing for Polymer Property Prediction",
+  "topics": [
+   "Property Prediction & QSPR",
+   "Representation & Foundation Models"
+  ],
+  "updated": "2026-11-27"
  }
 }

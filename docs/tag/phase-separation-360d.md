@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div></td>
+<td> Anjali et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35525">2611.35525</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31964.html">Sounding the Black Box: Online Training of Embedded Neural Networks in Forward-Only Physical Simulators</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
 <td>Ruiqi Shu et al.</td>
@@ -1766,11 +1772,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.18702.html">Wetting and Pattern Formation in Non-Reciprocal Ternary Phase Separation</a></div></td>
 <td>Xiao Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2506.18702">2506.18702</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05048.html">Prediction of Novel Li-AgII-F Compounds using Evolutionary Algorithms</a></div></td>
-<td>Katarzyna Kuder et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05048">2512.05048</a></td>
 </tr>
 </tbody></table>

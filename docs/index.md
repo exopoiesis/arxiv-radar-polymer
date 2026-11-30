@@ -5,15 +5,69 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-11-29._
+_Updated 2026-11-30._
 
-**3910** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3921** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36794.html">Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions</a></div></td>
+<td>Chieh-Chih George Yeh et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36794">2611.36794</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36845.html">A phase transition and critical persistence for superprocesses in random environments</a></div></td>
+<td>Jieliang Hong et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36845">2611.36845</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.37196.html">Multiplicative noise without the interpretation dilemma: spatially correlated diffusion and diffusion in viscosity landscapes</a></div></td>
+<td>M. Majka</td>
+<td><a href="http://arxiv.org/abs/2611.37196">2611.37196</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.37225.html">Dynamic Video Recognition from Water Chip</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
+<td>Kangchen Xiong et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37225">2611.37225</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/polymerization-30d.html">polymerization</a></div></td>
+<td>Varun Ajith et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37252">2611.37252</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td> Anjali et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35525">2611.35525</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35661.html">Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/tem-30d.html">tem</a></div></td>
+<td>Katsuaki Nakazawa et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35661">2611.35661</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36158.html">Hydrogel swelling in the osmosis-dominated regime</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
+<td>Ellen M. Jolley et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36158">2611.36158</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36270.html">Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
+<td>Maddalena Mattiello et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36270">2611.36270</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33557.html">DiffER$^2$: Diffusion Ensembles for Retrosynthesis Prediction with SMILES Adapted Particle Guidance</a></div><div class="paper-tags"><a href="tag/diffusion-model-30d.html">diffusion-model</a></div></td>
@@ -87,6 +141,18 @@ _Updated 2026-11-29._
 <td><a href="http://arxiv.org/abs/2611.34670">2611.34670</a></td>
 </tr>
 <tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35228.html">CryoDINO: A generalizable 3D foundation model for cryo-electron tomography</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Ahmadreza Attarpour et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35228">2611.35228</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35267.html">A stabilized finite element formulation for investigating the influence of cerebrospinal fluid on wave propagation in brain MR elastography</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Dimitrios C. Rodopoulos et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35267">2611.35267</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.31964.html">Sounding the Black Box: Online Training of Embedded Neural Networks in Forward-Only Physical Simulators</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
 <td>Ruiqi Shu et al.</td>
@@ -127,71 +193,5 @@ _Updated 2026-11-29._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32832.html">Snap-Through Symmetry Breaking in Multicellular Aggregates</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Martí Planasdemunt-Hospital et al.</td>
 <td><a href="http://arxiv.org/abs/2611.32832">2611.32832</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32897.html">Discretely self-similar solutions to coupled fluid systems with locally $L^2$ data</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Chen-Chih Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32897">2611.32897</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33007.html">Polar Streams through Active Condensation in Flocks</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Lauritz Hahn et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33007">2611.33007</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33381.html">Magnetically Guided Sequential Multi-Filler Alignment Enables Anisotropic Heat Pathways in Stretchable Composites for Soft Electronics</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Altynay Kaidarova et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33381">2611.33381</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33416.html">Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Jialiang Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33416">2611.33416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33534.html">Moon Radio Interferometer for Science and Exploration (MoonRISE): A Mission Concept for a Low-Frequency Radio Interferometer on the Lunar Farside</a></div><div class="paper-tags"><a href="tag/dielectric-properties-30d.html">dielectric-properties</a></div></td>
-<td>Saptarshi Bandyopadhyay et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33534">2611.33534</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.27846.html">Pseudo-entropy in Thouless Pumps and Majorana Topological Phases</a></div></td>
-<td>Nabaraj Khatri et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27846">2611.27846</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30058.html">Solids activated by multi-body nonreciprocity</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Brady Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30058">2611.30058</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30660.html">Modeling and analysis of a phase-field model for organic solar cells</a></div><div class="paper-tags"><a href="tag/organic-photovoltaics-30d.html">organic-photovoltaics</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Jan-Frederik Pietschmann et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30660">2611.30660</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30794.html">Pulse-to-pulse Power Fluctuations in Ultra-Fast Fiber Amplifiers with Gain-Managed Nonlinearity</a></div><div class="paper-tags"><a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Maksim Kozlov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30794">2611.30794</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30910.html">Statistical mechanics of noisy collisions in active matter: Dyson-Landau theory</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Horst-Holger Boltz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30910">2611.30910</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.31325.html">Condensates and Edge Effects in the Generalised Takayasu Model</a></div></td>
-<td>Angad Singh</td>
-<td><a href="http://arxiv.org/abs/2611.31325">2611.31325</a></td>
 </tr>
 </tbody></table>
