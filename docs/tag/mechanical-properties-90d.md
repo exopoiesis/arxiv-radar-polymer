@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>mechanical-properties — 90d</h1>
-  <span class="paper-count">130 papers</span>
+  <span class="paper-count">127 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <strong>90d</strong> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -776,23 +776,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02696.html">A viscoelastic theory for ultrasound-induced intracellular streaming</a></div></td>
 <td>Niels Gieseler et al.</td>
 <td><a href="http://arxiv.org/abs/2609.02696">2609.02696</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.00635.html">A deviatoric-stress closure for constitutive modeling of viscoelastic dynamics</a></div><div class="paper-tags"><a href="rheology-90d.html">rheology</a></div></td>
-<td>Souta Miyamoto et al.</td>
-<td><a href="http://arxiv.org/abs/2609.00635">2609.00635</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.01883.html">Fractional oscillators with fractional damping in the presence of external forces</a></div></td>
-<td>Fernando Olivar-Romero et al.</td>
-<td><a href="http://arxiv.org/abs/2609.01883">2609.01883</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.01907.html">Yielded-region connectivity governs the onset of gravity-driven spreading in elastoviscoplastic drops</a></div><div class="paper-tags"><a href="rheology-90d.html">rheology</a></div></td>
-<td>Alice Woodbridge et al.</td>
-<td><a href="http://arxiv.org/abs/2609.01907">2609.01907</a></td>
 </tr>
 </tbody></table>
