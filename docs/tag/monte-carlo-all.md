@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>monte-carlo — all</h1>
-  <span class="paper-count">213 papers</span>
+  <span class="paper-count">202 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <a href="monte-carlo-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1226,71 +1226,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div><div class="paper-tags"><a href="mlff-all.html">mlff</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Micah Nichols et al.</td>
 <td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23521.html">Healthy Live Births Should be Considered as Competing Events when Estimating the Total Effect of Prenatal Medication Use on Pregnancy Outcomes</a></div><div class="paper-tags"><a href="composites-all.html">composites</a></div></td>
-<td>Chase D. Latour et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23521">2410.23521</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00134.html">Machine Learning-Assisted Profiling of Ladder Polymer Structure using Scattering</a></div></td>
-<td>Lijie Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00134">2411.00134</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19664.html">Modeling the Superlattice Phase Diagram of Transition Metal Intercalation in Bilayer 2H-TaS$_2$</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a></div></td>
-<td>Isaac M. Craig et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19664">2410.19664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17638.html">Multiscale approach for modeling magnetization properties of inhomogeneous ultrathin magnetic layers</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Julien Mordret et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17638">2410.17638</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="crystallinity-all.html">crystallinity</a> · <a href="generative-model-all.html">generative-model</a> · <a href="spectroscopy-all.html">spectroscopy</a> · <a href="tem-all.html">tem</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10335.html">Performance of a Threshold-based WDM and ACM for FSO Communication between Mobile Platforms in Maritime Environments</a></div><div class="paper-tags"><a href="composites-all.html">composites</a></div></td>
-<td>Jae-Eun Han et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10335">2410.10335</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06133.html">Control of Cu morphology on TaN barrier and combined Ru-TaN barrier/liner substrates for nanoscale interconnects from atomistic kinetic Monte Carlo simulations</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Samuel Aldana et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06133">2410.06133</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02985.html">Spatiotemporal patterns in the active cyclic Potts model</a></div></td>
-<td>Hiroshi Noguchi et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02985">2407.02985</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03274.html">Performance assessment of the HERD calorimeter with a photo-diode read-out system for high-energy electron beams</a></div></td>
-<td>O. Adriani et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03274">2410.03274</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03328.html">Double-Strand Break Clustering: An Economical and Effective Strategy for DNA Repair</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Junyi Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03328">2410.03328</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03899.html">Phycobilisome core architecture influences photoprotective quenching by the Orange Carotenoid Protein</a></div></td>
-<td>Ayesha Ejaz et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03899">2410.03899</a></td>
 </tr>
 </tbody></table>

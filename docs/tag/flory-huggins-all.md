@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>flory-huggins — all</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">22 papers</span>
   <nav class="window-nav"><a href="flory-huggins-7d.html">7d</a> <a href="flory-huggins-30d.html">30d</a> <a href="flory-huggins-90d.html">90d</a> <a href="flory-huggins-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -146,11 +146,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01590.html">Theory of polymers in binary solvent solutions: mean-field free energy and phase behavior</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
 <td>Davide Marcato et al.</td>
 <td><a href="http://arxiv.org/abs/2407.01590">2407.01590</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.09128.html">Nonequilibrium Thermodynamics of Non-Ideal Reaction-Diffusion Systems: Implications for Active Self-Organization</a></div><div class="paper-tags"><a href="coacervates-all.html">coacervates</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Francesco Avanzini et al.</td>
-<td><a href="http://arxiv.org/abs/2407.09128">2407.09128</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>rheology — all</h1>
-  <span class="paper-count">217 papers</span>
+  <span class="paper-count">211 papers</span>
   <nav class="window-nav"><a href="rheology-7d.html">7d</a> <a href="rheology-30d.html">30d</a> <a href="rheology-90d.html">90d</a> <a href="rheology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1280,41 +1280,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10338.html">Multiscale stress dynamics in sheared liquid foams revealed by tomo-rheoscopy</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Florian Schott et al.</td>
 <td><a href="http://arxiv.org/abs/2411.10338">2411.10338</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19299.html">Improving the functionality of non-stretching approximations</a></div><div class="paper-tags"><a href="benchmarking-all.html">benchmarking</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Vickie Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19299">2410.19299</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15132.html">Tuning the shear and extensional rheology of semi-flexible polyelectrolyte solutions</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>H. Moon et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15132">2410.15132</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15216.html">Unifying homogeneous and inhomogeneous rheology of dense suspensions</a></div></td>
-<td>Bhanu Prasad Bhowmik et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15216">2410.15216</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13797.html">Influence of Topology on Rheological Properties of Polymer Ring Melts</a></div><div class="paper-tags"><a href="polymerization-all.html">polymerization</a></div></td>
-<td>Ranajay Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13797">2410.13797</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08512.html">Aging of the Linear Viscoelasticity of Glass- and Gel-forming Liquids</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>O. Joaquín-Jaime et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08512">2410.08512</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04270.html">Spatio-Temporal Instabilities of Blood Flow in a Model Capillary Network</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Mathieu Alonzo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04270">2410.04270</a></td>
 </tr>
 </tbody></table>

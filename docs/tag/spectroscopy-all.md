@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>spectroscopy — all</h1>
-  <span class="paper-count">127 papers</span>
+  <span class="paper-count">121 papers</span>
   <nav class="window-nav"><a href="spectroscopy-7d.html">7d</a> <a href="spectroscopy-30d.html">30d</a> <a href="spectroscopy-90d.html">90d</a> <a href="spectroscopy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -740,41 +740,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06226.html">Terahertz-permittivity of Carbon Nitrides: Revealing humidity-enhanced dielectric properties on the picosecond timescales relevant for charge carrier photogeneration</a></div><div class="paper-tags"><a href="dielectric-properties-all.html">dielectric-properties</a></div></td>
 <td>Reehab Jahangir et al.</td>
 <td><a href="http://arxiv.org/abs/2411.06226">2411.06226</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18063.html">Disordered charge density waves in the kagome metal FeGe</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Hengxin Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18063">2410.18063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="crystallinity-all.html">crystallinity</a> · <a href="generative-model-all.html">generative-model</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="tem-all.html">tem</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12515.html">Thermal analysis of GaN-based photonic membranes for optoelectronics</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="membranes-all.html">membranes</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Wilken Seemann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12515">2410.12515</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11102.html">Delayed recovery in a dense suspension of core-shell attractive particles</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Justine Henry et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11102">2410.11102</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10883.html">The potential of Brillouin Spectroscopy for investigating the mechanical properties of hydrogels during dehydration</a></div><div class="paper-tags"><a href="hydrogels-all.html">hydrogels</a> · <a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Caterina Czibula et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10883">2410.10883</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06598.html">Order in disorder: oxygen vacancy driven electronic phase separation of LaNiO3-x epitaxial thin film surface investigated by scanning probe microscopy</a></div><div class="paper-tags"><a href="catalyst-design-all.html">catalyst-design</a> · <a href="phase-separation-all.html">phase-separation</a> · <a href="polymer-degradation-all.html">polymer-degradation</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Michael Verhage et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06598">2410.06598</a></td>
 </tr>
 </tbody></table>

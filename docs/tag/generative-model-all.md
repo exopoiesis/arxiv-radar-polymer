@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>generative-model — all</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">61 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -380,17 +380,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00960.html">Scalable AI Framework for Defect Detection in Metal Additive Manufacturing</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Duy Nhat Phan et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00960">2411.00960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="crystallinity-all.html">crystallinity</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="spectroscopy-all.html">spectroscopy</a> · <a href="tem-all.html">tem</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12515.html">Thermal analysis of GaN-based photonic membranes for optoelectronics</a></div><div class="paper-tags"><a href="membranes-all.html">membranes</a> · <a href="spectroscopy-all.html">spectroscopy</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Wilken Seemann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12515">2410.12515</a></td>
 </tr>
 </tbody></table>

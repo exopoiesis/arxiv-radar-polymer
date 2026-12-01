@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>crystallinity — all</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="crystallinity-7d.html">7d</a> <a href="crystallinity-30d.html">30d</a> <a href="crystallinity-90d.html">90d</a> <a href="crystallinity-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,17 +176,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13752.html">Coarse-Grained Simulation Model for Crystalline Polymer Solids by using Breakable Bonds</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Takashi Uneyama</td>
 <td><a href="http://arxiv.org/abs/2411.13752">2411.13752</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="spectroscopy-all.html">spectroscopy</a> · <a href="tem-all.html">tem</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.06113.html">Effect of noise on quantum circuit realization of non-Hermitian time crystals</a></div></td>
-<td>Weihua Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2409.06113">2409.06113</a></td>
 </tr>
 </tbody></table>

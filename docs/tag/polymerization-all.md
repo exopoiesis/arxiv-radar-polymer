@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>polymerization — all</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">53 papers</span>
   <nav class="window-nav"><a href="polymerization-7d.html">7d</a> <a href="polymerization-30d.html">30d</a> <a href="polymerization-90d.html">90d</a> <a href="polymerization-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -332,23 +332,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12325.html">Transport of molecules via polymerization in chemical gradients</a></div></td>
 <td>Shashank Ravichandir et al.</td>
 <td><a href="http://arxiv.org/abs/2411.12325">2411.12325</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23735.html">Physics of collective transport and traffic phenomena in biology: progress in 20 years</a></div></td>
-<td>Debashish Chowdhury et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23735">2410.23735</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13797.html">Influence of Topology on Rheological Properties of Polymer Ring Melts</a></div><div class="paper-tags"><a href="rheology-all.html">rheology</a></div></td>
-<td>Ranajay Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13797">2410.13797</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11631.html">3D printing by two-photon polymerization of hollow microneedles for interstitial fluid extraction</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a></div></td>
-<td>Tiago Elias Abi-Ramia Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11631">2410.11631</a></td>
 </tr>
 </tbody></table>

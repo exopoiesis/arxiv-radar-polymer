@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>tem — all</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="tem-7d.html">7d</a> <a href="tem-30d.html">30d</a> <a href="tem-90d.html">90d</a> <a href="tem-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,17 +176,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03218.html">Suppression of Phase Separation in AlGaInAs Compositionally Graded Buffers for 1550 nm Photovoltaic Converters on GaAs</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
 <td>Kevin L. Schulte et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03218">2411.03218</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="crystallinity-all.html">crystallinity</a> · <a href="generative-model-all.html">generative-model</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="spectroscopy-all.html">spectroscopy</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03121.html">Ordering of Interstitial Iron Atoms and Local Structural Distortion Induced by Iron Polycomplex in Fe1+yTe1-xSex as Seen via Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Xiao-Ping Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03121">2410.03121</a></td>
 </tr>
 </tbody></table>

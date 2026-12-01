@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>membranes — all</h1>
-  <span class="paper-count">98 papers</span>
+  <span class="paper-count">95 papers</span>
   <nav class="window-nav"><a href="membranes-7d.html">7d</a> <a href="membranes-30d.html">30d</a> <a href="membranes-90d.html">90d</a> <a href="membranes-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -584,23 +584,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.08821.html">Drying of Soft Colloidal Films</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="coarse-grained-all.html">coarse-grained</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Keumkyung Kuk et al.</td>
 <td><a href="http://arxiv.org/abs/2407.08821">2407.08821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.13218.html">Lipid membrane domains control actin network viscoelasticity</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Daniel P. Arnold et al.</td>
-<td><a href="http://arxiv.org/abs/2406.13218">2406.13218</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13679.html">Mechanical and suture-holding properties of a UV-cured atelocollagen membrane with varied crosslinked architecture</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Ruya Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13679">2410.13679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12515.html">Thermal analysis of GaN-based photonic membranes for optoelectronics</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="spectroscopy-all.html">spectroscopy</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Wilken Seemann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12515">2410.12515</a></td>
 </tr>
 </tbody></table>

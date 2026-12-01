@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>qspr — all</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><a href="qspr-7d.html">7d</a> <a href="qspr-30d.html">30d</a> <a href="qspr-90d.html">90d</a> <a href="qspr-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -122,11 +122,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06461.html">A fast transferable method for predicting the glass transition temperature of polymers from chemical structure</a></div><div class="paper-tags"><a href="glass-transition-all.html">glass-transition</a></div></td>
 <td>Sebastian Brierley-Croft et al.</td>
 <td><a href="http://arxiv.org/abs/2411.06461">2411.06461</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02416.html">On Novel Approach for Computing Distance based Indices of Anti-tuberculosis Drugs</a></div></td>
-<td>D. C. Gunawardhana et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02416">2411.02416</a></td>
 </tr>
 </tbody></table>

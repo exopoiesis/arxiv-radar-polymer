@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>conducting-polymers — all</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="conducting-polymers-7d.html">7d</a> <a href="conducting-polymers-30d.html">30d</a> <a href="conducting-polymers-90d.html">90d</a> <a href="conducting-polymers-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -182,11 +182,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14397.html">Discrete Schrodinger equation on graphs: An effective model for branched quantum lattice</a></div></td>
 <td>M. Akramov et al.</td>
 <td><a href="http://arxiv.org/abs/2411.14397">2411.14397</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19233.html">Irreversible charging caused by energy dissipation from depinning of droplets on polymer surfaces</a></div></td>
-<td>Shuaijia Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19233">2410.19233</a></td>
 </tr>
 </tbody></table>

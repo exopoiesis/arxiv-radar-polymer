@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>additive-manufacturing — all</h1>
-  <span class="paper-count">379 papers</span>
+  <span class="paper-count">367 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <a href="additive-manufacturing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2216,77 +2216,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00960.html">Scalable AI Framework for Defect Detection in Metal Additive Manufacturing</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Duy Nhat Phan et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00960">2411.00960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23988.html">JEMA: A Joint Embedding Framework for Scalable Co-Learning with Multimodal Alignment</a></div></td>
-<td>Joao Sousa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23988">2410.23988</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18776.html">No-gap second-order optimality conditions for additive manufacturing</a></div></td>
-<td>Hiba Hmede et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18776">2410.18776</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.04031.html">Towards reproducible machine learning-based process monitoring and quality prediction research for additive manufacturing</a></div></td>
-<td>Jiarui Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2407.04031">2407.04031</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05144.html">Hybrid optical sensor for combined thermal and dimensional monitoring in laser processing</a></div></td>
-<td>Simone Donadello</td>
-<td><a href="http://arxiv.org/abs/2410.05144">2410.05144</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15604.html">A Mathematical Programming Model for Minimizing Energy Consumption on a Selective Laser Melting Machine</a></div></td>
-<td>Chunlong Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15604">2410.15604</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16319.html">Navigating the Digital Chain in Concrete 3D Printing</a></div></td>
-<td>Ali El Hage et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16319">2410.16319</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23301.html">Geometrically predictable micro fabricated continuum robot</a></div></td>
-<td>Xiaoyu Su et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23301">2410.23301</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11631.html">3D printing by two-photon polymerization of hollow microneedles for interstitial fluid extraction</a></div><div class="paper-tags"><a href="polymerization-all.html">polymerization</a></div></td>
-<td>Tiago Elias Abi-Ramia Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11631">2410.11631</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06406.html">Topology-Agnostic Graph U-Nets for Scalar Field Prediction on Unstructured Meshes</a></div></td>
-<td>Kevin Ferguson et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06406">2410.06406</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04569.html">3D printed mesoporous superconductors with periodic order on three length scales and enhanced properties via block copolymer directed self-assembly</a></div><div class="paper-tags"><a href="block-copolymer-all.html">block-copolymer</a> · <a href="soft-matter-all.html">soft-matter</a></div></td>
-<td>Fei Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04569">2410.04569</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01714.html">Initial high electric field -- vacuum arc breakdown test results for additively manufactured pure copper electrodes</a></div></td>
-<td>A. Ratkus et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01714">2410.01714</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18326.html">Automated Segmentation and Analysis of Microscopy Images of Laser Powder Bed Fusion Melt Tracks</a></div></td>
-<td>Aagam Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18326">2409.18326</a></td>
 </tr>
 </tbody></table>

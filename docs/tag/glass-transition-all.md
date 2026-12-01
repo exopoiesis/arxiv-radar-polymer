@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>glass-transition — all</h1>
-  <span class="paper-count">158 papers</span>
+  <span class="paper-count">154 papers</span>
   <nav class="window-nav"><a href="glass-transition-7d.html">7d</a> <a href="glass-transition-30d.html">30d</a> <a href="glass-transition-90d.html">90d</a> <a href="glass-transition-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -938,29 +938,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00531.html">Transmission of mobility via cooperative mechanisms in soft active matter</a></div></td>
 <td>Victor Teboul</td>
 <td><a href="http://arxiv.org/abs/2411.00531">2411.00531</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22836.html">Mesoscopic modelling of bio-compatible PLGA polymers with coarse-grained molecular dynamics simulations</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Francesco Maria Bellussi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22836">2410.22836</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20434.html">Crystal melting influenced by particle cooperativity of the liquid</a></div></td>
-<td>P. Lunkenheimer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20434">2410.20434</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13209.html">Findings of sub-$T_\mathrm{g}$ endotherm in vapor-deposited ultrastable phenolphthalein glass</a></div></td>
-<td>Soichi Tatsumi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13209">2410.13209</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18093.html">Dynamic Heterogeneity of Short Semi-crystalline Polymer Chains during Recrystallization</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Maziar Heidari et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18093">2410.18093</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>polymer-morphology — all</h1>
-  <span class="paper-count">391 papers</span>
+  <span class="paper-count">376 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <a href="polymer-morphology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2270,95 +2270,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01541.html">Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="multiscale-modeling-all.html">multiscale-modeling</a></div></td>
 <td>Haoxiang Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01541">2411.01541</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20402.html">Deep Learning-Driven Microstructure Characterization and Vickers Hardness Prediction of Mg-Gd Alloys</a></div></td>
-<td>Lu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20402">2410.20402</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17638.html">Multiscale approach for modeling magnetization properties of inhomogeneous ultrathin magnetic layers</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Julien Mordret et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17638">2410.17638</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13679.html">Mechanical and suture-holding properties of a UV-cured atelocollagen membrane with varied crosslinked architecture</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="membranes-all.html">membranes</a></div></td>
-<td>Ruya Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13679">2410.13679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.20126.html">Extreme time extrapolation capabilities and thermodynamic consistency of physics-inspired Neural Networks for the 3D microstructure evolution of materials via Cahn-Hilliard flow</a></div></td>
-<td>Daniele Lanzoni et al.</td>
-<td><a href="http://arxiv.org/abs/2407.20126">2407.20126</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12314.html">Structural and Thermoelectric Properties of Al$_{1+x}$Fe$_{2-y}$M$_y$B$_2$ (M=Ag, Ni, Sb, Ga, and Ge) Intermetallic Borides</a></div><div class="paper-tags"><a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>D. Sivaprahasam et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12314">2410.12314</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12020.html">Stochastic 3D reconstruction of cracked polycrystalline NMC particles using 2D SEM data</a></div></td>
-<td>Philipp Rieder et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12020">2410.12020</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07785.html">Decoupled charge and heat transport for high-performance Fe$_2$VAl composite thermoelectrics</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Fabian Garmroudi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07785">2410.07785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07886.html">Homogeneous Nucleation of Undercooled Al-Ni melts via a Machine-Learned Interaction Potential</a></div><div class="paper-tags"><a href="mlff-all.html">mlff</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Johannes Sandberg et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07886">2410.07886</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10883.html">The potential of Brillouin Spectroscopy for investigating the mechanical properties of hydrogels during dehydration</a></div><div class="paper-tags"><a href="hydrogels-all.html">hydrogels</a> · <a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="spectroscopy-all.html">spectroscopy</a></div></td>
-<td>Caterina Czibula et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10883">2410.10883</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06598.html">Order in disorder: oxygen vacancy driven electronic phase separation of LaNiO3-x epitaxial thin film surface investigated by scanning probe microscopy</a></div><div class="paper-tags"><a href="catalyst-design-all.html">catalyst-design</a> · <a href="phase-separation-all.html">phase-separation</a> · <a href="polymer-degradation-all.html">polymer-degradation</a> · <a href="spectroscopy-all.html">spectroscopy</a></div></td>
-<td>Michael Verhage et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06598">2410.06598</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07058.html">Active fluids form system-spanning filamentary networks</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a> · <a href="soft-matter-all.html">soft-matter</a></div></td>
-<td>Paarth Gulati et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07058">2410.07058</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06133.html">Control of Cu morphology on TaN barrier and combined Ru-TaN barrier/liner substrates for nanoscale interconnects from atomistic kinetic Monte Carlo simulations</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Samuel Aldana et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06133">2410.06133</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14708.html">Coarse grained modeling of a metal-organic framework/polymer composite and its gas adsorption at the nanoparticle level</a></div><div class="paper-tags"><a href="benchmarking-all.html">benchmarking</a> · <a href="coarse-grained-all.html">coarse-grained</a> · <a href="composites-all.html">composites</a> · <a href="mlff-all.html">mlff</a></div></td>
-<td>Cecilia M. S. Alvares et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14708">2410.14708</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02397.html">Role of microstructure on flux expulsion of superconducting radio frequency cavities</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>B. D. Khanal et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02397">2410.02397</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00594.html">Domain Growth Kinetics in Active Binary Mixtures</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Sayantan Mondal et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00594">2410.00594</a></td>
 </tr>
 </tbody></table>

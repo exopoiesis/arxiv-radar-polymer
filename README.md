@@ -2,7 +2,7 @@
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 3921 papers across 26 months.
+**Total corpus:** 3797 papers across 25 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -17,13 +17,13 @@
     <li><a href=#sustainability--functional-applications>Sustainability & Functional Applications</a> (50)</li>
     <li><a href=#conducting-responsive--compartment-polymers>Conducting, Responsive & Compartment Polymers</a> (50)</li>
     <li><a href=#informatics--data-infrastructure>Informatics & Data Infrastructure</a> (50)</li>
-    <li><a href=#viaauthor-whitelistsoft-matter-active-matter>via:author-whitelist:soft matter, active matter</a> (8)</li>
     <li><a href=#viaauthor-whitelistpolymer-informatics-polymer-genome>via:author-whitelist:polymer informatics, Polymer Genome</a> (17)</li>
     <li><a href=#viaauthor-whitelistpolymer-property-prediction>via:author-whitelist:polymer property prediction</a> (5)</li>
     <li><a href=#viaauthor-whitelistpolymer-composites-ml-for-materials>via:author-whitelist:polymer composites, ML for materials</a> (7)</li>
     <li><a href=#viaauthor-whitelistpolymer-md-free-energy>via:author-whitelist:polymer MD, free energy</a> (8)</li>
     <li><a href=#viaauthor-whitelistpolymer-ml-materials-informatics>via:author-whitelist:polymer ML, materials informatics</a> (8)</li>
     <li><a href=#viaauthor-whitelistpolymer-dynamics-glass-transition>via:author-whitelist:polymer dynamics, glass transition</a> (4)</li>
+    <li><a href=#viaauthor-whitelistsoft-matter-active-matter>via:author-whitelist:soft matter, active matter</a> (7)</li>
     <li><a href=#viaauthor-whitelistpolymer-dynamics-hydrodynamics>via:author-whitelist:polymer dynamics, hydrodynamics</a> (3)</li>
     <li><a href=#viaauthor-whitelistpolymer-simulation-soft-matter>via:author-whitelist:polymer simulation, soft matter</a> (1)</li>
     <li><a href=#viaauthor-whitelistpolymer-thermodynamics>via:author-whitelist:polymer thermodynamics</a> (1)</li>
@@ -576,21 +576,6 @@
 
 <p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
-## via:author-whitelist:soft matter, active matter
-
-|Publish Date|Title|Authors|arXiv|Abstract|
-|---|---|---|---|---|
-|**2026-02-26**|**Coupling between Phase Separation and Geometry on a Closed Elastic Curve: Free Energy Minimization and Dynamics**|Hanchun Wang et al.|[2602.22977](http://arxiv.org/abs/2602.22977)|[md](abstracts/2602.22977.md)|
-|**2026-01-23**|**Active Cahn--Hilliard theory for non-equilibrium phase separation: quantitative macroscopic predictions and a microscopic derivation**|Sumeja Bureković et al.|[2601.16539](http://arxiv.org/abs/2601.16539)|[md](abstracts/2601.16539.md)|
-|**2025-12-31**|**Non-equilibrium pathways between cluster morphologies in active phase separation: necking, rupture and cavitation**|Liheng Yao et al.|[2512.24781](http://arxiv.org/abs/2512.24781)|[md](abstracts/2512.24781.md)|
-|**2025-12-05**|**Wetting and Pattern Formation in Non-Reciprocal Ternary Phase Separation**|Xiao Ma et al.|[2506.18702](http://arxiv.org/abs/2506.18702)|[md](abstracts/2506.18702.md)|
-|**2025-07-29**|**What exactly is 'active matter'?**|Michael te Vrugt et al.|[2507.21621](http://arxiv.org/abs/2507.21621)|[md](abstracts/2507.21621.md)|
-|**2025-07-10**|**Active phase separation: new phenomenology from non-equilibrium physics**|M. E. Cates et al.|[2412.02854](http://arxiv.org/abs/2412.02854)|[md](abstracts/2412.02854.md)|
-|**2025-03-14**|**Hamiltonian Heat Baths, Coarse-Graining and Irreversibility: A Microscopic Dynamical Entropy from Classical Mechanics**|Mingnan Ding et al.|[2503.11334](http://arxiv.org/abs/2503.11334)|[md](abstracts/2503.11334.md)|
-|**2024-10-24**|**Statistical properties of microphase and bubbly phase-separated active fluids**|Giordano Fausti et al.|[2410.18770](http://arxiv.org/abs/2410.18770)|[md](abstracts/2410.18770.md)|
-
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
-
 ## via:author-whitelist:polymer informatics, Polymer Genome
 
 |Publish Date|Title|Authors|arXiv|Abstract|
@@ -679,6 +664,20 @@
 |**2026-03-31**|**Microscopic Basis for Recovery Rheology and the Nonequilibrium Structure,Yielding, and Flow of Dense Particle Suspensions**|Anoop Mutneja et al.|[2604.00147](http://arxiv.org/abs/2604.00147)|[md](abstracts/2604.00147.md)|
 |**2026-03-27**|**Liquid structure adjacent to solid surfaces follows the superposition principle**|Qian Ai et al.|[2603.25992](http://arxiv.org/abs/2603.25992)|[md](abstracts/2603.25992.md)|
 |**2025-03-10**|**Microscopic Theory of Nonlinear Rheology and Double Yielding in Dense Attractive Glass Forming Colloidal Suspensions**|Anoop Mutneja et al.|[2503.07436](http://arxiv.org/abs/2503.07436)|[md](abstracts/2503.07436.md)|
+
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+
+## via:author-whitelist:soft matter, active matter
+
+|Publish Date|Title|Authors|arXiv|Abstract|
+|---|---|---|---|---|
+|**2026-02-26**|**Coupling between Phase Separation and Geometry on a Closed Elastic Curve: Free Energy Minimization and Dynamics**|Hanchun Wang et al.|[2602.22977](http://arxiv.org/abs/2602.22977)|[md](abstracts/2602.22977.md)|
+|**2026-01-23**|**Active Cahn--Hilliard theory for non-equilibrium phase separation: quantitative macroscopic predictions and a microscopic derivation**|Sumeja Bureković et al.|[2601.16539](http://arxiv.org/abs/2601.16539)|[md](abstracts/2601.16539.md)|
+|**2025-12-31**|**Non-equilibrium pathways between cluster morphologies in active phase separation: necking, rupture and cavitation**|Liheng Yao et al.|[2512.24781](http://arxiv.org/abs/2512.24781)|[md](abstracts/2512.24781.md)|
+|**2025-12-05**|**Wetting and Pattern Formation in Non-Reciprocal Ternary Phase Separation**|Xiao Ma et al.|[2506.18702](http://arxiv.org/abs/2506.18702)|[md](abstracts/2506.18702.md)|
+|**2025-07-29**|**What exactly is 'active matter'?**|Michael te Vrugt et al.|[2507.21621](http://arxiv.org/abs/2507.21621)|[md](abstracts/2507.21621.md)|
+|**2025-07-10**|**Active phase separation: new phenomenology from non-equilibrium physics**|M. E. Cates et al.|[2412.02854](http://arxiv.org/abs/2412.02854)|[md](abstracts/2412.02854.md)|
+|**2025-03-14**|**Hamiltonian Heat Baths, Coarse-Graining and Irreversibility: A Microscopic Dynamical Entropy from Classical Mechanics**|Mingnan Ding et al.|[2503.11334](http://arxiv.org/abs/2503.11334)|[md](abstracts/2503.11334.md)|
 
 <p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 

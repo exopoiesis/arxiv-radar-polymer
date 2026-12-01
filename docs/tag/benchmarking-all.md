@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>benchmarking — all</h1>
-  <span class="paper-count">244 papers</span>
+  <span class="paper-count">239 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <a href="benchmarking-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1448,35 +1448,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13986.html">On the applicability of CCSD(T) for dispersion interactions in large conjugated systems</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
 <td>S. Lambie et al.</td>
 <td><a href="http://arxiv.org/abs/2411.13986">2411.13986</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23050.html">Non-monotonic evolution of contact area in soft contacts during incipient torsional loading</a></div></td>
-<td>Bo Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23050">2410.23050</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19299.html">Improving the functionality of non-stretching approximations</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="rheology-all.html">rheology</a></div></td>
-<td>Vickie Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19299">2410.19299</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14708.html">Coarse grained modeling of a metal-organic framework/polymer composite and its gas adsorption at the nanoparticle level</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="composites-all.html">composites</a> · <a href="mlff-all.html">mlff</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Cecilia M. S. Alvares et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14708">2410.14708</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01626.html">Constant pH Simulation with FMM Electrostatics in GROMACS. (A) Design and Applications</a></div><div class="paper-tags"><a href="enhanced-sampling-all.html">enhanced-sampling</a> · <a href="mlff-all.html">mlff</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Eliane Briand et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01626">2410.01626</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01754.html">Constant pH Simulation with FMM Electrostatics in GROMACS. (B) GPU Accelerated Hamiltonian Interpolation</a></div><div class="paper-tags"><a href="mlff-all.html">mlff</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Bartosz Kohnke et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01754">2410.01754</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>composites — all</h1>
-  <span class="paper-count">289 papers</span>
+  <span class="paper-count">277 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <a href="composites-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1676,77 +1676,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01541.html">Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling</a></div><div class="paper-tags"><a href="multiscale-modeling-all.html">multiscale-modeling</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Haoxiang Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01541">2411.01541</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23521.html">Healthy Live Births Should be Considered as Competing Events when Estimating the Total Effect of Prenatal Medication Use on Pregnancy Outcomes</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Chase D. Latour et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23521">2410.23521</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19172.html">Collective behavior of &quot;flexicles&quot;</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Philipp W. A. Schönhöfer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19172">2410.19172</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.13218.html">Lipid membrane domains control actin network viscoelasticity</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="membranes-all.html">membranes</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Daniel P. Arnold et al.</td>
-<td><a href="http://arxiv.org/abs/2406.13218">2406.13218</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.01414.html">Exact Results for Scaling Dimensions of Neutral Operators in scalar CFTs</a></div></td>
-<td>Oleg Antipin et al.</td>
-<td><a href="http://arxiv.org/abs/2408.01414">2408.01414</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13774.html">Physically Recurrent Neural Networks for Computational Homogenization of Composite Materials with Microscale Debonding</a></div><div class="paper-tags"><a href="multiscale-modeling-all.html">multiscale-modeling</a></div></td>
-<td>N. Kovács et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13774">2410.13774</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11699.html">Multiple scales homogenisation of a porous viscoelastic material with rigid inclusions: application to lithium-ion battery electrodes</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>J. M. Foster et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11699">2410.11699</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10335.html">Performance of a Threshold-based WDM and ACM for FSO Communication between Mobile Platforms in Maritime Environments</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Jae-Eun Han et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10335">2410.10335</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07785.html">Decoupled charge and heat transport for high-performance Fe$_2$VAl composite thermoelectrics</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a> · <a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Fabian Garmroudi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07785">2410.07785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14708.html">Coarse grained modeling of a metal-organic framework/polymer composite and its gas adsorption at the nanoparticle level</a></div><div class="paper-tags"><a href="benchmarking-all.html">benchmarking</a> · <a href="coarse-grained-all.html">coarse-grained</a> · <a href="mlff-all.html">mlff</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Cecilia M. S. Alvares et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14708">2410.14708</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.05457.html">Superluminal Propagation of Composite Collective Modes in Superconductor-Ferromagnet Heterostructures</a></div></td>
-<td>Pascal Derendorf et al.</td>
-<td><a href="http://arxiv.org/abs/2407.05457">2407.05457</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02154.html">Guaranteed-Safe MPPI Through Composite Control Barrier Functions for Efficient Sampling in Multi-Constrained Robotic Systems</a></div></td>
-<td>Pedram Rabiee et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02154">2410.02154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02245.html">Fast response and highly sensitive flexible humidity sensor based on nanocomposite film of MoS2 and graphene oxide</a></div></td>
-<td>Gengwu Ge et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02245">2410.02245</a></td>
 </tr>
 </tbody></table>

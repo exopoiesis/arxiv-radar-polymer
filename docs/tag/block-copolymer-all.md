@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>block-copolymer — all</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="block-copolymer-7d.html">7d</a> <a href="block-copolymer-30d.html">30d</a> <a href="block-copolymer-90d.html">90d</a> <a href="block-copolymer-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.21339.html">Characterization of Morphology Evolution in a Polymer-Clay Nanocomposite using Multiscale Simulations</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="mlff-all.html">mlff</a> · <a href="nanocomposites-all.html">nanocomposites</a> · <a href="polymer-morphology-all.html">polymer-morphology</a> · <a href="qspr-all.html">qspr</a></div></td>
 <td>Parvez Khana et al.</td>
 <td><a href="http://arxiv.org/abs/2506.21339">2506.21339</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04569.html">3D printed mesoporous superconductors with periodic order on three length scales and enhanced properties via block copolymer directed self-assembly</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="soft-matter-all.html">soft-matter</a></div></td>
-<td>Fei Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04569">2410.04569</a></td>
 </tr>
 </tbody></table>
