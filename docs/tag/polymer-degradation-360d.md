@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-degradation — 360d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">40 papers</span>
   <nav class="window-nav"><a href="polymer-degradation-7d.html">7d</a> <a href="polymer-degradation-30d.html">30d</a> <a href="polymer-degradation-90d.html">90d</a> <strong>360d</strong> <a href="polymer-degradation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01579.html">Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="nanocomposites-360d.html">nanocomposites</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
+<td>T. S. Pinheiro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01579">2612.01579</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21855.html">Shortest-path percolation and structural robustness of quantum internet networks</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>

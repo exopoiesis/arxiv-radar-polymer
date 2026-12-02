@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>spectroscopy — 90d</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="spectroscopy-7d.html">7d</a> <a href="spectroscopy-30d.html">30d</a> <strong>90d</strong> <a href="spectroscopy-360d.html">360d</a> <a href="spectroscopy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01579.html">Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy</a></div><div class="paper-tags"><a href="band-gap-90d.html">band-gap</a> · <a href="nanocomposites-90d.html">nanocomposites</a> · <a href="polymer-degradation-90d.html">polymer-degradation</a></div></td>
+<td>T. S. Pinheiro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01579">2612.01579</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34286.html">Collective relaxation dynamics and vitrification in hexatic smectic binary equimolar mixtures containing component with varying C$_3$F$_7$CH$_2$OC$_m$H$_{2m}$- chain length</a></div><div class="paper-tags"><a href="glass-transition-90d.html">glass-transition</a></div></td>
@@ -134,17 +140,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03284.html">A Silicon-Compatible Uncooled Compact Broadband Infrared Spectrometer</a></div><div class="paper-tags"><a href="band-gap-90d.html">band-gap</a> · <a href="benchmarking-90d.html">benchmarking</a></div></td>
 <td>A. Nomezine et al.</td>
 <td><a href="http://arxiv.org/abs/2609.03284">2609.03284</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02637.html">The 2024 MRSI Data Processing and Quantification Challenge Synthetic Dataset</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
-<td>John T. LaMaster et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02637">2609.02637</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02645.html">XPCS-Echo and broad relaxation measurements using a bunch-mode data acquisition scheme</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a> · <a href="polymer-degradation-90d.html">polymer-degradation</a></div></td>
-<td>William Chèvremont et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02645">2609.02645</a></td>
 </tr>
 </tbody></table>

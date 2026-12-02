@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>gnn — 90d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <strong>90d</strong> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Fernando A. Assis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01854">2612.01854</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="glass-transition-90d.html">glass-transition</a> · <a href="polymerization-90d.html">polymerization</a></div></td>

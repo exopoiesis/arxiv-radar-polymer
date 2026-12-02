@@ -5,15 +5,39 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-01._
+_Updated 2026-12-02._
 
-**3797** polymer-relevant papers across **25** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3801** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01579.html">Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a> · <a href="tag/polymer-degradation-30d.html">polymer-degradation</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
+<td>T. S. Pinheiro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01579">2612.01579</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01769.html">High-Order Regularity for Second-Order Hyperbolic PVIDEs with Multiple Weakly Singular Kernels</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Zhenyang Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01769">2612.01769</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Fernando A. Assis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01854">2612.01854</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Simon Gravelle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02037">2612.02037</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36794.html">Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions</a></div></td>
@@ -169,29 +193,5 @@ _Updated 2026-12-01._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32273.html">Periodic and quasiperiodic structures produced by microphase separation in one-component simple liquids with competing interactions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
 <td>Lorenzo Agosta et al.</td>
 <td><a href="http://arxiv.org/abs/2611.32273">2611.32273</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32535.html">Odd Viscosity-Driven Phase Separation in Chiral Active Mixtures</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Xiaoyi Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32535">2611.32535</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32818.html">Data-driven Reduced-order Modeling of a Multistable Viscoelastic Flow</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Shaoxuan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32818">2611.32818</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32822.html">DED-Agent: An agentic AI method for autonomous thermal simulation model development and calibration in laser directed energy deposition</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Michael Song et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32822">2611.32822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32832.html">Snap-Through Symmetry Breaking in Multicellular Aggregates</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Martí Planasdemunt-Hospital et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32832">2611.32832</a></td>
 </tr>
 </tbody></table>

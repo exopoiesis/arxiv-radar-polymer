@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a> · <a href="gnn-30d.html">gnn</a></div></td>
+<td>Fernando A. Assis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01854">2612.01854</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33770.html">Solvent-Mediated Disintegration of a Vitrimer Network</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Manoj K Patel et al.</td>
@@ -62,11 +68,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04117.html">Life Cycle Sustainability Assessment of Fossil- and Bio-Based Membrane Manufacturing</a></div><div class="paper-tags"><a href="life-cycle-assessment-30d.html">life-cycle-assessment</a> · <a href="membranes-30d.html">membranes</a></div></td>
 <td>Elizabeth Aigaje-Espinosa et al.</td>
 <td><a href="http://arxiv.org/abs/2611.04117">2611.04117</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02184.html">Modeling Crystallization in Concentrated Suspensions of Compressible Microgels</a></div><div class="paper-tags"><a href="coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Oreoluwa E. Alade et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02184">2611.02184</a></td>
 </tr>
 </tbody></table>

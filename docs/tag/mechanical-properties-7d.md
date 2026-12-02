@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01769.html">High-Order Regularity for Second-Order Hyperbolic PVIDEs with Multiple Weakly Singular Kernels</a></div></td>
+<td>Zhenyang Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01769">2612.01769</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36270.html">Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
@@ -44,29 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35267.html">A stabilized finite element formulation for investigating the influence of cerebrospinal fluid on wave propagation in brain MR elastography</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>
 <td>Dimitrios C. Rodopoulos et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35267">2611.35267</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32818.html">Data-driven Reduced-order Modeling of a Multistable Viscoelastic Flow</a></div></td>
-<td>Shaoxuan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32818">2611.32818</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32832.html">Snap-Through Symmetry Breaking in Multicellular Aggregates</a></div></td>
-<td>Martí Planasdemunt-Hospital et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32832">2611.32832</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32897.html">Discretely self-similar solutions to coupled fluid systems with locally $L^2$ data</a></div></td>
-<td>Chen-Chih Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32897">2611.32897</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33416.html">Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material</a></div></td>
-<td>Jialiang Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33416">2611.33416</a></td>
 </tr>
 </tbody></table>

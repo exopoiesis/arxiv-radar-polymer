@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Simon Gravelle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02037">2612.02037</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33569.html">Noise-induced Extinction in Hierarchical Food Webs</a></div></td>
 <td>Varun Nevash et al.</td>
@@ -308,11 +314,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05217.html">Coarse-graining far-from-equilibrium dynamics using oblique projectors</a></div></td>
 <td>Gerhard Jung</td>
 <td><a href="http://arxiv.org/abs/2609.05217">2609.05217</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02627.html">Pure FENE Bond Potential for Soft Matter and Biological Simulations: Theory, HOOMD-blue Implementation, and Applications to Polymer, Colloidal, and Membrane Systems</a></div><div class="paper-tags"><a href="soft-matter-90d.html">soft-matter</a></div></td>
-<td>Anirban Polley</td>
-<td><a href="http://arxiv.org/abs/2609.02627">2609.02627</a></td>
 </tr>
 </tbody></table>

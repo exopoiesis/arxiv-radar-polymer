@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="gnn-90d.html">gnn</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Fernando A. Assis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01854">2612.01854</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34310.html">Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a> · <a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
 <td>Kanhaiya Lal Chaurasiya et al.</td>
@@ -224,11 +230,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07830.html">Exact fermionic dual of the Bose-Hubbard model</a></div></td>
 <td>Lei Su et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07830">2609.07830</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10571.html">Critical emergence of quantum theory, spacetime and gravity from generalised trace dynamics</a></div></td>
-<td>Tejinder P. Singh</td>
-<td><a href="http://arxiv.org/abs/2609.10571">2609.10571</a></td>
 </tr>
 </tbody></table>
