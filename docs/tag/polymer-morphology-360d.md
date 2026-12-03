@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03157.html">Bacterial colonies with deformable cells: Order, defects, and persistent homology</a></div></td>
+<td>Hiroshi Horii et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03157">2612.03157</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34194.html">Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="rheology-360d.html">rheology</a></div></td>
 <td>Koduvayur A. Ramya et al.</td>
@@ -1274,11 +1280,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08080.html">Predicting interstitial elements in Refractory Complex Concentrated Alloys</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="tem-360d.html">tem</a></div></td>
 <td>Aomin Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08080">2512.08080</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06911.html">Surface-directed spinodal decomposition in binary fluid mixtures on an amorphous wall: A molecular dynamics study</a></div><div class="paper-tags"><a href="flory-huggins-360d.html">flory-huggins</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Syed Shuja Hasan Zaidi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06911">2512.06911</a></td>
 </tr>
 </tbody></table>

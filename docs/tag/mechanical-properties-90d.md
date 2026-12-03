@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>mechanical-properties — 90d</h1>
-  <span class="paper-count">126 papers</span>
+  <span class="paper-count">123 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <strong>90d</strong> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01769.html">High-Order Regularity for Second-Order Hyperbolic PVIDEs with Multiple Weakly Singular Kernels</a></div></td>
 <td>Zhenyang Zhong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.01769">2612.01769</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02550.html">Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
+<td>Atharva Potnis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02550">2612.02550</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-26</td>
@@ -746,29 +752,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06300.html">Exploring causal relationships in elastomeric fracture</a></div><div class="paper-tags"><a href="rheology-90d.html">rheology</a></div></td>
 <td>Asal Y Siavoshani et al.</td>
 <td><a href="http://arxiv.org/abs/2609.06300">2609.06300</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03645.html">Calibration of neural viscoelastic models via full-field data</a></div></td>
-<td>Brain M. Riemer et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03645">2609.03645</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03725.html">Multimodal and Multiscale Interrogation of a Mechanically Tough Glass Forming Copper-Based Metal-Organic Framework</a></div><div class="paper-tags"><a href="polymer-morphology-90d.html">polymer-morphology</a></div></td>
-<td>Mounir El Skafi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03725">2609.03725</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04538.html">Lagrangian dynamics unveil polymer conformation in viscoelastic flows</a></div></td>
-<td>Louison Thorens et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04538">2609.04538</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04541.html">Data-Driven Discovery of Composition-Dependent Constitutive Models for Hyperelasticity and Viscoelasticity of Digital Materials</a></div></td>
-<td>Josué García-Ávila et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04541">2609.04541</a></td>
 </tr>
 </tbody></table>

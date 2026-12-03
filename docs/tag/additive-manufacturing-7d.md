@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33961.html">AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes</a></div></td>
-<td>Ao Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33961">2611.33961</a></td>
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04040.html">Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing</a></div></td>
+<td>Xiaohan Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04040">2612.04040</a></td>
 </tr>
 </tbody></table>

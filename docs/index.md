@@ -5,15 +5,27 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-02._
+_Updated 2026-12-03._
 
-**3801** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3806** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03157.html">Bacterial colonies with deformable cells: Order, defects, and persistent homology</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Hiroshi Horii et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03157">2612.03157</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04040.html">Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Xiaohan Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04040">2612.04040</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01579.html">Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a> · <a href="tag/polymer-degradation-30d.html">polymer-degradation</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
@@ -37,6 +49,24 @@ _Updated 2026-12-02._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Simon Gravelle et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02037">2612.02037</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02550.html">Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Atharva Potnis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02550">2612.02550</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02585.html">Non-equilibrium boundary transition from thermal bulk criticality</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Subhayan Sahu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02585">2612.02585</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02813.html">Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Pratik Khandagale et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02813">2612.02813</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-27</td>
@@ -163,35 +193,5 @@ _Updated 2026-12-02._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34670.html">Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Luca Beber et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34670">2611.34670</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35228.html">CryoDINO: A generalizable 3D foundation model for cryo-electron tomography</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Ahmadreza Attarpour et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35228">2611.35228</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35267.html">A stabilized finite element formulation for investigating the influence of cerebrospinal fluid on wave propagation in brain MR elastography</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Dimitrios C. Rodopoulos et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35267">2611.35267</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.31964.html">Sounding the Black Box: Online Training of Embedded Neural Networks in Forward-Only Physical Simulators</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Ruiqi Shu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31964">2611.31964</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32107.html">Thermal evolution of Uranus and Neptune, hydrogen-water phase separation and the role of methane</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Marina Cano Amoros et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32107">2611.32107</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32273.html">Periodic and quasiperiodic structures produced by microphase separation in one-component simple liquids with competing interactions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Lorenzo Agosta et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32273">2611.32273</a></td>
 </tr>
 </tbody></table>

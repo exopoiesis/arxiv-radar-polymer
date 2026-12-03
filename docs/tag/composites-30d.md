@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>composites — 30d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <strong>30d</strong> <a href="composites-90d.html">90d</a> <a href="composites-360d.html">360d</a> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,17 +86,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10666.html">Parameterized Physics-Informed Neural Networks for Efficient Simulation of Embedded Microfluidic Chip Cooling</a></div></td>
 <td>Weiheng Li et al.</td>
 <td><a href="http://arxiv.org/abs/2611.10666">2611.10666</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03910.html">Non-Hermitian effective dynamics from post-selection protocols</a></div></td>
-<td>Apostolos Siskou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03910">2611.03910</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04008.html">Triboelectric nanogenerators across length scales: linking materials, multiscale modelling and applications</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>MD Tanzib Ehsan Sanglap et al.</td>
-<td><a href="http://arxiv.org/abs/2611.04008">2611.04008</a></td>
 </tr>
 </tbody></table>

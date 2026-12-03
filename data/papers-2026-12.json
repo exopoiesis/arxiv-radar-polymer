@@ -108,5 +108,134 @@
    "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-01"
+ },
+ "2612.02550": {
+  "abstract": "We present a probabilistic framework based on statistical model distillation to discover inelastic constitutive material models with quantified uncertainties. Noisy and finite stress-strain observations are subject to non-negligible uncertainty. As a consequence, relying on a deterministic point estimate of the material parameters can lead to overconfident constitutive model identification and predictions. The proposed framework infers a joint probability density over the parameters of a generalized standard material model by matching its history-dependent stress response density to a Gaussian process conditioned on noisy stress-strain observations. Neural network based normalizing flows represent expressive material parameter densities, which are determined by minimizing the Wasserstein-1 distance between the target and the response density induced by the constitutive model. This transfers the uncertainty from the stress-strain response level to the constitutive parameters without requiring an explicit prior density on material parameters. We subsequently sparsify the initially distilled model based on parameter sensitivities to remove unsupported mechanisms and discover the structure of the constitutive model supported by the data. We assess the framework on five incompressible benchmark models representing elastic, viscoelastic, viscoelastic-elastoplastic, elastic-viscoplastic, and viscoelastic-viscoplastic responses and analyze the results statistically.",
+  "authors": [
+   "Atharva Potnis",
+   "Jorge-Humberto Urrea-Quintero",
+   "David Anton",
+   "Henning Wessels"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Atharva Potnis",
+  "pdf_url": "http://arxiv.org/pdf/2612.02550",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "benchmarking",
+   "mechanical-properties"
+  ],
+  "title": "Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02585": {
+  "abstract": "While a classical Gibbs state is Markovian at every temperature, even at a thermal critical point, we show that its spatial boundary can undergo a non-Markovian transition tuned by a single boundary parameter. Specifically, in the tricritical Ising model, we find that tuning the boundary fugacity drives a transition between two asymptotically Markovian phases, which become local Gibbs states when coarse-grained to a sublinear length. These two phases, one with and one without long-range order (`extraordinary' and `ordinary' boundaries, respectively), are separated by a non-Markovian transition (`special' boundary) in which the conditional mutual information (CMI) is scale invariant. We also find that bulk marginals have scale-invariant CMI, and we verify the scaling and renormalization-group predictions for the CMI in the Ising and compact boson models.",
+  "authors": [
+   "Subhayan Sahu",
+   "Yijian Zou",
+   "Timothy H. Hsieh"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "quant-ph"
+  ],
+  "comment": "5 pages + appendices",
+  "first_author": "Subhayan Sahu",
+  "pdf_url": "http://arxiv.org/pdf/2612.02585",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-01",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Non-equilibrium boundary transition from thermal bulk criticality",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02813": {
+  "abstract": "Dielectric breakdown is a universal instability marking the catastrophic collapse of insulating order under strong electric fields, yet its puzzling size dependence has remained unresolved. The size effect fundamentally limits the design of modern electronics, energy storage devices, sensors, and actuators. We show that this size effect originates from emergent nonlocal dipolar interactions between microscopic breakdown sites. A minimal statistical mechanics model reveals that power-law interactions of the form $1/r^α$ between coarse-grained dipolar clusters control the scaling of breakdown strength with system size. The classical dipolar case corresponds to $α= 3$; deviations to higher values, arising from screening and microstructural constraints, explain the diverse size-scaling behaviors observed experimentally. The model quantitatively captures data across ceramics, hard polymers, and soft elastomers, yielding effective interaction exponents $3.0 \\lesssim α\\lesssim 4.3$. Our results explain why, in soft elastomers, pre-stretching (which reduces sample thickness) increases breakdown strength. These results identify dielectric breakdown as an emergent nonlocal phenomenon and suggest new routes, through geometry, composition, or microstructural control, to tune breakdown strength and hence performance.",
+  "authors": [
+   "Pratik Khandagale",
+   "Liping Liu",
+   "Kaushik Dayal",
+   "Pradeep Sharma"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft"
+  ],
+  "comment": "To appear in Physical Review Materials",
+  "first_author": "Pratik Khandagale",
+  "pdf_url": "http://arxiv.org/pdf/2612.02813",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.03157": {
+  "abstract": "Expanding bacterial colonies of rod-shaped cells form nematically ordered domains and topological defects that regulate structural organization, stress relaxation, and transport in growing biofilms. However, existing models largely treat bacteria as rigid rods, neglecting cellular deformability. Here, we investigate how cell compliance influences nematic ordering, defect formation, and micro-domain distributions in expanding colonies. Using an agent-based biomechanical model of growing and dividing cells, represented as chains of disks connected by linear and torsional springs, we vary bending stiffness, $k_{t}$, over a 40-fold range (200-8000). We show that cellular compliance fundamentally alters active nematic behavior by shifting the balance between elastic relaxation, local alignment, and growth-induced stresses. Softer cells generate higher defect densities, scaling approximately as $ρ_{\\mathrm{d}} \\sim k_t^{-0.455}$, for both $+1/2$ and $-1/2$ defects in large colonies. Cell deformability also governs nematic micro-domain morphology: mean domain area increases with stiffness, while domain-area distributions exhibit exponential tails, $P(A) \\sim \\exp(-A/A^{*})$, with characteristic area, $A^{*}$, increasing with the cell stiffness. Betti-number analysis further reveals that softer cells form more numerous, fragmented defect networks, whereas stiffer, straighter cells maintain greater topological connectivity. Overall, our findings demonstrate that cell deformability governs growth-induced mechanical frustration across scales, driving nematic ordering, defect proliferation, domain fragmentation, and defect-network organization. Cell compliance thus emerges as a key parameter controlling the spatiotemporal dynamics of expanding microbial active matter.",
+  "authors": [
+   "Hiroshi Horii",
+   "Anupam Sengupta"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "physics.bio-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "17 pages, 12 figures",
+  "first_author": "Hiroshi Horii",
+  "pdf_url": "http://arxiv.org/pdf/2612.03157",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-02",
+  "tags": [
+   "polymer-morphology"
+  ],
+  "title": "Bacterial colonies with deformable cells: Order, defects, and persistent homology",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04040": {
+  "abstract": "Heat accumulation limits productivity in wire arc additive manufacturing (WAAM): interpass cooling required for deposition quality leaves the machine idle for substantial periods. Interleaving deposition across parts can convert these intervals into productive operation, but requires multi-part thermal simulation to determine effective part groupings and adaptive plan execution with real-time thermal feedback. This study presents a predictive-reactive digital twin that addresses both. Offline, a multi-part finite element thermal model incorporating lumped build-platform coupling and accelerated by balanced truncation predicts job durations while accounting for robot travel and nozzle cleaning. These durations inform a set-partitioning optimization for part batching that minimizes order completion time. Online, a queue-based scheduler reacts to in-situ thermal measurements by selecting the next eligible track across parts while preserving each part's toolpath order. Evaluation on a high-mix order of 12 parts across three geometries demonstrates productivity gains. The optimal plan is predicted as 881 min, close to the experimental 897 min and 55% shorter than predicted individual fabrication. Although batching accounts for most of the improvement, offline optimization delivers further savings of 8% and 14% over the type-wise duration and full-capacity average, respectively. Model reduction cuts overall simulation time by 65%, with job-duration prediction errors within 10%. In one job execution, closed-loop scheduling adjusts track decisions while maintaining broad agreement with the simulated plan. The framework combines efficient simulations and multi-sensor monitoring for thermal-aware WAAM production planning, offering a transferable architecture to coordinate physics-based planning and real-time control in other manufacturing systems with evolving process constraints.",
+  "authors": [
+   "Xiaohan Li",
+   "Thomas Denoréaz",
+   "Markus Bambach",
+   "Mohamadreza Afrasiabi"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Xiaohan Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.04040",
+  "primary_category": "eess.SY",
+  "published": "2026-12-02",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-02"
  }
 }
