@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dielectric-properties — 360d</h1>
-  <span class="paper-count">15 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><a href="dielectric-properties-7d.html">7d</a> <a href="dielectric-properties-30d.html">30d</a> <a href="dielectric-properties-90d.html">90d</a> <strong>360d</strong> <a href="dielectric-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,11 +98,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.16067.html">Physical and Dielectric Properties of Polycrystalline LaV$_{0.5}$Nb$_{0.5}$O$_4$</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
 <td>Ashok Kumar et al.</td>
 <td><a href="http://arxiv.org/abs/2601.16067">2601.16067</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07548.html">Static Dielectric Permittivity Profiles and Coarse-graining Approaches for Water in Graphene Slit Pores</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a></div></td>
-<td>Philipp Stärk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07548">2512.07548</a></td>
 </tr>
 </tbody></table>

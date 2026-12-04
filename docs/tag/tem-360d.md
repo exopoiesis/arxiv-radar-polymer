@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
+<td>Nisha Pawar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35661.html">Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy</a></div><div class="paper-tags"><a href="glass-transition-360d.html">glass-transition</a></div></td>
 <td>Katsuaki Nakazawa et al.</td>
@@ -110,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15989.html">Visualizing metal-mediated nucleation and growth of GaN</a></div><div class="paper-tags"><a href="crystallinity-360d.html">crystallinity</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Abby Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15989">2512.15989</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08080.html">Predicting interstitial elements in Refractory Complex Concentrated Alloys</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Aomin Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08080">2512.08080</a></td>
 </tr>
 </tbody></table>

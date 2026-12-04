@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystallinity — 360d</h1>
-  <span class="paper-count">15 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><a href="crystallinity-7d.html">7d</a> <a href="crystallinity-30d.html">30d</a> <a href="crystallinity-90d.html">90d</a> <strong>360d</strong> <a href="crystallinity-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,11 +98,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15989.html">Visualizing metal-mediated nucleation and growth of GaN</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="tem-360d.html">tem</a></div></td>
 <td>Abby Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15989">2512.15989</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07640.html">Optimization for growth condition of ultrathin hexagonal boron nitride on dielectric substrates via LPCVD</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
-<td>Meryem Bozkaya et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07640">2512.07640</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05404.html">Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach</a></div><div class="paper-tags"><a href="flory-huggins-90d.html">flory-huggins</a></div></td>
+<td>Ruo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05404">2612.05404</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div></td>
 <td> Anjali et al.</td>
@@ -362,11 +368,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07764.html">Directional memory of early spectral selection during spinodal decomposition in finite systems</a></div></td>
 <td>Boliang Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07764">2609.07764</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04929.html">Liquid-liquid phase separation precedes crystallization in supercooled water-glycerol solutions</a></div><div class="paper-tags"><a href="saxs-90d.html">saxs</a> · <a href="spectroscopy-90d.html">spectroscopy</a></div></td>
-<td>Iason Andronis et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04929">2609.04929</a></td>
 </tr>
 </tbody></table>

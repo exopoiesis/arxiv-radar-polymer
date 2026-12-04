@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>soft-matter — 360d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="soft-matter-7d.html">7d</a> <a href="soft-matter-30d.html">30d</a> <a href="soft-matter-90d.html">90d</a> <strong>360d</strong> <a href="soft-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -284,11 +284,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.18382.html">Bridging the Gap Between Avalanche Relaxation and Yielding Rheology</a></div></td>
 <td>Leonardo Relmucao-Leiva et al.</td>
 <td><a href="http://arxiv.org/abs/2504.18382">2504.18382</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07772.html">Universal bounds on entropy production from fluctuating coarse-grained trajectories</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a></div></td>
-<td>Udo Seifert</td>
-<td><a href="http://arxiv.org/abs/2512.07772">2512.07772</a></td>
 </tr>
 </tbody></table>

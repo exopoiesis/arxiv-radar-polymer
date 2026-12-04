@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04722.html">CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
+<td>Ziyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04722">2612.04722</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Simon Gravelle et al.</td>
@@ -320,11 +326,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10188.html">Topology-dependent mixing of knots in flexible polymer chains</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a></div></td>
 <td>Souradeep Sengupta et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10188">2609.10188</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05217.html">Coarse-graining far-from-equilibrium dynamics using oblique projectors</a></div></td>
-<td>Gerhard Jung</td>
-<td><a href="http://arxiv.org/abs/2609.05217">2609.05217</a></td>
 </tr>
 </tbody></table>

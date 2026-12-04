@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>coarse-grained — 360d</h1>
-  <span class="paper-count">186 papers</span>
+  <span class="paper-count">185 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <strong>360d</strong> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04722.html">CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
+<td>Ziyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04722">2612.04722</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -1118,17 +1124,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08367.html">Integrating Coarse-Grained Simulations and Deep Learning to Unveil Entropy-Driven dsRNA Unwinding by DDX3X</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Kang Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08367">2512.08367</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07548.html">Static Dielectric Permittivity Profiles and Coarse-graining Approaches for Water in Graphene Slit Pores</a></div><div class="paper-tags"><a href="dielectric-properties-360d.html">dielectric-properties</a></div></td>
-<td>Philipp Stärk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07548">2512.07548</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07772.html">Universal bounds on entropy production from fluctuating coarse-grained trajectories</a></div><div class="paper-tags"><a href="soft-matter-360d.html">soft-matter</a></div></td>
-<td>Udo Seifert</td>
-<td><a href="http://arxiv.org/abs/2512.07772">2512.07772</a></td>
 </tr>
 </tbody></table>

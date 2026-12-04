@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">292 papers</span>
+  <span class="paper-count">290 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05404.html">Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach</a></div><div class="paper-tags"><a href="flory-huggins-360d.html">flory-huggins</a></div></td>
+<td>Ruo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05404">2612.05404</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div></td>
@@ -1748,23 +1754,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08356.html">Enzyme-driven phase separation</a></div><div class="paper-tags"><a href="membranes-360d.html">membranes</a></div></td>
 <td>Damiano Andreghetti et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08356">2512.08356</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.19021.html">Theoretical limits for sensing through phase separation</a></div></td>
-<td>Henry Alston et al.</td>
-<td><a href="http://arxiv.org/abs/2507.19021">2507.19021</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07493.html">Quasiparticle spectra of mixtures of dipolar and non-dipolar condensates at zero and finite temperatures</a></div></td>
-<td>Harsimranjit Kaur et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07493">2512.07493</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08058.html">Emergent memory in cell-like active systems</a></div></td>
-<td>Marc Besse et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08058">2512.08058</a></td>
 </tr>
 </tbody></table>

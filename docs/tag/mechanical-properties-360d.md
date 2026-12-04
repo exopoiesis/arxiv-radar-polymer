@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="tem-360d.html">tem</a></div></td>
+<td>Nisha Pawar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01769.html">High-Order Regularity for Second-Order Hyperbolic PVIDEs with Multiple Weakly Singular Kernels</a></div></td>
 <td>Zhenyang Zhong et al.</td>
@@ -2954,11 +2960,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09173.html">The choice of viscous or viscoelastic models affects attenuation and velocity determination in simplified skull-mimicking digital phantoms</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
 <td>Samuel Clinard et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09173">2512.09173</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.03932.html">Memory-induced current reversal of Brownian motors</a></div></td>
-<td>Mateusz Wiśniewski et al.</td>
-<td><a href="http://arxiv.org/abs/2502.03932">2502.03932</a></td>
 </tr>
 </tbody></table>

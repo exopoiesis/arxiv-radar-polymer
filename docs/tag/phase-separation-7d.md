@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div></td>
-<td> Anjali et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35525">2611.35525</a></td>
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05404.html">Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach</a></div><div class="paper-tags"><a href="flory-huggins-7d.html">flory-huggins</a></div></td>
+<td>Ruo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05404">2612.05404</a></td>
 </tr>
 </tbody></table>

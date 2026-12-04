@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36270.html">Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
-<td>Maddalena Mattiello et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36270">2611.36270</a></td>
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06118.html">Observation of Conditional Hydrodynamic Brownian Motion</a></div></td>
+<td>Jason Boynewicz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06118">2612.06118</a></td>
 </tr>
 </tbody></table>

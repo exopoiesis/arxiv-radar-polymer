@@ -5,15 +5,39 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-03._
+_Updated 2026-12-04._
 
-**3806** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3811** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05404.html">Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach</a></div><div class="paper-tags"><a href="tag/flory-huggins-30d.html">flory-huggins</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Ruo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05404">2612.05404</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a> · <a href="tag/tem-30d.html">tem</a></div></td>
+<td>Nisha Pawar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05723.html">The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
+<td>Shiv Prakash Mishra et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05723">2612.05723</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06118.html">Observation of Conditional Hydrodynamic Brownian Motion</a></div><div class="paper-tags"><a href="tag/rheology-30d.html">rheology</a></div></td>
+<td>Jason Boynewicz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06118">2612.06118</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03157.html">Bacterial colonies with deformable cells: Order, defects, and persistent homology</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
@@ -25,6 +49,12 @@ _Updated 2026-12-03._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04040.html">Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
 <td>Xiaohan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04040">2612.04040</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04722.html">CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Ziyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04722">2612.04722</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>
@@ -163,35 +193,5 @@ _Updated 2026-12-03._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33988.html">Exploring Physical Mechanisms Underlying the Emergence of Collective Order</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
 <td>Yitong Cai et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33988">2611.33988</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34194.html">Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
-<td>Koduvayur A. Ramya et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34194">2611.34194</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34286.html">Collective relaxation dynamics and vitrification in hexatic smectic binary equimolar mixtures containing component with varying C$_3$F$_7$CH$_2$OC$_m$H$_{2m}$- chain length</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
-<td>Aleksandra Deptuch et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34286">2611.34286</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34310.html">Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/composites-30d.html">composites</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Kanhaiya Lal Chaurasiya et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34310">2611.34310</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34496.html">A search and multi-frequency study of curved parsec-scale jets in active galaxies</a></div><div class="paper-tags"><a href="tag/monte-carlo-30d.html">monte-carlo</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>V. A. Makeev et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34496">2611.34496</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34670.html">Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Luca Beber et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34670">2611.34670</a></td>
 </tr>
 </tbody></table>

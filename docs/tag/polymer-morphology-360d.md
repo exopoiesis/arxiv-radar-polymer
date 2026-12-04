@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-morphology — 360d</h1>
-  <span class="paper-count">211 papers</span>
+  <span class="paper-count">210 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <strong>360d</strong> <a href="polymer-morphology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1274,11 +1274,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09173.html">The choice of viscous or viscoelastic models affects attenuation and velocity determination in simplified skull-mimicking digital phantoms</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Samuel Clinard et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09173">2512.09173</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08080.html">Predicting interstitial elements in Refractory Complex Concentrated Alloys</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="tem-360d.html">tem</a></div></td>
-<td>Aomin Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08080">2512.08080</a></td>
 </tr>
 </tbody></table>

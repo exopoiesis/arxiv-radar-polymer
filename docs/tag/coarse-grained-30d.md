@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04722.html">CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a></div></td>
+<td>Ziyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04722">2612.04722</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Simon Gravelle et al.</td>
@@ -164,11 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09759.html">A Tight Hierarchy for Chain of Thought</a></div></td>
 <td>Thanh Le et al.</td>
 <td><a href="http://arxiv.org/abs/2611.09759">2611.09759</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05055.html">Ablating Design Choices for Protein Ensemble Generators Across Structural Regimes</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="saxs-30d.html">saxs</a></div></td>
-<td>Eoin Quinn et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05055">2611.05055</a></td>
 </tr>
 </tbody></table>

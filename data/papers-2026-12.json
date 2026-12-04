@@ -237,5 +237,139 @@
    "Processing, Manufacturing & Composites"
   ],
   "updated": "2026-12-02"
+ },
+ "2612.04722": {
+  "abstract": "An integer assignment can simplify constraints and restrict the remaining choices, providing information for subsequent predictions. We propose CGMD-IP, a masked discrete diffusion method for integer programming that uses these consequences throughout generation. Each intermediate state represents a partial assignment. A graph denoiser predicts unassigned values from the residual problem, while a controller applies bound propagation, objective-based dual fixing, residual-LP infeasibility checks, and bounded recovery. The base sampling chain uses no mixed-integer solver calls. We show that propagation preserves all feasible completions of the current partial assignment and that dual fixing preserves at least one optimal completion whenever one exists. On four binary benchmark families, CGMD-IP achieves the lowest mean reference gaps among the evaluated methods that generate complete assignments without mixed-integer solver calls. Across three training seeds, mean gaps to SCIP reference solutions range from 0.220\\% to 7.54\\%, with 100\\% observed feasibility on three families and 90.4\\% on capacitated facility location. The set-cover models also generate fully feasible outputs on larger instances without retraining, and CGMD-IP's samples serve as proposals for solver-assisted optimization.",
+  "authors": [
+   "Ziyi Zhang",
+   "Yorie Nakahira",
+   "Guannan Qu"
+  ],
+  "categories": [
+   "math.OC",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Ziyi Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.04722",
+  "primary_category": "math.OC",
+  "published": "2026-12-02",
+  "tags": [
+   "benchmarking",
+   "coarse-grained"
+  ],
+  "title": "CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.05404": {
+  "abstract": "Structurally symmetric multi-component Cahn-Hilliard equations with the Flory-Huggins potential model phase separation under the Gibbs simplex constraint. Logarithmic singularities ensure positivity of the order parameters, but make structure-preserving time discretizations difficult to solve. First-order convex splitting preserves the original free energy and is uniquely solvable for any time step size, yet each step requires a coupled singular nonlinear system whose cost grows rapidly with the number of components. The convex-splitting update is reformulated as a strictly convex minimization problem and solved by an alternating direction method of multipliers (ADMM). A tailored splitting decouples global linear operators from a pointwise simplex proximal for the logarithmic entropy, at a local cost linear in the number of components. Numerical solutions remain strictly positive without truncation or exterior regularization. A linear convergence rate is established for the ADMM iteration for any time step size on a fixed mesh. Numerical experiments confirm the predicted rates, temporal accuracy, positivity, and scalability with the number of components.",
+  "authors": [
+   "Ruo Li",
+   "Shengtong Liang",
+   "Xin Liu",
+   "Zhonghua Qiao"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Ruo Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.05404",
+  "primary_category": "math.NA",
+  "published": "2026-12-03",
+  "tags": [
+   "flory-huggins",
+   "phase-separation"
+  ],
+  "title": "Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05425": {
+  "abstract": "Flicker spectroscopy is a widely used approach to characterise the mechanical properties of soft biomolecular assemblies from their thermal shape fluctuations, but its application at the nanoscale has been limited by the spatial resolution of optical microscopy. Here, we couple Liquid-phase Transmission Electron Microscopy (LTEM) with Helfrich fluctuation analysis to extend flicker spectroscopy to individual assemblies in the 10-200 nm range. Access to wavevectors up to about 6 nm$^{-1}$, approximately 200-fold beyond the optical diffraction limit, enables direct extraction of bending rigidity $κ$ from short-wavelength shape fluctuations. After benchmarking the method against phosphatidylcholine liposomes ($κ\\approx 10\\,k_BT$), we investigated the mechanical properties of amyloidogenic oligomers (A$β$42, A$β$40, tau) and PEG-PLA polymer micelles. We found that the bending rigidity of A$β$42 oligomers increases with their size, whereas that of polymer micelles is largely size-independent. These results illustrate the potential of LTEM-based flicker spectroscopy to characterise the mechanical properties of individual nanoscale assemblies and their dependence on molecular composition, size and environment.",
+  "authors": [
+   "Nisha Pawar",
+   "Zahra Saeidikia",
+   "Juan Escudero González",
+   "Peifeng Xu",
+   "Michele Vendruscolo",
+   "Giuseppe Battaglia",
+   "Lorena Ruiz-Pérez"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "physics.bio-ph"
+  ],
+  "comment": "31 pages (22 main text + 9 Supplementary Information), 7 figures and 1 table in the main text, 5 figures and 1 table in the Supplementary Information",
+  "first_author": "Nisha Pawar",
+  "pdf_url": "http://arxiv.org/pdf/2612.05425",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-03",
+  "tags": [
+   "benchmarking",
+   "mechanical-properties",
+   "spectroscopy",
+   "tem"
+  ],
+  "title": "Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05723": {
+  "abstract": "We investigate, through computer simulations, the fluidization of a model active amorphous solid in a range of confinement geometries, focusing on how confinement size, shape, and persistence time of active forces jointly govern fluidization. Whereas for small persistence times, fluidization is suppressed analogously to the glass transition in confined liquids, for large persistence times the active force required for fluidization becomes strikingly non-monotonic with system size, as well as the anisotropy of the confinement geometry, suggesting the emergence of a dynamical length scale that competes with the confinement size. The system size at which fluidization is most facile scales with persistence time as a power law with exponent ~ 0.6, at variance with expectations based on earlier work. These results highlight the role of confinement size and geometry in determining fluidization of active solids, with implications, e.g., for biological assemblies in confined spaces.",
+  "authors": [
+   "Shiv Prakash Mishra",
+   "Rituparno Mandal",
+   "Srikanth Sastry"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Shiv Prakash Mishra",
+  "pdf_url": "http://arxiv.org/pdf/2612.05723",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-03",
+  "tags": [
+   "glass-transition"
+  ],
+  "title": "The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06118": {
+  "abstract": "We present experimental results for the dynamics of a non-Markovian Langevin system conditioned at multiple moments. By sub-sampling an equilibrium trajectory for specific velocities at multiple moments in time, we observe and mathematically describe the non-equilibrium relaxation of both a Brownian probe particle and its surrounding bath. We derive the necessary theoretical expressions to compute the mutual information between the history of a non-Markovian Langevin process and its future statistics. At the center of this analysis is the cross correlation between the thermal force and velocity of the Brownian particle. The resulting formalism is then applied to experimental data for a Brownian particle in an incompressible Newtonian fluid. The presented results should prove useful for the development of more sophisticated control protocols in non-Markovian environments and help explore stochastic environments in systems with more complex rheology.",
+  "authors": [
+   "Jason Boynewicz",
+   "Michael C. Thumann",
+   "Mark G. Raizen"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "15 pages, 7 figures",
+  "first_author": "Jason Boynewicz",
+  "pdf_url": "http://arxiv.org/pdf/2612.06118",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-03",
+  "tags": [
+   "rheology"
+  ],
+  "title": "Observation of Conditional Hydrodynamic Brownian Motion",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-03"
  }
 }

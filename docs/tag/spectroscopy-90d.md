@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a> · <a href="mechanical-properties-90d.html">mechanical-properties</a> · <a href="tem-90d.html">tem</a></div></td>
+<td>Nisha Pawar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01579.html">Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy</a></div><div class="paper-tags"><a href="band-gap-90d.html">band-gap</a> · <a href="nanocomposites-90d.html">nanocomposites</a> · <a href="polymer-degradation-90d.html">polymer-degradation</a></div></td>
 <td>T. S. Pinheiro et al.</td>
@@ -128,11 +134,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10204.html">Direct separation of intra- and inter-molecular contributions in pulse dipolar EPR experiments</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a></div></td>
 <td>Olga Vojtiskova et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10204">2609.10204</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04929.html">Liquid-liquid phase separation precedes crystallization in supercooled water-glycerol solutions</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a> · <a href="saxs-90d.html">saxs</a></div></td>
-<td>Iason Andronis et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04929">2609.04929</a></td>
 </tr>
 </tbody></table>
