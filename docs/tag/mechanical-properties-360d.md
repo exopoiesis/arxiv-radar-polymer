@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">491 papers</span>
+  <span class="paper-count">492 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,24 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="tem-360d.html">tem</a></div></td>
 <td>Nisha Pawar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05806.html">In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions</a></div></td>
+<td>Yanglei Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05806">2612.05806</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05822.html">Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver</a></div></td>
+<td>Yanglei Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05822">2612.05822</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05864.html">Coherent structures of purely elastic turbulence in pipe flow</a></div></td>
+<td>Keaton J. Burns et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05864">2612.05864</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>
@@ -2948,17 +2966,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11923.html">The role of the second normal stress difference in rod-climbing effect</a></div></td>
 <td>Rishabh More</td>
 <td><a href="http://arxiv.org/abs/2512.11923">2512.11923</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08456.html">Transition in elastic Dean flow: the centre-mode versus hoop-stress pathways</a></div></td>
-<td>P. S. D. Surya Phani Tej et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08456">2512.08456</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09173.html">The choice of viscous or viscoelastic models affects attenuation and velocity determination in simplified skull-mimicking digital phantoms</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Samuel Clinard et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09173">2512.09173</a></td>
 </tr>
 </tbody></table>

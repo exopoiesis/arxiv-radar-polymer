@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-morphology — 360d</h1>
-  <span class="paper-count">210 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <strong>360d</strong> <a href="polymer-morphology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1262,17 +1262,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15746.html">A Unified Generative-Predictive Framework for Deterministic Inverse Design</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="inverse-design-360d.html">inverse-design</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
 <td>Reza T. Batley et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15746">2512.15746</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06012.html">High-Throughput Unsupervised Profiling of the Morphology of 316L Powder Particles for Use in Additive Manufacturing</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
-<td>Emmanuel Akeweje et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06012">2512.06012</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09173.html">The choice of viscous or viscoelastic models affects attenuation and velocity determination in simplified skull-mimicking digital phantoms</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
-<td>Samuel Clinard et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09173">2512.09173</a></td>
 </tr>
 </tbody></table>

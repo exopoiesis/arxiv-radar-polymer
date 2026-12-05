@@ -348,6 +348,100 @@
   ],
   "updated": "2026-12-03"
  },
+ "2612.05806": {
+  "abstract": "MRI-derived measures of tissue volume, water diffusivity, myelin-associated macromolecular properties, and viscoelasticity provide complementary information about brain tissue. The limited spatial resolution of conventional magnetic resonance elastography (MRE) has hindered its integration with high-resolution multiparametric MRI. We developed a multifrequency 3D MRE sequence on a clinical 3 T scanner and combined it with T1-weighted, diffusion-weighted, and inhomogeneous magnetization transfer imaging. All four sequences used 3D acquisitions with 1-mm isotropic resolution and whole-brain coverage. We applied the protocol in 28 healthy volunteers (8 female) aged 23-62 years. Older age was associated with lower global shear wave speed ($β= -0.011$ m/s per decade, $q_{\\mathrm{BH}} = 0.046$) and phase angle ($β= -0.012$ per decade, $q_{\\mathrm{BH}} < 0.001$). We clustered interregional correlation matrices for each imaging measure across 14 brain regions and combined the clustering assignments in co-association matrices. Three region pairs showed mean co-association values above 0.70: cerebellar cortex and cerebellar white matter, hippocampus and amygdala, and putamen and pallidum. The anatomical proximity and established functional connections of these pairs suggest that their coordinated biophysical profiles reflect regional brain organization. This approach provides a basis for studying mechano-structural coordination across brain regions at high spatial resolution.",
+  "authors": [
+   "Yanglei Wu",
+   "Yishi Wang",
+   "Jakob Schattenfroh",
+   "Tom Meyer",
+   "Carsten Warmuth",
+   "Jakob Ludwig",
+   "Michael Fedders",
+   "Mehrgan Shahryari",
+   "Melanie Estrella",
+   "Guillaume Fle",
+   "Lynn Savic",
+   "Ingolf Sack",
+   "Jing Guo"
+  ],
+  "categories": [
+   "physics.med-ph"
+  ],
+  "comment": null,
+  "first_author": "Yanglei Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.05806",
+  "primary_category": "physics.med-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05822": {
+  "abstract": "Purpose: To improve the anatomical fidelity of multifrequency liver magnetic resonance elastography (MRE) by suppressing blood signal and reducing artifacts at vessel-parenchyma interfaces. Methods: We used a numerical liver phantom to investigate artifacts caused by shear vibrations in major hepatic vessels. Fifteen healthy volunteers underwent multifrequency liver MRE with and without blood signal suppression using delay alternating with nutation for tailored excitation (DANTE). Frequency-averaged maps of shear wave speed (SWS), a proxy for stiffness, and loss angle ($φ$) of the complex shear modulus were analyzed separately at low (10-25 Hz) and high (30-60 Hz) vibration frequencies. We assessed agreement between acquisitions after excluding vessel-affected voxels and quantified the extent of vessel-related artifacts. Results: In simulations, blood signal suppression reduced reconstruction artifacts near vessel-parenchyma interfaces. Blood-related SWS errors decreased at all simulated frequencies, with the largest absolute reduction at 10 Hz. In vivo, DANTE-MRE significantly reduced vessel-affected areas by 29.6% at high frequencies and 25.9% at low frequencies. SWS and $φ$ were similar with and without blood suppression at high frequencies. Both were approximately 9% lower with blood suppression at low frequencies despite comparable noise levels. Conclusion: DANTE-MRE reduces vessel-related reconstruction artifacts and improves the anatomical fidelity of liver MRE maps. Lower SWS and $φ$ after blood suppression at low frequencies suggest that blood contributes to apparent tissue viscoelasticity, potentially through frequency-dependent fluid-solid interactions.",
+  "authors": [
+   "Yanglei Wu",
+   "Hossein S. Aghamiry",
+   "Jakob Schattenfroh",
+   "Carsten Warmuth",
+   "Yikun Wang",
+   "Lynn Savic",
+   "Rolf Reiter",
+   "Jing Guo",
+   "Ingolf Sack"
+  ],
+  "categories": [
+   "physics.med-ph"
+  ],
+  "comment": null,
+  "first_author": "Yanglei Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.05822",
+  "primary_category": "physics.med-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05864": {
+  "abstract": "We report coherent structures in viscoelastic pipe flow at vanishingly small Reynolds number. Using linear stability analysis and large-scale direct numerical simulations of a model polymer solution, we show that the flow organizes into axisymmetric nonlinear traveling waves known as \"narwhals\". These states emerge regardless of whether the laminar flow is linearly stable or subject to a weak, purely elastic center-mode instability promoted by shear thinning. In sufficiently long pipes, narwhals become localized and, in contrast to their planar counterparts, remain stable against fully three-dimensional perturbations. Our results indicate that these robust traveling waves should be directly observable in pipe-flow experiments using dilute polymer solutions. We hypothesize that purely elastic turbulence in a pipe is organized around such persistent coherent structures, with chaotic dynamics arising from their relative collective motion rather than from an instability of the individual structures.",
+  "authors": [
+   "Keaton J. Burns",
+   "Jeffrey S. Oishi",
+   "Calum S. Skene",
+   "Daniel Lecoanet",
+   "Benjamin P. Brown",
+   "Moritz Linkmann",
+   "Geoffrey M. Vasil",
+   "Alexander Morozov"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cond-mat.soft"
+  ],
+  "comment": "9 pages, 4 figures",
+  "first_author": "Keaton J. Burns",
+  "pdf_url": "http://arxiv.org/pdf/2612.05864",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-03",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Coherent structures of purely elastic turbulence in pipe flow",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.06118": {
   "abstract": "We present experimental results for the dynamics of a non-Markovian Langevin system conditioned at multiple moments. By sub-sampling an equilibrium trajectory for specific velocities at multiple moments in time, we observe and mathematically describe the non-equilibrium relaxation of both a Brownian probe particle and its surrounding bath. We derive the necessary theoretical expressions to compute the mutual information between the history of a non-Markovian Langevin process and its future statistics. At the center of this analysis is the cross correlation between the thermal force and velocity of the Brownian particle. The resulting formalism is then applied to experimental data for a Brownian particle in an incompressible Newtonian fluid. The presented results should prove useful for the development of more sophisticated control protocols in non-Markovian environments and help explore stochastic environments in systems with more complex rheology.",
   "authors": [

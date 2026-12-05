@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">114 papers</span>
+  <span class="paper-count">113 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -692,11 +692,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.10503.html">Superconductivity in imbalanced bilayer Hubbard model: enhanced $d$-wave and weakened $s^\pm$-wave pairing</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
 <td>Ziying Jia et al.</td>
 <td><a href="http://arxiv.org/abs/2508.10503">2508.10503</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.09468.html">A Probabilistic Framework for Predicting Spatiotemporal Intensity and Variability of Outdoor Thermal Comfort</a></div></td>
-<td>Shisheng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2509.09468">2509.09468</a></td>
 </tr>
 </tbody></table>

@@ -5,9 +5,9 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-04._
+_Updated 2026-12-05._
 
-**3811** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3814** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -31,6 +31,24 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05723.html">The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
 <td>Shiv Prakash Mishra et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05723">2612.05723</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05806.html">In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Yanglei Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05806">2612.05806</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05822.html">Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Yanglei Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05822">2612.05822</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05864.html">Coherent structures of purely elastic turbulence in pipe flow</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Keaton J. Burns et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05864">2612.05864</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -175,23 +193,5 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33770.html">Solvent-Mediated Disintegration of a Vitrimer Network</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Manoj K Patel et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33770">2611.33770</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33807.html">Controlling truncation errors in loop tensor network renormalization</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Rikuto Fushio et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33807">2611.33807</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33961.html">AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
-<td>Ao Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33961">2611.33961</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33988.html">Exploring Physical Mechanisms Underlying the Emergence of Collective Order</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Yitong Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33988">2611.33988</a></td>
 </tr>
 </tbody></table>

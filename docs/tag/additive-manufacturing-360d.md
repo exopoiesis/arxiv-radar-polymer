@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">187 papers</span>
+  <span class="paper-count">185 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1124,17 +1124,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10116.html">Fast Functionally Redundant Inverse Kinematics for Robotic Toolpath Optimisation in Manufacturing Tasks</a></div></td>
 <td>Andrew Razjigaev et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10116">2512.10116</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06012.html">High-Throughput Unsupervised Profiling of the Morphology of 316L Powder Particles for Use in Additive Manufacturing</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Emmanuel Akeweje et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06012">2512.06012</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09154.html">PILLTOP: Multi-Material Topology Optimization of Polypills for Prescribed Drug-Release Kinetics</a></div></td>
-<td>Rahul Kumar Padhy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09154">2512.09154</a></td>
 </tr>
 </tbody></table>
