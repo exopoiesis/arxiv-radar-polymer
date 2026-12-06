@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>thermal-conductivity — 360d</h1>
-  <span class="paper-count">50 papers</span>
+  <span class="paper-count">48 papers</span>
   <nav class="window-nav"><a href="thermal-conductivity-7d.html">7d</a> <a href="thermal-conductivity-30d.html">30d</a> <a href="thermal-conductivity-90d.html">90d</a> <strong>360d</strong> <a href="thermal-conductivity-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -302,17 +302,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.03372.html">Optimal Sizing and Material Choice for Additively Manufactured Compact Plate Heat Exchangers</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
 <td>Mehmet Basaran et al.</td>
 <td><a href="http://arxiv.org/abs/2504.03372">2504.03372</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.02683.html">Transient thermal analysis of a bi-layered composites with the dual-reciprocity inclusion-based boundary element method</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
-<td>Chunlin Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2508.02683">2508.02683</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15746.html">A Unified Generative-Predictive Framework for Deterministic Inverse Design</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="inverse-design-360d.html">inverse-design</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Reza T. Batley et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15746">2512.15746</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">288 papers</span>
+  <span class="paper-count">284 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1718,29 +1718,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10577.html">Binding of holes and competing spin-charge order in simple and extended Hubbard model on cylindrical lattice: An exact diagonalization study</a></div></td>
 <td>Md Fahad Equbal et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10577">2512.10577</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.10705.html">Metastable phase separation and information retrieval in multicomponent mixtures</a></div></td>
-<td>Rodrigo Braz Teixeira et al.</td>
-<td><a href="http://arxiv.org/abs/2509.10705">2509.10705</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09306.html">Modified Kondorsky Domain Reversal in Microstructured Phase-Separated Manganites</a></div></td>
-<td>Monique Kubovsky et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09306">2512.09306</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09500.html">Breaking the Logarithmic Barrier: Activity-Induced Recovery of Phase Separation Dynamics in Confined Geometry</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Preethi M et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09500">2512.09500</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10108.html">Hydrodynamics of Multi-Species Driven Diffusive Systems with Open Boundaries: A Two-Tasep Study</a></div></td>
-<td>Ali Zahra</td>
-<td><a href="http://arxiv.org/abs/2512.10108">2512.10108</a></td>
 </tr>
 </tbody></table>

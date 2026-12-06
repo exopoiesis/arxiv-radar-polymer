@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>coarse-grained — 360d</h1>
-  <span class="paper-count">184 papers</span>
+  <span class="paper-count">183 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <strong>360d</strong> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1112,11 +1112,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16499.html">Timelike Entanglement Entropy and Renormalization Group Flow Irreversibility</a></div></td>
 <td>Dimitrios Giataganas</td>
 <td><a href="http://arxiv.org/abs/2512.16499">2512.16499</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10131.html">Generative Modeling of Entangled Polymers with a Distance-Based Variational Autoencoder</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Pietro Chiarantoni et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10131">2512.10131</a></td>
 </tr>
 </tbody></table>
