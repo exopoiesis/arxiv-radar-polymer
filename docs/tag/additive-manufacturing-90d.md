@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06976.html">Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
+<td>Rakibul Islam Kanak et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06976">2612.06976</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04040.html">Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing</a></div></td>
 <td>Xiaohan Li et al.</td>
@@ -224,11 +230,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.22268.html">Efficient spectral Galerkin framework for nonlinear transient heat transfer in finite domains</a></div></td>
 <td>Théo Andrieux et al.</td>
 <td><a href="http://arxiv.org/abs/2609.22268">2609.22268</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07337.html">Elastoplastic inherent strain-based topology optimization for residual stress reduction in metal additive manufacturing</a></div></td>
-<td>Takao Miki et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07337">2609.07337</a></td>
 </tr>
 </tbody></table>

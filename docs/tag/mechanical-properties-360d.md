@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">492 papers</span>
+  <span class="paper-count">489 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2948,23 +2948,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11789.html">The Gevrey class of the Euler-Bernoulli beam model with singularities</a></div></td>
 <td>Jaime E. Munoz Rivera et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11789">2512.11789</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.18565.html">A Physics-Informed Neural Network Framework for Simulating Creep Buckling in Growing Viscoelastic Biological Tissues</a></div></td>
-<td>Zhongya Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2506.18565">2506.18565</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10905.html">Viscoelastic hydrodynamics of charged black holes</a></div></td>
-<td>Richard A. Davison et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10905">2512.10905</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11923.html">The role of the second normal stress difference in rod-climbing effect</a></div></td>
-<td>Rishabh More</td>
-<td><a href="http://arxiv.org/abs/2512.11923">2512.11923</a></td>
 </tr>
 </tbody></table>

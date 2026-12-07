@@ -465,5 +465,233 @@
    "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-03"
+ },
+ "2612.06400": {
+  "abstract": "We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detector error model, the partition function of each logical sector is rewritten as a cluster expansion of a hard-core polymer gas whose polymers are connected sets of faults. The resulting structure is a sum over the set partitions of the fired detectors in which each block of a partition is weighted by a syndrome-independent coupling, namely a connected correlation function of the noise. Truncating the couplings at a weight cutoff, and truncating the sum over partitions around its saddle point, produces a hierarchy of decoders: minimum-weight clustering, which generalizes matching from pairs of defects to correlated faults of any size, and the \"cluster-swap\" decoder, which adds to it the gas of fluctuations around the lightest partition. On the rotated surface code under uniform circuit-level noise we find for the cluster-swap decoder a threshold of $p_{\\text{th}} = 0.962(3)$%, against 0.795(1)% for minimum-weight perfect matching and 0.899(1)% for correlated matching, and an error suppression factor of $Λ= 9.5(2)$ at a physical error rate of $p = 0.2$%. Most importantly, the cluster-swap decoder closes between 82% and 99.6% of the gap between the most-likely-error decoder, which is itself commonly described as near-optimal, and the exact maximum-likelihood decoder, at every point examined from $d = 5$ through $d = 15$: it is nearly optimal.",
+  "authors": [
+   "Nicholas Agia"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "22+5 pages, 16 figures, 9 tables",
+  "first_author": "Nicholas Agia",
+  "pdf_url": "http://arxiv.org/pdf/2612.06400",
+  "primary_category": "quant-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06482": {
+  "abstract": "Outdoor terahertz (THz) links are simultaneously impaired by free-space path loss, fog-induced molecular attenuation, beam misalignment, and mixture-Gamma (MG) small-scale fading. However, existing analytical frameworks typically treat these impairments separately, resulting in an incomplete characterization of performance. This paper develops the first unified statistical framework for composite outdoor THz channels that jointly captures all four impairments. Specifically, we derive closed-form expressions for both the probability density function (PDF) and the moment-generating function (MGF) of the instantaneous signal-to-noise ratio (SNR) in terms of the $I$-function, thereby providing a complete statistical characterization of the composite channel. Building on these results, we obtain exact closed-form expressions for the average bit error rate (BER), outage probability, and ergodic capacity. As the principal theoretical contribution, we derive a new asymptotic expansion of the $I$-function in the vicinity of the origin and apply it to obtain tractable high-SNR approximations for these performance metrics. The resulting asymptotic expressions reveal the dominant impairments and scaling behavior of outdoor THz channels, while the MGF formulation provides a computationally efficient and independently verifiable alternative to the PDF-based analysis. Extensive Monte Carlo simulations confirm the accuracy of the proposed analytical framework over a wide range of channel and system parameters.",
+  "authors": [
+   "Almutasem Bellah Enad",
+   "Chintha Tellambura"
+  ],
+  "categories": [
+   "eess.SP"
+  ],
+  "comment": null,
+  "first_author": "Almutasem Bellah Enad",
+  "pdf_url": "http://arxiv.org/pdf/2612.06482",
+  "primary_category": "eess.SP",
+  "published": "2026-12-03",
+  "tags": [
+   "composites",
+   "monte-carlo"
+  ],
+  "title": "Unified Statistical Analysis of Outdoor THz Links Under Joint Path Loss, Fog, Misalignment, and Mixture-Gamma Fading",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06661": {
+  "abstract": "Bayesian optimisation (BO) can find better molecules and materials from fewer costly experiments, but it ignores what decades of chemical literature already know about which molecular features drive a target property. We propose Literature-Grounded Bayesian Optimisation (Literature-BO), which channels that published knowledge into the optimisation loop: a retrieval-augmented LLM mines a corpus for verified claims about which interpretable descriptors drive the target, and those claims reshape the GP kernel and, through a partition of the candidates whose influence the labelled data alone switch on, steer the acquisition rule along the descriptors the literature flags. Across three scarce, expensive-to-label domains (PFAS acute toxicity, polymer membrane CO2 permeability, and FreeSolv hydration free energy) and three local LLMs (Mistral-7B-Instruct, Llama-3.1-8B, Qwen2.5-3B), Literature-BO reaches the highest top-found property value on most of the benchmarks, clearly on the two where the fingerprint surrogate is signal-starved, and level with plain BO on the third, where every GP-based method already sits at the pool optimum. This holds under a strict scarcity constraint that prior LLM-in-BO methods break: obtaining one measured label can take days or weeks, yet existing approaches lean on many oracle queries or long in-context histories, exactly the resource that is unavailable when labels are scarce. Literature-BO's LLM never spends an oracle query; it acts only inside the surrogate and acquisition rule, so Literature-BO keeps exactly the label budget of plain BO. Every claim is kept faithful to a citable passage, so the domain knowledge that enters the loop is grounded and verifiable.",
+  "authors": [
+   "Onur Boyar",
+   "Lisa Hamada",
+   "Seiji Takeda"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "31 pages (including appendices), 6 figures, 11 tables",
+  "first_author": "Onur Boyar",
+  "pdf_url": "http://arxiv.org/pdf/2612.06661",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "benchmarking",
+   "membranes"
+  ],
+  "title": "Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery",
+  "topics": [
+   "Generative Design & Inverse Design",
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06908": {
+  "abstract": "Amorphous solids exhibit unique thermal transport properties that are attractive for exploring fundamental aspects of thermal physics and also for nanoelectronic applications. Although strontium titanate (SrTiO$_3$) is integrated on silicon in oxide electronics and its amorphous form is used in resistive-switching devices, the heat transport mechanisms of amorphous SrTiO$_3$ remain poorly understood. We employ time-domain thermoreflectance to measure the thermal conductivity and thermal boundary conductance of ultrathin (2-8 nm) crystalline and amorphous SrTiO$_3$ (c- and a-SrTiO$_3$) films that are sandwiched between a Pt transducer and a Si substrate. For c-SrTiO$_3$, the thermal conductivity is estimated to be $\\sim$2 W m$^{-1}$ K$^{-1}$, which is lower than the bulk value due to boundary scattering. Changes in the structural network and reduced packing density in a-SrTiO$_3$ may contribute to the exceptionally low thermal conductivity through enhanced anharmonic vibrations and vibrational scattering. Interestingly, the apparent thermal conductivity of the Si substrate varies with the crystallinity and thickness of the overlying SrTiO$_3$ layer. This variation does not correlate directly with the effective thermal boundary conductance and may instead be related to the spectral phonon transmission from Pt into Si, which depends on the interfacial characteristics. These results suggest that understanding nanoscale thermal transport in amorphous materials and multilayer heterostructures requires consideration of not only phonon scattering within interfacial films but also the spectral characteristics of phonons transmitted across interfaces.",
+  "authors": [
+   "D. G. Jeong",
+   "Yeon Jong Jin",
+   "D. J. Kim",
+   "Catherine Dubourdieu",
+   "Jong Seok Lee"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall",
+   "physics.app-ph"
+  ],
+  "comment": "21 pages, 4 figures. Supporting Information available upon request",
+  "first_author": "D. G. Jeong",
+  "pdf_url": "http://arxiv.org/pdf/2612.06908",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "crystallinity",
+   "thermal-conductivity"
+  ],
+  "title": "Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$_3$ films on Si substrate",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06952": {
+  "abstract": "Many biochemical processes, including product synthesis and kinetic proofreading, proceed through repeated reaction cycles. The fluxes through these cycles help determine how probability flows are distributed among competing pathways, and thus affect the function of a nonequilibrium network. Stationary edge currents describe net probability transport, but do not distinguish the rates at which different directed cycles are completed. Here we study stationary cycle fluxes, defined as the long-time completion rates of directed simple cycles, in finite irreducible continuous-time Markov networks. We show that as a single directed transition rate is varied, the joint response of stationary cycle fluxes, edge currents, and state probabilities traces a straight line. Each observable is a fractional-linear function of the controlled rate, with a common denominator across all observables. When $n$ directed rates are varied simultaneously, their joint response lies in an affine subspace of dimension at most $2^n-1$. We also show that perturbations within one of two modules connected by a single bidirectional bridge rescale all cycle fluxes in the other by a common factor, and that scaling outgoing rates at selected states, motivated by state-energy perturbations, rescales all cycle fluxes throughout the network. A five-state example attains the bound for $n=2$, showing that the cycle-flux response can have a larger affine dimension than the edge-current response. An adapted kinetic model of T7 DNA polymerase illustrates these relations for productive nucleotide incorporation and exonuclease proofreading during DNA replication. These results constrain how activity is redistributed among functional pathways under changes in reaction rates.",
+  "authors": [
+   "Yiran Qiu",
+   "Hao Ge"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "physics.chem-ph"
+  ],
+  "comment": "13 pages, 5 figures",
+  "first_author": "Yiran Qiu",
+  "pdf_url": "http://arxiv.org/pdf/2612.06952",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Mutual Linearity and Multilinearity of Cycle Fluxes in Nonequilibrium Networks",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06976": {
+  "abstract": "Multi-metal additive manufacturing and dissimilar-metal welding join metals such as Cu and steel, where incomplete mixing in the melt pool determines the interface composition. A Cu-steel gas tungsten arc weld showed a Fe-rich peninsula protruding from the steel side and an irregular Cu-rich beach along the Cu side, hypothesised to form because liquid steel carried into cooler weld liquid freezes before it mixes, while weld liquid pushed into an unmixed Cu layer freezes as intrusions. We test this mechanism with a quasi-two-dimensional melt-pool model in our in-house solver PHOENIX, solving heat transfer, Marangoni flow and Fe transport with Cu-Fe liquid fractions from CALPHAD. After benchmarking nine advection schemes, we use WENO5-Z with flux-corrected transport, which preserves sharp composition fronts without artificially sharpening smooth profiles. We simulate the weld with the measured Marangoni stress and with it reduced to 1-10% by O and S. Behind the arc the weld liquid cools below the Fe liquidus (1811 K) within 1.2 mm. As the stress rises from 1 to 100%, a mixing number rises from 8 to 125 while the dimensionless superheat of the steel-side liquid falls from 2.1 to 0.9. A steady Fe-rich peninsula forms at 10% stress, where the steel-side liquid is about 165 K above the liquidus; at 1% it mixes where it melts, and at full stress the flow mixes it before it freezes. Forward jumps of the torch do not enlarge the peninsula. A Cu-rich beach forms in all cases. The peninsula thus forms only in a window of flow strength, suggesting O and S weakened the Marangoni stress in the measured weld.",
+  "authors": [
+   "Rakibul Islam Kanak",
+   "Zhengtao Gan"
+  ],
+  "categories": [
+   "physics.app-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "11 pages, 6 figures. Submitted to ASME MSEC 2027",
+  "first_author": "Rakibul Islam Kanak",
+  "pdf_url": "http://arxiv.org/pdf/2612.06976",
+  "primary_category": "physics.app-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "additive-manufacturing",
+   "benchmarking"
+  ],
+  "title": "Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07420": {
+  "abstract": "We present the results of a detailed study of the $O(N)$-symmetric complex cubic model using the $1/N$ expansion method. A distinctive feature of this model is the absence of a $1/N$ correction to the basic vertex, which allows us to calculate the critical exponents of both fundamental fields up to order $1/N^3$, as well as the scaling dimensions of a number of low-dimension composite operators. We find that, as a rule, scaling dimensions diverge as $d \\to 3$, and we discuss the nature of such divergences as well as possible ways to address them.",
+  "authors": [
+   "John A. Gracey",
+   "Alexander N. Manashov",
+   "Sven-Olaf Moch",
+   "Leonid A. Shumilov"
+  ],
+  "categories": [
+   "hep-th",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "23 pages, 10 figures, 1 table",
+  "first_author": "John A. Gracey",
+  "pdf_url": "http://arxiv.org/pdf/2612.07420",
+  "primary_category": "hep-th",
+  "published": "2026-12-04",
+  "tags": [
+   "composites"
+  ],
+  "title": "Complex cubic model at order $1/N^3$",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07438": {
+  "abstract": "The competition between thermal fluctuations and quenched disorder in polymerized membranes gives rise to a wrinkling transition between a thermal flat phase and a flat glass. We investigate the associated infrared scaling directly at $d=2$ using self-consistent Schwinger-Dyson equations. Beyond leading screening, a consistently organized next-to-leading-order skeleton closure recovers a physical finite-temperature, finite-disorder critical scaling solution. In the flat glass, the same closure resolves distinct thermal and frozen anomalous exponents and favors the infrared dominance of quenched fluctuations. These results provide an independent nonperturbative description of essential features of wrinkling criticality.",
+  "authors": [
+   "Simon Metayer"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.soft",
+   "hep-th"
+  ],
+  "comment": "5 pages letter, 2 figures, 2 tables in end matter, 14 pages ancillary file. LaTeX files with feynMF",
+  "first_author": "Simon Metayer",
+  "pdf_url": "http://arxiv.org/pdf/2612.07438",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-04",
+  "tags": [
+   "membranes"
+  ],
+  "title": "Wrinkling Criticality in Disordered Membranes from Schwinger-Dyson Equations",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07759": {
+  "abstract": "Poly(methyl methacrylate) (PMMA) doped with luminescent lanthanide complexes combines visible transparency and red emission with the low terahertz (THz) losses of the polymer host matrix, but the effect of the dopant on the THz response has received little attention. Here, the THz optical and dielectric properties of drop-cast PMMA films containing 0, 1 and 10 wt% of the [Eu(nta)$_3$(phen)] complex were determined by THz time-domain spectroscopy between 0.5 and 5 THz. The pristine film has a refractive index of about 1.53 and an absorption coefficient of about 13 cm$^{-1}$ at 1 THz, and shows a broad absorption band near 3 THz associated with the low-frequency vibrational dynamics of the glassy polymer matrix. Incorporating the complex lowers the refractive index to about 1.34 and 1.28 at 1 and 10 wt%, with most of the reduction already at 1 wt%. The complex also increases the absorption below about 1.5 THz, so that the loss tangent at 0.5 THz rises from about 0.05 to 0.12 and 0.16. This additional absorption lowers the effective exponent of the disorder-induced absorption from 1.33 to 0.79 at 1 wt%, while the band near 3 THz becomes weaker. These findings suggest that the complex modifies the PMMA matrix during film formation, and they quantify the THz losses that accompany the luminescent functionality of these doped films.",
+  "authors": [
+   "Raiane S. de Araújo",
+   "Nicolas M. Kawahala",
+   "Ricardo K. Machado",
+   "Felipe S. M. Canisares",
+   "Tayne P. Pereira",
+   "Hermi F. Brito",
+   "Airton G. Bispo-Jr",
+   "Felix G. G. Hernandez"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Raiane S. de Araújo",
+  "pdf_url": "http://arxiv.org/pdf/2612.07759",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "dielectric-properties",
+   "spectroscopy"
+  ],
+  "title": "Effect of Eu(III) complex incorporation on the terahertz dielectric response of PMMA films",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-04"
  }
 }

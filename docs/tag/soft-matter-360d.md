@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>soft-matter — 360d</h1>
-  <span class="paper-count">45 papers</span>
+  <span class="paper-count">44 papers</span>
   <nav class="window-nav"><a href="soft-matter-7d.html">7d</a> <a href="soft-matter-30d.html">30d</a> <a href="soft-matter-90d.html">90d</a> <strong>360d</strong> <a href="soft-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -278,11 +278,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15608.html">Determining the chemical potential via universal density functional learning</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Florian Sammüller et al.</td>
 <td><a href="http://arxiv.org/abs/2506.15608">2506.15608</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.18382.html">Bridging the Gap Between Avalanche Relaxation and Yielding Rheology</a></div></td>
-<td>Leonardo Relmucao-Leiva et al.</td>
-<td><a href="http://arxiv.org/abs/2504.18382">2504.18382</a></td>
 </tr>
 </tbody></table>

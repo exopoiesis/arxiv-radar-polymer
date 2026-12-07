@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">284 papers</span>
+  <span class="paper-count">282 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1706,17 +1706,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13071.html">3D lattice Monte Carlo modeling of morphology formation of Si/SiOx nanocomposites during phase separation of nonstoichiometric Si oxide films</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
 <td>Ivan Oliinyk et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13071">2512.13071</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.09444.html">Spatial and Temporal Cluster Tomography of Active Matter</a></div></td>
-<td>Leone V. Luzzatto et al.</td>
-<td><a href="http://arxiv.org/abs/2511.09444">2511.09444</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10577.html">Binding of holes and competing spin-charge order in simple and extended Hubbard model on cylindrical lattice: An exact diagonalization study</a></div></td>
-<td>Md Fahad Equbal et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10577">2512.10577</a></td>
 </tr>
 </tbody></table>

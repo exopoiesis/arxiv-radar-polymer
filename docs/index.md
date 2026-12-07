@@ -5,15 +5,57 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-06._
+_Updated 2026-12-07._
 
-**3814** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3823** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/membranes-30d.html">membranes</a></div></td>
+<td>Onur Boyar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06661">2612.06661</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06908.html">Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$_3$ films on Si substrate</a></div><div class="paper-tags"><a href="tag/crystallinity-30d.html">crystallinity</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
+<td>D. G. Jeong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06908">2612.06908</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06952.html">Mutual Linearity and Multilinearity of Cycle Fluxes in Nonequilibrium Networks</a></div></td>
+<td>Yiran Qiu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06952">2612.06952</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06976.html">Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Rakibul Islam Kanak et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06976">2612.06976</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07420.html">Complex cubic model at order $1/N^3$</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
+<td>John A. Gracey et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07420">2612.07420</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07438.html">Wrinkling Criticality in Disordered Membranes from Schwinger-Dyson Equations</a></div><div class="paper-tags"><a href="tag/membranes-30d.html">membranes</a></div></td>
+<td>Simon Metayer</td>
+<td><a href="http://arxiv.org/abs/2612.07438">2612.07438</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07759.html">Effect of Eu(III) complex incorporation on the terahertz dielectric response of PMMA films</a></div><div class="paper-tags"><a href="tag/dielectric-properties-30d.html">dielectric-properties</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
+<td>Raiane S. de Araújo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07759">2612.07759</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05404.html">Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach</a></div><div class="paper-tags"><a href="tag/flory-huggins-30d.html">flory-huggins</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
@@ -55,6 +97,18 @@ _Updated 2026-12-06._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06118.html">Observation of Conditional Hydrodynamic Brownian Motion</a></div><div class="paper-tags"><a href="tag/rheology-30d.html">rheology</a></div></td>
 <td>Jason Boynewicz et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06118">2612.06118</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06400.html">Cluster Decoders Part I: Near-Optimality on the Surface Code</a></div></td>
+<td>Nicholas Agia</td>
+<td><a href="http://arxiv.org/abs/2612.06400">2612.06400</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06482.html">Unified Statistical Analysis of Outdoor THz Links Under Joint Path Loss, Fog, Misalignment, and Mixture-Gamma Fading</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Almutasem Bellah Enad et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06482">2612.06482</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -139,59 +193,5 @@ _Updated 2026-12-06._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.37225.html">Dynamic Video Recognition from Water Chip</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
 <td>Kangchen Xiong et al.</td>
 <td><a href="http://arxiv.org/abs/2611.37225">2611.37225</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/polymerization-30d.html">polymerization</a></div></td>
-<td>Varun Ajith et al.</td>
-<td><a href="http://arxiv.org/abs/2611.37252">2611.37252</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35525.html">Sampling and Interpolation for a Non-Doubling Measure under Suitable Conditions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td> Anjali et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35525">2611.35525</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35661.html">Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/tem-30d.html">tem</a></div></td>
-<td>Katsuaki Nakazawa et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35661">2611.35661</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36158.html">Hydrogel swelling in the osmosis-dominated regime</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
-<td>Ellen M. Jolley et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36158">2611.36158</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.36270.html">Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
-<td>Maddalena Mattiello et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36270">2611.36270</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33557.html">DiffER$^2$: Diffusion Ensembles for Retrosynthesis Prediction with SMILES Adapted Particle Guidance</a></div><div class="paper-tags"><a href="tag/diffusion-model-30d.html">diffusion-model</a></div></td>
-<td>Sean Current et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33557">2611.33557</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33569.html">Noise-induced Extinction in Hierarchical Food Webs</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Varun Nevash et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33569">2611.33569</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33740.html">Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Xiangting Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33740">2611.33740</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33770.html">Solvent-Mediated Disintegration of a Vitrimer Network</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Manoj K Patel et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33770">2611.33770</a></td>
 </tr>
 </tbody></table>

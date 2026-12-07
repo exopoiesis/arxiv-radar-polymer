@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="membranes-30d.html">membranes</a></div></td>
+<td>Onur Boyar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06661">2612.06661</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06976.html">Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Rakibul Islam Kanak et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06976">2612.06976</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a> · <a href="spectroscopy-30d.html">spectroscopy</a> · <a href="tem-30d.html">tem</a></div></td>
 <td>Nisha Pawar et al.</td>
@@ -116,17 +128,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10517.html">Spatiotemporal Energy Consistency Enables Reliable Coarse-Grained Molecular Dynamics from Diffusion Models</a></div><div class="paper-tags"><a href="coarse-grained-30d.html">coarse-grained</a> · <a href="diffusion-model-30d.html">diffusion-model</a> · <a href="mlff-30d.html">mlff</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Yang Nie et al.</td>
 <td><a href="http://arxiv.org/abs/2611.10517">2611.10517</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09667.html">Cavity-QED Molecular Dynamics: An eT-i-PI Interface for Ab Initio Cavity Born-Oppenheimer Dynamics and Joint Nuclear-Photon Path-Integral Sampling</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Giuseppe Cassone</td>
-<td><a href="http://arxiv.org/abs/2611.09667">2611.09667</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10267.html">Match the Geometry Before the Surrogate: Extreme Low-Budget Optimization in High Dimensions</a></div><div class="paper-tags"><a href="bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="selfies-30d.html">selfies</a></div></td>
-<td>Michal Průšek et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10267">2611.10267</a></td>
 </tr>
 </tbody></table>

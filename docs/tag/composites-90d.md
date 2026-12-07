@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>composites — 90d</h1>
-  <span class="paper-count">36 papers</span>
+  <span class="paper-count">37 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <strong>90d</strong> <a href="composites-360d.html">360d</a> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07420.html">Complex cubic model at order $1/N^3$</a></div></td>
+<td>John A. Gracey et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07420">2612.07420</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06482.html">Unified Statistical Analysis of Outdoor THz Links Under Joint Path Loss, Fog, Misalignment, and Mixture-Gamma Fading</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Almutasem Bellah Enad et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06482">2612.06482</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="gnn-90d.html">gnn</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
@@ -224,11 +236,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10188.html">Topology-dependent mixing of knots in flexible polymer chains</a></div><div class="paper-tags"><a href="coarse-grained-90d.html">coarse-grained</a></div></td>
 <td>Souradeep Sengupta et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10188">2609.10188</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07830.html">Exact fermionic dual of the Bose-Hubbard model</a></div></td>
-<td>Lei Su et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07830">2609.07830</a></td>
 </tr>
 </tbody></table>

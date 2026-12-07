@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>nanocomposites — 360d</h1>
-  <span class="paper-count">40 papers</span>
+  <span class="paper-count">39 papers</span>
   <nav class="window-nav"><a href="nanocomposites-7d.html">7d</a> <a href="nanocomposites-30d.html">30d</a> <a href="nanocomposites-90d.html">90d</a> <strong>360d</strong> <a href="nanocomposites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -248,11 +248,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17439.html">Tailored Zn(1-x)TixAl2O4 Nanocomposite Particles via Sol-Gel Route for High-Performance Humidity Sensing</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
 <td>Ramalakshmi K et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17439">2512.17439</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09819.html">Linear and Nonlinear Optical Properties of SiO$_2$/TiO$_2$ Heterostructures Grown by Plasma Enhanced Atomic Layer Deposition</a></div></td>
-<td>Jinsong Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09819">2512.09819</a></td>
 </tr>
 </tbody></table>
