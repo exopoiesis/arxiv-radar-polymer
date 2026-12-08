@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11429.html">Coordination-locked entanglement for wave attenuation and impact resistance</a></div><div class="paper-tags"><a href="polymer-degradation-30d.html">polymer-degradation</a></div></td>
+<td>Yuchen Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11429">2612.11429</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37225.html">Dynamic Video Recognition from Water Chip</a></div></td>
 <td>Kangchen Xiong et al.</td>
@@ -38,11 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20857.html">Will it bend? Modelling hydrogel box hinges with a gel Lattice Spring Method</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a></div></td>
 <td>Ellen M Jolley et al.</td>
 <td><a href="http://arxiv.org/abs/2611.20857">2611.20857</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14565.html">Hands-on fabrication of 2D material field-effect transistors for the classroom using off-the-shelf ionic gel</a></div></td>
-<td>Yigit Sozen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14565">2611.14565</a></td>
 </tr>
 </tbody></table>

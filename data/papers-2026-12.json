@@ -693,5 +693,464 @@
    "Property Prediction & QSPR"
   ],
   "updated": "2026-12-04"
+ },
+ "2612.08377": {
+  "abstract": "Many experimental approaches treat magnetorheological elastomers (MREs) as conventional elastomeric materials, overlooking the sensitivity of their response to subtle variations in the external magnetic field. In our proposed method, we demonstrate such variations can significantly influence the measured behavior, highlighting the need for methodologies that provide insight into MRE magneto-mechanical coupling. This method offers a practical pathway for generating representative datasets, enabling improved model development and advancing the reliable integration of MREs into engineering applications. Embracing such experimental rigor has the potential to accelerate model development and simulations, enabling more effective design, manufacturing, and real-world deployment of MRE-based technologies.   This work presents a practical and accessible experimental methodology for uniaxial compression testing of MRE specimens using a custom universal testing system (UTS) equipped with tunable magnetic platen assemblies. The method enables controlled variation of magnet spacing and specimen position under the same mechanical loading conditions. This enables multiple magneto-mechanical loading scenarios without specialized hardware. Ancillary measurements characterize the externally applied magnetic field and quantify magnet-to-magnet pull-forces, enabling separation of system-induced magnetic effects from the material response. A post-processing strategy is introduced that reconstructs constant field material behavior from a sequence of compression tests. The methodology provides an adaptable platform for generating datasets needed to improve parameter identification, validate models, and support simulation of MREs in realistic environments.",
+  "authors": [
+   "Paul M. Mitalski",
+   "Aiken L. Komensen",
+   "Dimitar K. Vasilev",
+   "Jacob C. McGough",
+   "Guang Lin",
+   "John A. Howarter",
+   "John H. Cushman",
+   "Chelsea S. Davis"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Paul M. Mitalski",
+  "pdf_url": "http://arxiv.org/pdf/2612.08377",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Experimental Framework for Characterizing Magneto-mechanical Coupling in Magnetorheological Elastomers",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.08691": {
+  "abstract": "Conductive paints provide a low-temperature route to impart electromagnetic interference (EMI) shielding to additively manufactured polymers, but their dispersion stability after opening is rarely quantified. This work evaluates the time-dependent shielding effectiveness (SE) of a commercially sourced nickel-particle conductive paint applied to a 3D-printed PLA fixture designed for coaxial transmission-line measurements. Using the same paint bottle, samples were coated on Day 1, Day 7, and Day 15 and tested from 1-8 GHz. The mean SE over the band decreased from 44.6 dB on Day 1 to 28.6 dB on Day 15, demonstrating a rapid degradation. Particle spectral density (PSD) measurements showed an increased coarse fraction with aging, indicating particle agglomeration, while Scanning Electron Microscopy (SEM) revealed a heterogeneous Ni-rich particulate network prone to clustering. The SE spectra showed sharper features after aging, consistent with reduced coating uniformity and higher effective sheet resistance. The results emphasize dispersion aging as one of the key source of SE variability in GHz-band shielding coatings and motivate improved storage and re-dispersion research.",
+  "authors": [
+   "Subramaniam Saravana Sankar",
+   "Stanislav Kovar",
+   "Stanislav Gona",
+   "Mahalingam Nainaragaram Ramasamy",
+   "Ales Sliva"
+  ],
+  "categories": [
+   "cs.ET"
+  ],
+  "comment": null,
+  "first_author": "Subramaniam Saravana Sankar",
+  "pdf_url": "http://arxiv.org/pdf/2612.08691",
+  "primary_category": "cs.ET",
+  "published": "2026-12-05",
+  "tags": [
+   "polymer-degradation"
+  ],
+  "title": "Time-Dependent EMI SE Degradation in Nickel Conductive Paints using Coaxial TL setup",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.09013": {
+  "abstract": "Modulated equilibrium phases, such as stripes and droplets, arising from competing short-range attractive and long-range repulsive interactions are common in two-dimensional soft-matter and biophysical systems. Combining Cahn-Hilliard theory for phase-separated systems with Debye-Hückel electrostatics introduces a pair of length scales that stabilize microphases and can give rise to complex structures. Although both components of this combined theory are individually well understood, the morphology of the equilibrium phase diagram of the whole has not been systematically characterized. Here, we determine this diagram within a two-mode harmonic approximation. Over a wide parameter range, it possesses droplet and lamellae microphases, homogeneous and bulk phase-separated regions, as well as coexistences. The obtained phase behavior is reminiscent of modulated phases seen in dipole-dipole models of insoluble Langmuir monolayers, a connection that is made explicit here through a reparameterization. The quality of the two-mode approximation is assessed by considering higher-order modes and numerical calculations. Our equilibrium phase diagrams provide a foundation for studies of non-equilibrium dynamics in biological and soft-matter fluid-fluid systems with screened repulsive interactions.",
+  "authors": [
+   "Eva Pospíšilová",
+   "Logan H. Grant",
+   "Davide Marenduzzo",
+   "Tyler N. Shendruk",
+   "Joost de Graaf"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "12 pages, 5 figures",
+  "first_author": "Eva Pospíšilová",
+  "pdf_url": "http://arxiv.org/pdf/2612.09013",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-05",
+  "tags": [
+   "polymer-morphology"
+  ],
+  "title": "Phase Diagrams of Two-Dimensional Screened-Coulombic Two-Component Liquids",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.09297": {
+  "abstract": "High-performance anion exchange membranes must combine fast hydroxide transport with mechanical strength, but improving one often worsens the other. We present an inverse-design workflow that starts from this macroscopic trade-off and works backward to identify (i) the microstructures that best balance transport and rigidity, (ii) the thermodynamic parameters that achieve those microstructures for triblock copolymers, and (iii) the monomer chemistries and degrees of polymerization most likely to realize them. The approach correctly predicts experimentally observed trends and provides a practical route to design new membranes without trial-and-error experimentation and semiempirical fitting to simplified models.",
+  "authors": [
+   "Justin Tahmassebpur",
+   "Mariel Tader",
+   "Ethan Flanagan",
+   "Héctor Abruña",
+   "Geoffrey W. Coates",
+   "Tomás Arias"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "20 pages, 7 figures",
+  "first_author": "Justin Tahmassebpur",
+  "pdf_url": "http://arxiv.org/pdf/2612.09297",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-06",
+  "tags": [
+   "membranes",
+   "polymerization"
+  ],
+  "title": "First-Principles Inverse Design of Block Copolymer Anion Exchange Membranes",
+  "topics": [
+   "Generative Design & Inverse Design"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09429": {
+  "abstract": "Viscoelastic fracture in thin films is a fundamental topic in soft matter physics. However, systematic studies of the continuous crossover from elasticity-dominated fracture to viscosity-dominated flow remain limited. Here, we investigate this crossover using \\textit{sumi-wari}, a phenomenon in which a film, composed of carbon black particles and a polymeric binder, floating on a liquid surface fractures due to a surfactant-induced surface tension gradient. Previous studies have shown that increasing the glycerol concentration in the subphase or decreasing the setting time for film solidification leads to an increase in the number of crack spikes. We demonstrate that a further increase in glycerol concentration or a further reduction in setting time completely suppresses spike formation, resulting in a morphological crossover from star-shaped to smooth circular patterns. Analysis of the crack-tip profiles reveals that deviations from the scaling predicted by classical linear elastic fracture mechanics increase as the glycerol concentration increases or the setting time decreases. Furthermore, at high glycerol concentrations or short setting times, the temporal evolution of the pattern radius $R$ is consistent with the power-law scaling $R \\sim t^{1/3}$, which is also observed in \\textit{sumi-nagashi}, where sumi colloids are transported along the liquid surface. These findings suggest that sumi-wari exhibits a crossover from elastic fracture to liquid film flow, governed by the glycerol concentration and setting time.",
+  "authors": [
+   "Michiko Shimokawa",
+   "Akie Kinoshita",
+   "Lucas Goehring",
+   "Ludovic Pauchard",
+   "Hidetsugu Sakaguchid"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "nlin.PS"
+  ],
+  "comment": "11 pages, 18 figures",
+  "first_author": "Michiko Shimokawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.09429",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-06",
+  "tags": [
+   "mechanical-properties",
+   "soft-matter"
+  ],
+  "title": "From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09506": {
+  "abstract": "Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelope's mass, is usually treated as weakly soluble, yet its solubility is known only far below the temperatures of their mantle-envelope boundaries. We perform two-phase coexistence simulations of fluid helium and silicate melt across 2000-10,000 K and 0.1-140 GPa, using a machine-learning inter-atomic potential trained on r$^2$SCAN density functional theory. Although helium is a noble gas, we find that it becomes completely miscible with the melt at high temperature, and compression can restore phase separation. The fitted pressure at which a miscibility gap opens rises from approximately 2 GPa at 7,000 K to 40 GPa at 10,000 K, opposite to the reported pressure dependence of hydrogen-silicate miscibility. Below this miscibility temperature, helium dissolves at a cost in enthalpy that entropy overcomes with heating, so its solubility rises steeply and, even at 6000 K, reaches up to an order of magnitude more than planetary evolution models assume today. The mantle-envelope boundaries of young planets may start in the one-phase regime, so magma oceans could dissolve helium without a thermodynamic limit. Both hydrogen and helium may then be completely miscible with magma oceans. If so, helium might exsolve first and hydrogen later as a planet cools. Even without atmospheric loss, this may cause the atmosphere's hydrogen-to-helium ratio to first fall and then rise over time. The abundance of chemically inert helium may thus have observable imprints of such atmosphere-interior interactions.",
+  "authors": [
+   "Akash Gupta",
+   "Jie Deng"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "physics.chem-ph",
+   "physics.comp-ph",
+   "physics.geo-ph"
+  ],
+  "comment": "32 pages, 11 figures and 4 tables",
+  "first_author": "Akash Gupta",
+  "pdf_url": "http://arxiv.org/pdf/2612.09506",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-06",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09730": {
+  "abstract": "Mixture of oppositely rotating spinners undergo phase separation as active torque and spinner density increase, but its microscopic mechanisms still remain unclear. Here, we computationally study the mechanisms of phase separation in thermally fluctuating mixtures of oppositely driven spinners, which interact solely through radial repulsion and tangential contact friction. When temperature decreases, odd viscosity coupled with spontaneous edge flow plays an essential role in driving the transition from a uniform mixture to two phase-separated states, characterized by labyrinthine patterns and rotating clusters. Our results first reveal and quantify two effective attractions between like spinners, arising from chiral bath-emerged edge flows and compression of surrounding bath particles during pairwise co-rotation. More significantly, we demonstrate that the transition between the two phase-separated states is governed by a self-shearing-induced instability in stripe-ordered active spinner fluids.",
+  "authors": [
+   "Yu Ding",
+   "Huan Liang",
+   "Qing Yang",
+   "Peng Liu",
+   "Zhiyuan Zhao",
+   "Fangfu Ye",
+   "Mingcheng Yang"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "8 pages, 4 figures",
+  "first_author": "Yu Ding",
+  "pdf_url": "http://arxiv.org/pdf/2612.09730",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-06",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Coupled odd viscosity and edge flows drive phase separation in active spinner mixtures",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09739": {
+  "abstract": "Single-particle cryo-EM reconstructs 3D macromolecular structures from noisy 2D projection images. Homogeneous and heterogeneous reconstruction are conventionally treated as separate problems, each addressed by specialized models. We present CryoSHARP, a unified Gaussian-splatting framework for both settings. We represent the specimen with a discrete codebook of independent Gaussian mixtures, each optimized only on the particles assigned to it. Gaussians are allocated according to residual evidence: those whose residual gradients agree across disjoint image subsets are split, and a deferred relocation step repositions Gaussians located in the solvent region. On four real EMPIAR datasets, CryoSHARP improves on CryoSplat at every Gaussian budget, and on the CryoBench heterogeneity benchmarks it ranks first or second on every dataset.",
+  "authors": [
+   "Dalal E. Aldossary",
+   "Omar Mena",
+   "Yousef Rajeh",
+   "Xukun Yuan",
+   "Andreas Naschberger",
+   "Ivan Viola",
+   "Dominik Engel"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "15 pages, 7 figures, 9 tables, including supplementary material",
+  "first_author": "Dalal E. Aldossary",
+  "pdf_url": "http://arxiv.org/pdf/2612.09739",
+  "primary_category": "cs.CV",
+  "published": "2026-12-06",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09914": {
+  "abstract": "Standard pairwise London dispersion models rely on asymptotic multipole expansions that diverge at short range, requiring empirical damping functions with fitted parameters. Here, we introduce Koide-XDM, an analytic, parameter-free model combining atom-pair dispersion coefficients from the exchange-hole dipole moment (XDM) model with Koide's multipole-specific damping functions (J. Phys. B: At. Mol. Phys. 1976, 9, 3173). By interpreting XDM coefficients as measures of atomic multipole fluctuations and applying Koide's treatment of the unexpanded Coulomb operator, Koide-XDM recovers the exact inverse power series at long range while remaining finite at short range without empirical fitting. We benchmark Koide-XDM against local energy decomposition (LED) dispersion energies from DLPNO coupled-cluster calculations across the S66 dataset, selected S66$\\times$10 curves, and 31,012 formamide dimer configurations spanning varied orientations and monomer distortions. Across dispersion-dominated and mixed S66 complexes and formamide dimers, the damped $C_6 + C_8$ terms reproduce DLPNO-CCSD/LED dispersion energies (RMSE = 0.15 kcal mol$^{-1}$ for formamide dimers), while adding the damped $C_{10}$ term reproduces DLPNO-CCSD(T)/LED dispersion energies (RMSE = 0.21 kcal mol$^{-1}$). Notably, despite its rapid asymptotic decay, the $C_{10}$ contribution remains substantial near equilibrium for both aromatic and aliphatic complexes. This empirical correspondence highlights the importance of higher-order multipoles near equilibrium and motivates multipole-resolved coupled-cluster studies to clarify how triple excitations affect individual dispersion terms. Overall, Koide-XDM offers a physically grounded route to improving dispersion modeling in machine-learned force fields, nonlocal functionals, and dispersion-corrected DFT.",
+  "authors": [
+   "Jiwon Huh"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "69 pages total (28 pages main text, 4 figures; 41 pages Supporting Information, 10 figures)",
+  "first_author": "Jiwon Huh",
+  "pdf_url": "http://arxiv.org/pdf/2612.09914",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-06",
+  "tags": [
+   "benchmarking",
+   "mlff"
+  ],
+  "title": "Short-range multipolar resolution of London dispersion without empirical damping",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10489": {
+  "abstract": "Proofreading, the correction of segmentation errors, is essential for reconstructing connectomes from electron microscopy (EM) and thus for understanding neural circuits. Existing methods classify fixed views of each candidate site with detectors trained on annotated errors, whereas expert proofreaders navigate the EM volume and weigh the evidence they find. We therefore formulate proofreading as evidence gathering and introduce EM-Agent and its environment EM-Arena. EM-Agent is a frozen vision-language model (VLM) that selects its own views of the raw EM volume in EM-Arena and assesses them against written evidence criteria. For example, a membrane separating two parts of an object is admissible evidence of two cells only if it persists across consecutive EM sections. Each decision is returned as an evidence chain, with every claim linked to the views it cites. On merge errors in mouse visual cortex, EM-Agent achieves an AUROC ($\\times100$) of 88.1, compared with 82.7 for the best of five trained detectors and 69.1 for the same VLM given that detector's fixed views. It also surpasses the detectors on a fly brain, on another mouse-cortex volume and on split errors. These observations challenge the reliance on detectors trained on annotated errors, and we expect them to encourage a rethinking of proofreading as evidence gathering. EM-Arena is available at https://github.com/fdu-farm/EM-Agent; the test sets built from public data and their evidence chains will be released.",
+  "authors": [
+   "Weidong Guo",
+   "Jiaheng Dai",
+   "Hantao Zhang",
+   "Yi Guo",
+   "Yuanyuan Wang",
+   "Ruobing Zhang",
+   "Zeju Li"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "11 pages, 5 figures; code at https://github.com/fdu-farm/EM-Agent",
+  "first_author": "Weidong Guo",
+  "pdf_url": "http://arxiv.org/pdf/2612.10489",
+  "primary_category": "cs.CV",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10709": {
+  "abstract": "The complex structural characteristics of glass, where disorder coexists with order, have long made the essence of glass difficult to unravel. Here, we construct a new type of carbide glass, Ti3C2-MXene glass (Ti3C2 glass), through ab initio molecular dynamics (AIMD) simulations and investigate its formation mechanism, atomic structure, and electronic structure using first-principles calculations. We find that Ti3C2-MXene has a well-defined glass transition temperature (Tg = 1650 K), which serves as the critical point where atomic motion changes from alpha relaxation to beta relaxation. Moreover, Ti3C2 glass retains a two-dimensional structure similar to its crystalline counterpart in the glassy state. Its glass network is mainly formed by the entanglement of numerous distorted polyhedral clusters such as [Ti-CxTix] and [Ti-Tix] with C chains in phase space. Notably, Ti3C2 glass not only exhibits metallic conductivity but also contains mixed ionic-covalent-metallic interactions. This suggests that it shares common features with many conventional glasses and serves as an important platform for understanding the essence of glass. Our work reveals the deep connection between disordered structure and electronic properties in two-dimensional carbide glasses, providing important theoretical guidance for understanding the nature of glass and designing new functional glassy materials.",
+  "authors": [
+   "Zhongyong Zhang",
+   "Yucheng Feng",
+   "Yizhou Yang",
+   "Bin Liu",
+   "Haibin Yu",
+   "Wei Li",
+   "Chenghua Sun",
+   "Wei Chen",
+   "Wai-Yim Ching",
+   "Jianrong Qiu",
+   "Xiujian Zhao",
+   "Yuanzheng Yue",
+   "Fazhou Wang",
+   "Anthony Kelvin Cheetham",
+   "Neng Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhongyong Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.10709",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "glass-transition",
+   "molecular-dynamics"
+  ],
+  "title": "Glass Formation of Two-Dimensional Carbide",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10744": {
+  "abstract": "Thermal insulation sustains a temperature difference across its thickness. A thermoelectric (TE) insulator could convert part of the heat that crosses it into electricity, for example to power wireless sensors, but it must conduct electricity while keeping a low thermal conductivity, $λ$. Porous resorcinol-formaldehyde (RF) xerogels dried at ambient pressure are low-cost insulators that pyrolysis makes conducting, but their TE figure of merit, ZT, remains low. Conductive fillers raise ZT in RF-derived aerogels, but only in small freeze-dried samples with $λ$ = 60-95 mW m$^{-1}$ K$^{-1}$. Here, RF xerogels catalysed by acid with poly(diallyldimethylammonium chloride) were dried by evaporation as 15 $\\times$ 15 cm plates, pyrolysed at 850$^{\\circ}$C and 1050$^{\\circ}$C, and doped during gelation with iron and copper acetates (low form factor) or reduced graphene oxide (rGO, high form factor). Pyrolysis at 1050$^{\\circ}$C raised the electrical conductivity, $σ$, from $10^{-10}$ to 67 S m$^{-1}$, while the porosity remained above 85% and $λ$ at 32 mW m$^{-1}$ K$^{-1}$, about a third of that of freeze-dried carbon RF aerogels. The acetates precipitated or agglomerated before reaching percolation, whereas monolithic plates were obtained up to 95 wt% rGO. Both $σ$ and the Seebeck coefficient, $α$, increased up to 60-70 wt% rGO, an effect attributed to energy filtering at the rGO/carbon interfaces, and then decreased as the sheets aggregated. With 60 wt% rGO, the xerogel pyrolysed at 1050$^{\\circ}$C reached $σ$ = 175 S m$^{-1}$, $α$ = 44 $μ$V K$^{-1}$ and ZT(300 K) = $2.4 \\times 10^{-3}$, about a quarter of the best values of the freeze-dried hybrids, but with $λ$ = 43 mW m$^{-1}$ K$^{-1}$, about 30-55% lower than theirs. The cost of rGO at such contents, however, calls for cheaper fillers that reproduce this effect at lower contents.",
+  "authors": [
+   "Shoeb Athar",
+   "Jérémy Guazzagaloppa",
+   "Philippe Jund"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 9 figures. Under review",
+  "first_author": "Shoeb Athar",
+  "pdf_url": "http://arxiv.org/pdf/2612.10744",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "thermal-conductivity"
+  ],
+  "title": "Ambient-Dried Carbon Xerogels with Reduced Graphene Oxide for Thermoelectric Thermal Insulation",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10787": {
+  "abstract": "Refractive-index (RI) evolution during photopolymerization alters light propagation in tomographic volumetric additive manufacturing (TVAM). Here, a computational framework characterizes this evolving optical response and incorporates it into dynamic projection design. A photopolymerization simulator calibrated against conversion measurements is coupled with wavelength-dependent RI characterization to predict time-resolved three-dimensional RI fields. Simulated shadowgraphs capture the principal experimental features and establish temporal correspondence between simulation and printing. These fields guide nonlinear ray tracing and optimization of angle- and time-dependent projections, yielding free-form structures with mean absolute surface deviations down to 60 $μ$m. The nonlinear ray tracing framework is extended to sacrificial-template volumetric overprinting (SOVAM), which defines fine internal features independently of tomographic dose contrast. Dissolvable templates fabricated by liquid crystal display printing are mechanically aligned by an integrated cap and notch, without engineered support baths or rheology modifiers, while projections account for template-induced refraction. Templates with 150 $μ$m nominal walls yield continuous, curved lattice channels with section-averaged widths of 186-295 $μ$m, three to five times narrower than those produced by direct TVAM on the same platform. Complex cavities, helical channels, imprinted surface textures, and handling of soft prints demonstrate further capabilities. This approach combines rapid volumetric fabrication with the fine internal feature definition of layer-by-layer printing.",
+  "authors": [
+   "Seyyed Kaveh Hedayati",
+   "Hossein Safari",
+   "Anjana Sri Sai",
+   "Roozbeh Salajeghe",
+   "Javier Lopez Navas",
+   "Jon Spangenberg",
+   "Jeppe Revall Frisvad",
+   "Wei Yan",
+   "Kristoffer Almdal",
+   "Aminul Islam"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": null,
+  "first_author": "Seyyed Kaveh Hedayati",
+  "pdf_url": "http://arxiv.org/pdf/2612.10787",
+  "primary_category": "physics.optics",
+  "published": "2026-12-07",
+  "tags": [
+   "additive-manufacturing",
+   "rheology"
+  ],
+  "title": "High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10802": {
+  "abstract": "The restructuring problem - a change in the structure of a composite without a change in the phase concentrations - is considered in the part concerning the change of its effective properties. The simplest model is chosen: a two-dimensional doubly periodic two-phase medium in which circular inclusions of two radii form two square lattices in a matrix. Restructuring is modelled by changing the inclusion radius ratio $β= r/R$ at a fixed concentration of the first phase. The effective conductivity is calculated by the multipole method and verified by the finite element method. Complicating the structure - going from identical inclusions (a singly periodic structure) to inclusions of two sizes (a doubly periodic one) - decreases the effective conductivity if the inclusions conduct better than the matrix and increases it otherwise. The extremum is reached at the same radius ratio $β^*$ for all phase conductivity ratios. The effective thermoelectric coefficients are found by the isomorphism method, which reduces the thermoelectric problem to two conductivity problems for the same structure. For metallic inclusions in a thermoelectric matrix, complicating the structure decreases the effective electrical and thermal conductivities and increases the thermopower and the thermoelectric figure of merit, which nevertheless remains below that of the matrix.",
+  "authors": [
+   "A. A. Snarskii",
+   "I. A. Nakonechnyi",
+   "E. V. Lukianenko"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "9 pages, 4 figures. English translation of an article submitted to J. Thermoelectricity (in Ukrainian)",
+  "first_author": "A. A. Snarskii",
+  "pdf_url": "http://arxiv.org/pdf/2612.10802",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "composites"
+  ],
+  "title": "Effective thermoelectric properties of a two-dimensional doubly periodic medium with restructuring",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10941": {
+  "abstract": "We formulate an exact statistical mechanics of multiplication histories. Each prime $p$ has energy $\\log p$. Microstates are ordered binary multiplication trees that conserve energy at each vertex. Associativity erases parenthesization, and commutativity erases the order of factors at each vertex. Applying either, both, or neither yields four solvable ensembles governed by the prime zeta function $P(β)=\\sum_p p^{-β}$. Imposing both recovers the harmonic Bose gas with partition function $ζ(β)$ and zero residual configurational entropy by unique factorization. The inverse Hagedorn temperatures are $1$, $1.3994\\ldots$, $1.9885\\ldots$, and $σ^*=2.5974\\ldots$. The associative gases have simple poles. The tree gases satisfy Dyson--Schwinger equations and remain finite at square root branch points with branched polymer criticality. Delange's theorem gives exact asymptotics for all three nontrivial state counts. For $β=σ+it$, $P(β)/P(σ)$ is the thermal survival amplitude of the prime spectrum. The ordered tree gas inherits singularities from the Riemann zeros and has new branch points at $P(β)=1/4$. Their real parts are dense in $[1,σ^*]$. Mode dominance probabilities give their density in every substrip of $σ>1$, with total density $D(1)=0.1436\\ldots$. We find 595 branch points for $1.26\\leqσ\\leq2.72$ and $0.3\\leq t\\leq5000$, within $0.2\\%$ of the count predicted by $D(1.26)=0.1188\\ldots$. The ordinate spacing distribution is narrower than both Poisson and GUE benchmarks. The structure factor exhibits Bragg peaks growing linearly with sample size at wavenumbers including $\\log 2$, $\\log 12$, and $\\log 24$. Möbius inversion certifies seven further branch points in $1/2<σ<1$ up to height 100. For rectangular assemblies, slicing tree degeneracies characterize primes through $g_{\\mathrm{slice}}^{\\mathrm{unit}}(n)=2C_{n-1}$.",
+  "authors": [
+   "Giuseppe Barbalinardo"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Giuseppe Barbalinardo",
+  "pdf_url": "http://arxiv.org/pdf/2612.10941",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-04",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "Prime-Leaf Tree Theory - Arithmetic as the statistical mechanics of multiplication histories",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.11189": {
+  "abstract": "Ultrafiltration of protein and polymer solutions is limited by concentration polarization and, when the retained solution can separate into two liquid phases, by a dense layer on the membrane. Existing models either postulate this layer, through a fitted gel concentration, or treat the polarized solution as a single phase. We study a binary mixture, modeled by a Flory--Huggins free energy and a square-gradient term, drawn toward a hollow fiber that rejects one component, as in outside-in filtration. In the sharp-interface limit, two families of steady states emerge: a polarized state, in which the rejected component accumulates smoothly, and a condensed state, in which a dense layer, separated from the dilute phase by an interface, covers the membrane. Both states exist over a window of fluxes, bounded by the binodal and spinodal criteria for the onset of fouling, so that sweeps of the flux trace a hysteresis loop without irreversibility. Under an imposed flux, the transition appears as a jump of the transmembrane pressure. Under an imposed pressure, it appears as a drop of the flux, which then saturates at the sealing flux. The sealing flux generalizes the gel-polarization law, with a constant set by the solubility of the rejected component. Partial rejection bounds the enrichment at the wall and prevents condensation below a threshold rejection, however large the flux. Full numerical solutions at a finite interface width confirm these results. For $γ$-crystallin solutions near their critical temperature, the predicted thresholds lie below a few $\\mathrm{L\\,m^{-2}\\,h^{-1}}$, with pressure jumps of about $0.25$~bar.",
+  "authors": [
+   "Yoav Tsori"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "physics.flu-dyn"
+  ],
+  "comment": "28 pages, 10 figures, 1 Supplementary Material",
+  "first_author": "Yoav Tsori",
+  "pdf_url": "http://arxiv.org/pdf/2612.11189",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Beyond concentration polarization in ultrafiltration: phase separation, hysteresis, and the limiting flux",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11429": {
+  "abstract": "Impact protection requires soft materials that attenuate mechanical waves over a broad frequency range while maintaining protective performance under localized and repeated loading. In polymer networks, the molecular motions that dissipate energy can promote irreversible deformation and cyclic degradation, whereas constraints that preserve network integrity often limit these motions. Reconciling broadband dissipation with mechanical resilience remains a central challenge. Here we demonstrate that locking polymer-chain entanglements with a high density of coordination bonds fundamentally reshapes this trade-off. Dense coordination bonds confine entangled chains, restrict solvent mobility and amplify interchain friction. Locked entanglements suppress irreversible flow and chain pull-out, delocalize stress and enable recoil upon unloading. The resulting pseudoelastic hydrogel eliminates plastic yielding while exhibiting enhanced dynamic energy dissipation. Its loss factor, $\\tanδ$, remains above 0.5 from $10^{1}$ to $10^{13}$ Hz and reaches a maximum value exceeding 3. It combines broadband damping with resistance to penetration under both drop-weight and high-velocity projectile impacts. The hydrogel is also highly resilient, showing substantial shape recovery after deformation and retaining nearly unchanged protective performance during repeated impacts. This work opens a new avenue for designing high-performance soft materials for impact protection.",
+  "authors": [
+   "Yuchen Lu",
+   "Yimou Fu",
+   "Jiahao Wang",
+   "Jinye Zhu",
+   "Hengkui Xiang",
+   "Guodong Nian",
+   "Zilong Han",
+   "Wei Yang",
+   "Shaoxing Qu"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Yuchen Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.11429",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-07",
+  "tags": [
+   "hydrogels",
+   "polymer-degradation"
+  ],
+  "title": "Coordination-locked entanglement for wave attenuation and impact resistance",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-07"
  }
 }

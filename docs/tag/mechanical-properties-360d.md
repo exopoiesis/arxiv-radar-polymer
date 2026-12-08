@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">489 papers</span>
+  <span class="paper-count">488 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09429.html">From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari</a></div><div class="paper-tags"><a href="soft-matter-360d.html">soft-matter</a></div></td>
+<td>Michiko Shimokawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09429">2612.09429</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="tem-360d.html">tem</a></div></td>
@@ -2936,17 +2942,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12406.html">Morphogenesis of bacterial colonies in liquid crystalline environments</a></div></td>
 <td>Sebastian Gonzalez La Corte et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12406">2512.12406</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.14973.html">Expanding the reach of diffusing wave spectroscopy and tracer bead microrheology</a></div><div class="paper-tags"><a href="spectroscopy-360d.html">spectroscopy</a></div></td>
-<td>Manuel Helfer et al.</td>
-<td><a href="http://arxiv.org/abs/2502.14973">2502.14973</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11789.html">The Gevrey class of the Euler-Bernoulli beam model with singularities</a></div></td>
-<td>Jaime E. Munoz Rivera et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11789">2512.11789</a></td>
 </tr>
 </tbody></table>

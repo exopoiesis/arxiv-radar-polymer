@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>membranes — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="membranes-30d.html">30d</a> <a href="membranes-90d.html">90d</a> <a href="membranes-360d.html">360d</a> <a href="membranes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09297.html">First-Principles Inverse Design of Block Copolymer Anion Exchange Membranes</a></div><div class="paper-tags"><a href="polymerization-7d.html">polymerization</a></div></td>
+<td>Justin Tahmassebpur et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09297">2612.09297</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>

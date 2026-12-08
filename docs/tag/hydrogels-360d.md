@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11429.html">Coordination-locked entanglement for wave attenuation and impact resistance</a></div><div class="paper-tags"><a href="polymer-degradation-360d.html">polymer-degradation</a></div></td>
+<td>Yuchen Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11429">2612.11429</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37225.html">Dynamic Video Recognition from Water Chip</a></div></td>
 <td>Kangchen Xiong et al.</td>
@@ -548,11 +554,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12614.html">A constitutive framework for tension-compression failure asymmetry in soft materials</a></div></td>
 <td>Yogesh C. Chandrashekar et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12614">2512.12614</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11244.html">Model Reduction of Multicellular Communication Systems via Singular Perturbation: Sender Receiver Systems</a></div></td>
-<td>Taishi Kotsuka et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11244">2512.11244</a></td>
 </tr>
 </tbody></table>
