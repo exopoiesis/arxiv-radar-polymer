@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a></div></td>
+<td>Yury A. Budkov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13234">2612.13234</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06482.html">Unified Statistical Analysis of Outdoor THz Links Under Joint Path Loss, Fog, Misalignment, and Mixture-Gamma Fading</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
 <td>Almutasem Bellah Enad et al.</td>
@@ -686,11 +692,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13071.html">3D lattice Monte Carlo modeling of morphology formation of Si/SiOx nanocomposites during phase separation of nonstoichiometric Si oxide films</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
 <td>Ivan Oliinyk et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13071">2512.13071</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12234.html">Experimental benchmark of the quantum-classical crossover in a spin ladder</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
-<td>Hironori Yamaguchi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12234">2512.12234</a></td>
 </tr>
 </tbody></table>

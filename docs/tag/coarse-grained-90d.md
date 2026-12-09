@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>coarse-grained — 90d</h1>
-  <span class="paper-count">52 papers</span>
+  <span class="paper-count">51 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <strong>90d</strong> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Yury A. Budkov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13234">2612.13234</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09425.html">Rise and fall of complexity at thermal resolution</a></div></td>
+<td>Yue Li</td>
+<td><a href="http://arxiv.org/abs/2612.09425">2612.09425</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04722.html">CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
@@ -308,23 +320,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12555.html">Interfacial Packing of DNA Nanostars Regulates Dynamics on Synthetic Cell Membranes</a></div><div class="paper-tags"><a href="membranes-90d.html">membranes</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Kazutoshi Masuda et al.</td>
 <td><a href="http://arxiv.org/abs/2609.12555">2609.12555</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09589.html">A Function-Space Approach to the Statistical Mechanics of Learning Dynamics</a></div></td>
-<td>Yizhou Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09589">2609.09589</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09594.html">Coarse-graining to create minimalist models for dynamic, end-linked star-polymer networks</a></div></td>
-<td>Tyla R. Holoman et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09594">2609.09594</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10188.html">Topology-dependent mixing of knots in flexible polymer chains</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a></div></td>
-<td>Souradeep Sengupta et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10188">2609.10188</a></td>
 </tr>
 </tbody></table>

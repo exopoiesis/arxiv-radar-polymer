@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="nanocomposites-90d.html">nanocomposites</a></div></td>
+<td>Wasif Rahman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12816">2612.12816</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07759.html">Effect of Eu(III) complex incorporation on the terahertz dielectric response of PMMA films</a></div><div class="paper-tags"><a href="dielectric-properties-90d.html">dielectric-properties</a></div></td>
 <td>Raiane S. de Araújo et al.</td>
@@ -134,11 +140,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17504.html">Enhanced thermal stability of SiGeSn by suppressing surface-mediated degradation</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a> · <a href="polymer-degradation-90d.html">polymer-degradation</a></div></td>
 <td>Anis Attiaoui et al.</td>
 <td><a href="http://arxiv.org/abs/2609.17504">2609.17504</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10204.html">Direct separation of intra- and inter-molecular contributions in pulse dipolar EPR experiments</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a></div></td>
-<td>Olga Vojtiskova et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10204">2609.10204</a></td>
 </tr>
 </tbody></table>

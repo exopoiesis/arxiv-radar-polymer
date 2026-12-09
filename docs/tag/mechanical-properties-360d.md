@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">488 papers</span>
+  <span class="paper-count">491 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12394.html">From Graph Laplacian to Ring Polymer Dynamics: Part I</a></div></td>
+<td>Dingyi Pan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12394">2612.12394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12800.html">Transient Flows Reverse How Polymer Extensibility Controls Drop Breakup</a></div></td>
+<td>Yuan Yu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12800">2612.12800</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13267.html">A machine-checked research foundation for cumulative fracture mechanics</a></div></td>
+<td>Yan Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13267">2612.13267</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12188.html">A circular probe of nanomechanical nonlinearity</a></div></td>
+<td>Joel Moser</td>
+<td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09429.html">From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari</a></div><div class="paper-tags"><a href="soft-matter-360d.html">soft-matter</a></div></td>
@@ -2936,11 +2960,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19708.html">On the problem of simple shear of an incompressible viscoelastic solid under finite deformations</a></div></td>
 <td>Vladislav V. Kozhukhov</td>
 <td><a href="http://arxiv.org/abs/2512.19708">2512.19708</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12406.html">Morphogenesis of bacterial colonies in liquid crystalline environments</a></div></td>
-<td>Sebastian Gonzalez La Corte et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12406">2512.12406</a></td>
 </tr>
 </tbody></table>

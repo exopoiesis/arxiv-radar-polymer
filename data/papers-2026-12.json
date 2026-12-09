@@ -748,6 +748,28 @@
   ],
   "updated": "2026-12-05"
  },
+ "2612.08938": {
+  "abstract": "Heat conduction equations beyond the Fourier law were introduced one by one, from kinetic theory, by analogy or from particular microstructures. If their common background is the Second Law, many of them should belong to one family, independently of the mechanism. We explore this universality in nonequilibrium thermodynamics with internal variables, where the heat flux and the entropy current are constitutive quantities, since they provide the generality, and the Nyíri multipliers of the entropy current make the solution of the entropy inequality constructive. In one spatial dimension the Fourier, Maxwell--Cattaneo--Vernotte, Guyer--Krumhansl, Jeffreys, Green--Naghdi, Quintanilla, Burgers type and ballistic-conductive equations are restrictions of a single conductivity matrix. No reciprocity relations are assumed, the role of the Onsager and Casimir type symmetries is clarified, and the consequences of the emergent hierarchical structure are explored. Representations are introduced that may resolve degeneracies. The classification distinguishes restrictions of the coefficients from reductions of the state space, embeds the hyperbolic equations of Extended Thermodynamics, counts the independent coefficients of the heat flux and of the temperature equations, and while stating what temperature histories can identify, also indicates what the remaining degeneracies require.",
+  "authors": [
+   "Réka Somogyfoki",
+   "Peter Ván"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.other"
+  ],
+  "comment": "27 pages, 2 tables and 1 figure",
+  "first_author": "Réka Somogyfoki",
+  "pdf_url": "http://arxiv.org/pdf/2612.08938",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-05",
+  "tags": [],
+  "title": "Universality and classification of heat conduction equations: general internal variables with a constitutive heat flux",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-05"
+ },
  "2612.09013": {
   "abstract": "Modulated equilibrium phases, such as stripes and droplets, arising from competing short-range attractive and long-range repulsive interactions are common in two-dimensional soft-matter and biophysical systems. Combining Cahn-Hilliard theory for phase-separated systems with Debye-Hückel electrostatics introduces a pair of length scales that stabilize microphases and can give rise to complex structures. Although both components of this combined theory are individually well understood, the morphology of the equilibrium phase diagram of the whole has not been systematically characterized. Here, we determine this diagram within a two-mode harmonic approximation. Over a wide parameter range, it possesses droplet and lamellae microphases, homogeneous and bulk phase-separated regions, as well as coexistences. The obtained phase behavior is reminiscent of modulated phases seen in dipole-dipole models of insoluble Langmuir monolayers, a connection that is made explicit here through a reparameterization. The quality of the two-mode approximation is assessed by considering higher-order modes and numerical calculations. Our equilibrium phase diagrams provide a foundation for studies of non-equilibrium dynamics in biological and soft-matter fluid-fluid systems with screened repulsive interactions.",
   "authors": [
@@ -802,6 +824,28 @@
   ],
   "updated": "2026-12-06"
  },
+ "2612.09425": {
+  "abstract": "Closed systems look complex at intermediate times while entropy grows. We define apparent complexity as the rate-distortion function of the coarse-grained state at thermal accuracy. In the coffee automaton (continuous-time or parallel) it vanishes at every time and grain, even under stirring. It arises when an instability amplifies thermal noise, rises at a noise-independent rate and, on the coarsest cells, saturates near $\\log_2(1/\\varepsilon)$ bits per coordinate. It falls to zero in Rayleigh-Taylor mixing and, in spinodal decomposition, to $\\log_2(1/\\varepsilon)$ bits per continuous parameter of the final state.",
+  "authors": [
+   "Yue Li"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "6 pages, 4 figures; Supplemental Material (24 pages, 11 figures, 6 tables) included",
+  "first_author": "Yue Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.09425",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-06",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Rise and fall of complexity at thermal resolution",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-06"
+ },
  "2612.09429": {
   "abstract": "Viscoelastic fracture in thin films is a fundamental topic in soft matter physics. However, systematic studies of the continuous crossover from elasticity-dominated fracture to viscosity-dominated flow remain limited. Here, we investigate this crossover using \\textit{sumi-wari}, a phenomenon in which a film, composed of carbon black particles and a polymeric binder, floating on a liquid surface fractures due to a surfactant-induced surface tension gradient. Previous studies have shown that increasing the glycerol concentration in the subphase or decreasing the setting time for film solidification leads to an increase in the number of crack spikes. We demonstrate that a further increase in glycerol concentration or a further reduction in setting time completely suppresses spike formation, resulting in a morphological crossover from star-shaped to smooth circular patterns. Analysis of the crack-tip profiles reveals that deviations from the scaling predicted by classical linear elastic fracture mechanics increase as the glycerol concentration increases or the setting time decreases. Furthermore, at high glycerol concentrations or short setting times, the temporal evolution of the pattern radius $R$ is consistent with the power-law scaling $R \\sim t^{1/3}$, which is also observed in \\textit{sumi-nagashi}, where sumi colloids are transported along the liquid surface. These findings suggest that sumi-wari exhibits a crossover from elastic fracture to liquid film flow, governed by the glycerol concentration and setting time.",
   "authors": [
@@ -826,6 +870,7 @@
   ],
   "title": "From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari",
   "topics": [
+   "Molecular Dynamics & Multiscale Modeling",
    "Property Prediction & QSPR"
   ],
   "updated": "2026-12-06"
@@ -931,7 +976,8 @@
   ],
   "title": "Short-range multipolar resolution of London dispersion without empirical damping",
   "topics": [
-   "Informatics & Data Infrastructure"
+   "Informatics & Data Infrastructure",
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-06"
  },
@@ -996,6 +1042,29 @@
   "title": "Glass Formation of Two-Dimensional Carbide",
   "topics": [
    "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10716": {
+  "abstract": "We study liquid-gas bridging transitions in slit pores formed by two parallel, chemically patterned walls that are laterally shifted relative to one another. The shift generates two distinct bridge morphologies, distinguished by whether both ends of each meniscus are pinned at patch edges or one end is free and meets the wall at the Young contact angle. Starting from interfacial geometry and free-energy minimization, we derive generalized Kelvin equations for both bridge morphologies and determine their existence boundaries. Stable bridging terminates at an upper triple-point boundary where the gas-like, bridged, and liquid-like states coexist at bulk saturation. For nonzero shift, the fully pinned branch also possesses a lower existence boundary controlled either by the endpoint of the physically admissible solution interval or by a saddle-node bifurcation. We determine the continuous crossover between the two bridge morphologies and show that, for contact angles below $π/4$, its nonmonotonicity produces shift-induced reentrant sequences. Exact asymptotic results are obtained for the edge contact angle and transition pressure near the triple-point boundary and in the narrow-slit limit, where the homogeneous-slit Kelvin result is recovered to leading order.",
+  "authors": [
+   "Alexandr Malijevský"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mes-hall",
+   "cond-mat.other",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Alexandr Malijevský",
+  "pdf_url": "http://arxiv.org/pdf/2612.10716",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Finite-size capillarity and bridge stability in patterned slits with laterally shifted walls",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-07"
  },
@@ -1097,7 +1166,8 @@
   ],
   "title": "Prime-Leaf Tree Theory - Arithmetic as the statistical mechanics of multiplication histories",
   "topics": [
-   "Informatics & Data Infrastructure"
+   "Informatics & Data Infrastructure",
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-04"
  },
@@ -1152,5 +1222,338 @@
    "Sustainability & Functional Applications"
   ],
   "updated": "2026-12-07"
+ },
+ "2612.12097": {
+  "abstract": "Quantum computing promises to speed up classically hard combinatorial optimization problems. Recent algorithms on the Rydberg atom hardware platform observed a superlinear speedup over simulated annealing in solving the maximum independent set (MIS) problem on certain unit disk graph instances. Here, instead of using Rydberg atoms to solve the MIS problem exactly or finding maximal independent sets, we encode the hardcore Gibbs distribution with tunable fugacities in the ground state of a stoquastic frustration-free (SFF) parent Hamiltonian whose local terms are single-atom projectors conditioned on the Rydberg blockade. We analyze the algorithmic complexity of preparing SFF ground states on Rydberg-atom platforms using spectral filtering based on Chebyshev polynomial expansions and Jackson kernels, combined with detectability-lemma operators. We also develop complementary classical and quantum protocols for efficient state verification of the hardcore Gibbs distribution. Leveraging quantum samples produced on Rydberg devices, we obtain estimators for the hardcore partition function and generalize the framework to the estimation of the monomer-dimer partition function and the evaluation of the Tutte polynomial. Our approach highlights the interplay between quantum many-body dynamics, statistical mechanics, and graph theory. The proposed protocol improves the spectral-gap dependence of classical Glauber dynamics quadratically, from $1/γ$ to $1/\\sqrtγ$.",
+  "authors": [
+   "Tian Xia",
+   "Salil Bedkihal",
+   "James D. Whitfield",
+   "Mattias Fitzpatrick"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Tian Xia",
+  "pdf_url": "http://arxiv.org/pdf/2612.12097",
+  "primary_category": "quant-ph",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Quantum approximation of the hardcore partition function with Rydberg atoms",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.12145": {
+  "abstract": "Wire arc additive manufacturing (WAAM) couples three problems usually simulated in separate tools: the melt pool of one bead, the thermal history of the part, and the motion of the robot carrying the torch. We present OpenWAAM, an open-source Python framework in which a free-surface melt-pool solver, a part-scale thermal and inherent-strain model, and a robot planner with flexible-joint dynamics share one description of process, material, toolpath and time. The numerical methods are verified against analytic solutions, and the models compared with measurements from eight published studies. With inputs fixed before the data were examined, first-layer peak plate temperatures of a four-layer steel wall were within 14 K at four thermocouples. A wire-melting relation predicted the mean arc current along a held-out torch- height ramp with a mean absolute error of 5.9 A, but underestimated the response to fast height changes by an order of magnitude. On thirty-two-layer walls, heat loss to the fixture changed the mean plate-temperature error by 57 K, while replaying recorded robot timing changed it by 2 K or less; both figures rest on one thermocouple of uncertain position. The defect indicators did not identify the two walls rejected for porosity on radiographs, and only the magnitude of distortion was matched, after calibration on each geometry. An impeller simulated in three alloys shows how one toolpath leads to different interpass waits. OpenWAAM is suited to comparative studies of process timing and thermal history in steel; predicting defects and distortion in complex parts needs further validation.",
+  "authors": [
+   "Achuth Chandrasekhar",
+   "Amir Barati Farimani"
+  ],
+  "categories": [
+   "cs.CE",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Achuth Chandrasekhar",
+  "pdf_url": "http://arxiv.org/pdf/2612.12145",
+  "primary_category": "cs.CE",
+  "published": "2026-12-07",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.12188": {
+  "abstract": "A complex signal carries a second-order statistical property that its ordinary power spectrum does not determine: its circularity. Circularity is characterized by complementary correlations, the cross-correlations between a signal and its complex conjugate, and distinguishes waveforms that may otherwise have identical power spectra. We study, using theory and numerical simulations, how a nonlinear mechanical resonator responds to digitally modulated drives whose modulation signals differ in their circularity. Driven directly, the spectrum of complex vibrational amplitude fluctuations develops nonlinear features away from resonance that encode the higher-order modulus statistics of the modulation, but not its circularity. We then actuate the vibrations with a strong single-tone carrier that is weakly modulated by a coherent, broadband, circular waveform. The carrier sets a fixed-amplitude nonlinear working point, about which the response is widely linear and couples the modulation to its conjugate through two transfer functions $H_1$ and $H_2$. Because the modulation is circular, it is statistically orthogonal to its conjugate. As a result, $H_1$ and $H_2$ can be independently estimated from a single time-domain measurement of the complex vibrational amplitude fluctuations. In turn, we show that $H_2/H_1$ enables the rapid determination of both the Duffing and nonlinear damping coefficients of the resonator without an absolute phase calibration. This method, based on circularly modulated drives, may prove useful for characterizing slowly drifting devices, such as sliding graphene resonators, resonators fabricated on leaky dielectrics, and viscoelastic resonators based on moiré superlattices.",
+  "authors": [
+   "Joel Moser"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Joel Moser",
+  "pdf_url": "http://arxiv.org/pdf/2612.12188",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-07",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "A circular probe of nanomechanical nonlinearity",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.12377": {
+  "abstract": "In this paper, we consider the Diblock-Copolymer-Homopolymer model, a coupled system characterizing micro- and macro-phase separations deduced by a multi-parameter free energy functional with a nonlocal term, to investigate the self-assembly of copolymers under soft confinement. The main challenges of numerical simulations come from the strong nonlinear coupling between two equations and the requirement to preserve the energy dissipation and mass conservation at the discrete level. We propose stable and efficient first- and second-order exponential time differencing schemes coupled with the lumped mass finite element method for this model. We establish the uniform $L^\\infty$ boundedness and error estimates of the fully-discrete solutions through mathematical induction, where the higher-order consistency technique is employed for the first-order scheme. We also prove the preservation of the energy dissipation and mass conservation. Numerical experiments demonstrate the convergence rates and energy stability of the proposed methods. Diverse morphological patterns are simulated across different parameter regimes, implying the ability of the methods to accurately capture complex phase transitions and pattern formation.",
+  "authors": [
+   "Xiao Li",
+   "Baoyan Sun",
+   "Zhen Xu"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": "34 pages, 6 figures",
+  "first_author": "Xiao Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.12377",
+  "primary_category": "math.NA",
+  "published": "2026-12-08",
+  "tags": [],
+  "title": "An Energy Stable and Boundedness-Preserving Lumped Mass Finite Element Scheme with Exponential Integrator for the Diblock-Copolymer-Homopolymer Model under Soft Confinement",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.12394": {
+  "abstract": "A graph-theoretic formulation of overdamped Langevin dynamics and constitutive equations for ring polymers is developed. The polymer molecule is represented as a bead--spring network whose connectivity is described by a graph Laplacian. The modal dynamics are obtained through diagonalization of the graph Laplacian, establishing a direct connection between polymer topology, relaxation spectra, and viscoelastic constitutive behavior. The trimer ring polymer is first analyzed as the simplest nontrivial closed polymer network. In the symmetric case, the internal deformation subspace is shown to be isotropic, producing degenerate internal modes and a single relaxation time despite the existence of multiple springs. When the symmetry is broken through unequal spring stiffnesses or unequal Stokes frictions, the degeneracy is removed and the constitutive behavior becomes multimode. The analysis is then generalized to a ring polymer consisting of an arbitrary number of beads with periodic connectivity. A closed constitutive equation for the total polymer stress is derived, yielding a hierarchy of higher-order upper-convected Maxwell models. The formulation is further extended to ring polymers with unequal spring stiffnesses and unequal Stokes frictions, resulting in a generalized eigenvalue problem involving weighted graph Laplacians. The present work establishes an explicit topology--spectrum--constitutive correspondence for bead--spring polymer systems and provides a unified framework linking spectral graph theory, stochastic polymer dynamics, and continuum viscoelastic constitutive modeling.",
+  "authors": [
+   "Dingyi Pan",
+   "Ting Ye",
+   "Nhan Phan-Thien"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "18 pages abd 4 figures",
+  "first_author": "Dingyi Pan",
+  "pdf_url": "http://arxiv.org/pdf/2612.12394",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-08",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "From Graph Laplacian to Ring Polymer Dynamics: Part I",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.12800": {
+  "abstract": "In slow capillary thinning, more extensible polymer chains sustain filaments longest, guiding additive selection in sprays, printing, and emulsions. Here we show that transient flows reverse this rule at identical linear viscoelasticity. Lowering chain extensibility $b$ from 256 to 16 hastens capillary pinch-off yet more than doubles the critical Weber number in fast three-dimensional eddies, as finite strain locks less extensible chains while the neck is thick. Early locking opens an arrested beads-on-a-string regime where recoiling filaments return elastic energy below the drop scale.",
+  "authors": [
+   "Yuan Yu",
+   "Yaolong Yu",
+   "Yanhui Ding",
+   "Shi Shu"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cond-mat.soft"
+  ],
+  "comment": "13 pages, 8 figures, 5 tables (6-page main text including End Matter, plus 7-page Supplemental Material)",
+  "first_author": "Yuan Yu",
+  "pdf_url": "http://arxiv.org/pdf/2612.12800",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-08",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Transient Flows Reverse How Polymer Extensibility Controls Drop Breakup",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.12816": {
+  "abstract": "Nd3+ doped ZnO-rGO nanocomposites with varying Nd3+ doping concentrations were synthesized and systematically investigated to uncover the role of defect engineering and electronic structure modulation on their nonlinear optical properties. XRD, Raman, FTIR, and XPS analyses confirmed successful incorporation of Nd3+ into the ZnO lattice, strong interfacial interaction between ZnO and rGO, and substantial defect generation with optimum Nd3+ concentration. UV-Vis spectroscopy revealed a pronounced red shift and significant band-gap narrowing from 3.60 eV for pristine ZnO to 2.57 eV for 1.0% Nd-ZnO-rGO. Furthermore, density functional theory calculations demonstrated substantial modification of the electronic density of states, including the emergence of Nd-induced localized states near the Fermi level. The NLO response was examined using the open-aperture Z-scan technique under continuous-wave excitation at a 650 nm wavelength. Pristine ZnO exhibited negligible nonlinear absorption, whereas ZnO-rGO displayed strong reverse saturable absorption arising from efficient interfacial charge transfer and enhanced excited-state absorption. Optimum Nd incorporation significantly strengthened the nonlinear response through defect-assisted ESA, free-carrier absorption, and thermally induced carrier dynamics. Among all compositions, the 0.4% Nd-ZnO-rGO nanocomposite showed the highest nonlinear absorption. The strong agreement between experimental observations and DFT results establishes a clear electronic structure and defect-dependent enhancement of nonlinear absorption, demonstrating that controlled rare-earth doping combined with graphene hybridization provides an effective strategy for engineering advanced nonlinear optical materials for photonic and optical-limiting applications.",
+  "authors": [
+   "Wasif Rahman",
+   "Pulak Das Gupta",
+   "Md Kamal Uddin",
+   "Md Thouhidur Rashid",
+   "Suptajoy Barua",
+   "Mahmud All Islam",
+   "Harinarayan Das",
+   "Md Wahadoszamen",
+   "Ishtiaque M. Syed"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Wasif Rahman",
+  "pdf_url": "http://arxiv.org/pdf/2612.12816",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-08",
+  "tags": [
+   "nanocomposites",
+   "spectroscopy"
+  ],
+  "title": "Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.12940": {
+  "abstract": "Reactive accelerated aging (RAA) is a versatile in vitro method for evaluating long-term degradation of implantable materials, but its application to synthetic polymers remains largely unexplored. This study systematically investigated the aging conditions governing degradation of synthetic, biostable hydrogels. Polyacrylamide-based hydrogels were used as a model system because of their broad biomedical applications. Samples were exposed to different aging regimes, and material degradation was quantified by gravimetry, optical microscopy, and swelling experiments. The synergistic effects of elevated temperature and reactive oxygen species were identified, establishing RAA as a promising approach for evaluating synthetic polymer durability and post-polymerization network modification.",
+  "authors": [
+   "Alina Schadenhofer",
+   "Julia Körner"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Alina Schadenhofer",
+  "pdf_url": "http://arxiv.org/pdf/2612.12940",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-08",
+  "tags": [
+   "hydrogels",
+   "polymer-degradation",
+   "polymerization"
+  ],
+  "title": "Reactive Accelerated Aging for In Vitro Hydrogel Degradation Studies",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13025": {
+  "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of $P_b=9.4883\\pm0.0003$ d and $P_c=9.4835\\pm0.0002$ d ($|P_{\\rm b}-P_{\\rm c}| = 0.0048\\pm0.0005~d$), radii of $R_{\\rm p,b}=2.8933^{+0.1147}_{-0.1167}\\,R_\\oplus$ and $R_{\\rm p,c}=3.2528^{+0.1194}_{-0.1230}\\,R_\\oplus$. Their phase separation is $174.96^\\circ$, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavors several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only $Δ\\simeq0.011$, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau-Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. TTV forecasts predict large, coherent, anti-correlated timing variations so long-baseline observations should reveal large anti-correlated transit-timing variations, while RV/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
+  "authors": [
+   "D. del Ser",
+   "R. Martínez",
+   "O. Fors",
+   "C. Ziegler",
+   "J. Ou",
+   "R. Riddle",
+   "C. Baranec"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "astro-ph.IM"
+  ],
+  "comment": "Accepted for publication in Monthly Notices of the Royal Astronomical Society. 24 pages, 16 figures, 4 tables",
+  "first_author": "D. del Ser",
+  "pdf_url": "http://arxiv.org/pdf/2612.13025",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-08",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13234": {
+  "abstract": "We develop a thermomechanical density functional theory of electrolyte solutions containing rigid finite-size zwitterions confined between charged planar walls. The theory combines Rosenfeld's fundamental measure theory, an explicit description of the spatially separated molecular charge sites at the mean-field level, and a regularized Green-function functional for ionic electrostatic correlations. We derive the local normal stress, including a force-transfer contribution due to the finite separation of molecular charges, and establish local mechanical balance and numerical consistency with the thermodynamic evaluation of the disjoining pressure. Comparison with grand-canonical Monte Carlo simulations of coarse-grained glycine and glycylglycine models and their uncharged analogues demonstrates that ionic correlations substantially improve the predicted pressure, partly through the redistribution of counterions. The theory reproduces the opposite pressure responses of charged and uncharged osmolytes and identifies enhanced excluded-volume interactions as the dominant positive pressure contribution for zwitterions. Near-wall enrichment of zwitterions coexists with overall depletion from the pore, and the adsorption Maxwell relation connects the pressure response to the pore-width dependence of the osmolyte surface excess. For concentrated zwitterion solutions, the theory underestimates the pressure enhancement. At $1$~M, the overestimation of the reservoir pressure, which is independent of the molecular dipole moment at fixed composition and diameter in the present theory, accounts for more than half of the disjoining-pressure discrepancy. The results motivate the inclusion of zwitterionic charge fluctuations in the correlation functional.",
+  "authors": [
+   "Yury A. Budkov",
+   "Nikolai Kalikin",
+   "Petr E. Brandyshev",
+   "Victoria Vasileva",
+   "Alexey Semenchuk",
+   "Ilia Kopanichuk"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Yury A. Budkov",
+  "pdf_url": "http://arxiv.org/pdf/2612.13234",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-08",
+  "tags": [
+   "coarse-grained",
+   "monte-carlo"
+  ],
+  "title": "Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13238": {
+  "abstract": "We present a nonperturbative renormalization-group (NPRG) description of the response of thermally fluctuating crystalline membranes to isotropic mechanical constraints in the plane of the membrane, with particular emphasis on buckling. We analyze the fixed-stress (isotensional) and fixed-extension (isometric) ensembles, related by a Legendre transformation. We use the NPRG flow of the effective action to determine the scale dependence of the spontaneous extension and elastic couplings, and to describe the membrane response under imposed stress or imposed extension. We derive the stress- and strain-controlled characteristic-length exponents, their relation $ν_e=θν_σ$, and the finite-size scaling of the buckling threshold. Here $θ=(2-η)/(D-2+η)$ is the anomalous stress-strain exponent, expressed in terms of the flat-phase bending exponent $η$; the strain-controlled scaling assumes a coupling to the relevant mechanical scaling field. We compare our results with the perturbative analysis of Guitter et al. and with Shankar and Nelson's treatment, which identifies an additional constrained fixed point after integrating out the homogeneous in-plane deformation. In the homogeneous NPRG description, the two characteristic-length exponents are obtained from the flat-phase fixed point through the anomalous stress-strain relation. This offers an alternative interpretation of the distinct universality classes recently reported by Granato et al. Finally, we examine the strong-tension crossover, where flexural fluctuations are suppressed and conventional elastic behavior is progressively recovered.",
+  "authors": [
+   "O. Coquand",
+   "D. Mouhanna"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "hep-th"
+  ],
+  "comment": "31 pages, 3 figures",
+  "first_author": "O. Coquand",
+  "pdf_url": "http://arxiv.org/pdf/2612.13238",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-08",
+  "tags": [
+   "membranes"
+  ],
+  "title": "A Nonperturbative Renormalization Group approach to crystalline membranes under stress",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13267": {
+  "abstract": "For over a century, fracture mechanics has guided quantitative predictions of material and structural failure. Yet its analytical theory remains scattered across decades of literature, making it difficult to compose for complex, coupled problems where hidden domain and material assumptions, differing conventions, and numerical handoffs can fail silently. Here we introduce fracture_lean, a machine-checked research foundation separating a pre-constitutive mathematical core, an open theory and method pool, and independent problem modules. Lean verifies that source conversions reconstruct invariant physical observables while keeping modeling choices explicit, and a bidirectional human-AI workflow links proof search with independent numerical checks and lemma return. Six studies across elastic, interfacial, diffusive, and viscoelastic regimes demonstrate theory composition, conditional transfer, reusable estimates, and retained reduced-model failures. By separating kernel-checked deduction from physical validation, fracture_lean makes dependencies, conventions, and evidence boundaries inspectable, establishing an extensible foundation for community-scale cumulative research in fracture and continuum mechanics.",
+  "authors": [
+   "Yan Chen",
+   "Kai Kang",
+   "Yuhan Shen",
+   "Teng Tu",
+   "Yilun Liu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": "19 pages, 6 figures",
+  "first_author": "Yan Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.13267",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-08",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "A machine-checked research foundation for cumulative fracture mechanics",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13591": {
+  "abstract": "How many spatial contacts between monomers are needed to connect a folded polymer on the scale of its entire contour? We address this question by considering networks of polymer contacts, excluding the bonds along the backbone. As a reference, we introduce polymer Poisson--binomial networks, a class of inhomogeneous random graphs in which contacts are formed independently with probability $P(s)=c_N/s^γ$, where $s$ is the contour separation and $c_N$ fixes the mean contact degree $\\langle k\\rangle$. The exponent $γ=1$ marks the boundary between two regimes: for $γ\\leq1$, the network becomes locally tree-like with Poissonian degree statistics and exhibits Erdős--Rényi-like percolation, whereas for $γ>1$, the underlying contour geometry remains relevant in the thermodynamic limit. Using fractional Brownian conformations and randomized contact networks with identical distributions of contact lengths, we show that spatial correlations strongly suppress the growth of the largest connected component. We demonstrate analytically that the geometry of spatial contacts gives rise to a finite conditional probability of triangle closure, even when individual contact probabilities become vanishingly small. This leads to a nearly universal linear growth of the fraction of cycle-closing contacts at small mean degrees, $f_{\\rm cyc}\\simeq15\\langle k\\rangle/64$, in contrast to the cubic onset $f_{\\rm cyc}^{\\rm ER} \\simeq (4/3)\\left(\\langle k\\rangle-1\\right)^3$ above the percolation threshold in the Erdős--Rényi graph. Finally, analysis of single-cell Hi-C data reveals a substantially weaker suppression of connectivity in experimental chromatin networks, suggesting a role of coarse-graining and sparse contact sampling.",
+  "authors": [
+   "Artem Vergazov",
+   "Vladimir Palyulin",
+   "Kirill Polovnikov"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "physics.bio-ph",
+   "q-bio.BM",
+   "q-bio.MN"
+  ],
+  "comment": null,
+  "first_author": "Artem Vergazov",
+  "pdf_url": "http://arxiv.org/pdf/2612.13591",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-08",
+  "tags": [],
+  "title": "Percolation and contact correlations in fractal polymer networks",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-08"
  }
 }
