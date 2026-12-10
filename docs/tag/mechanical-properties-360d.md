@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">491 papers</span>
+  <span class="paper-count">490 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2954,11 +2954,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13897.html">Seismic wave propagation in viscoelastic media under Atangana-Baleanu fractional dynamics: Model formulation and numerical simulations</a></div></td>
 <td>Taylan Demir et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13897">2512.13897</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19708.html">On the problem of simple shear of an incompressible viscoelastic solid under finite deformations</a></div></td>
-<td>Vladislav V. Kozhukhov</td>
-<td><a href="http://arxiv.org/abs/2512.19708">2512.19708</a></td>
 </tr>
 </tbody></table>

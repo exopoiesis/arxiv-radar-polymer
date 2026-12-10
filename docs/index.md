@@ -5,15 +5,21 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-09._
+_Updated 2026-12-10._
 
-**3856** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3858** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Agaya Johnson et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14700">2612.14700</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12377.html">An Energy Stable and Boundedness-Preserving Lumped Mass Finite Element Scheme with Exponential Integrator for the Diblock-Copolymer-Homopolymer Model under Soft Confinement</a></div></td>
@@ -73,6 +79,12 @@ _Updated 2026-12-09._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13591.html">Percolation and contact correlations in fractal polymer networks</a></div></td>
 <td>Artem Vergazov et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13591">2612.13591</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13938.html">Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Oscar de Vries et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13938">2612.13938</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-09._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09914.html">Short-range multipolar resolution of London dispersion without empirical damping</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mlff-30d.html">mlff</a></div></td>
 <td>Jiwon Huh</td>
 <td><a href="http://arxiv.org/abs/2612.09914">2612.09914</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08691.html">Time-Dependent EMI SE Degradation in Nickel Conductive Paints using Coaxial TL setup</a></div><div class="paper-tags"><a href="tag/polymer-degradation-30d.html">polymer-degradation</a></div></td>
-<td>Subramaniam Saravana Sankar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08691">2612.08691</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08938.html">Universality and classification of heat conduction equations: general internal variables with a constitutive heat flux</a></div></td>
-<td>Réka Somogyfoki et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08938">2612.08938</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13938.html">Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect</a></div></td>
+<td>Oscar de Vries et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13938">2612.13938</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10787.html">High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
 <td>Seyyed Kaveh Hedayati et al.</td>
@@ -32,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06976.html">Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>
 <td>Rakibul Islam Kanak et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06976">2612.06976</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04040.html">Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing</a></div></td>
-<td>Xiaohan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04040">2612.04040</a></td>
 </tr>
 </tbody></table>

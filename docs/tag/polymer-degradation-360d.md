@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-degradation — 360d</h1>
-  <span class="paper-count">43 papers</span>
+  <span class="paper-count">42 papers</span>
   <nav class="window-nav"><a href="polymer-degradation-7d.html">7d</a> <a href="polymer-degradation-30d.html">30d</a> <a href="polymer-degradation-90d.html">90d</a> <strong>360d</strong> <a href="polymer-degradation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -266,11 +266,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02519.html">Polymer-Iron Oxide Hybrid Films for Controlling Electrokinetic Properties</a></div><div class="paper-tags"><a href="membranes-360d.html">membranes</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
 <td>Austin Dick et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02519">2601.02519</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12569.html">Mechanisms of inductively coupled BCl3-plasma interaction with the GaN surfaceMechanisms of inductively coupled BCl3-plasma interaction with the GaN surface</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Anton Kobelev et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12569">2512.12569</a></td>
 </tr>
 </tbody></table>
