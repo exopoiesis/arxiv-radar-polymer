@@ -1556,6 +1556,30 @@
   ],
   "updated": "2026-12-08"
  },
+ "2612.13779": {
+  "abstract": "The problem of localization of the global minimum of radial stress in a viscoelastic hollow cylinder undergoing internal surface accretion is investigated. The mechanical formulation accounts for material aging, hereditary effects, and decreasing internal pressure. Within a linear hereditary model with a moving boundary, the governing Volterra integral equation is reduced to an equivalent second-order ordinary differential equation. The initial conditions accounting for instantaneous initial loading are established, and the existence and uniqueness of the solution are justified. An analytical sufficient condition for the localization of the unique global minimum of radial stress at the interface between the original and accreted materials is proved. The corresponding critical accretion duration depends only on the rheological parameters and is independent of the geometrical dimensions of the cylinder and the initial pressure. Under this condition, the maximum radial compression strictly exceeds the applied internal pressure throughout the accretion process. The influence of finite-duration preloading on the initial hereditary state is investigated. Sharp two-sided bounds on the critical accretion duration are established over the class of absolutely continuous monotone preloading histories. Explicit estimates accounting for the material age and preloading duration are derived. The instantaneous loading criterion is recovered through a limiting transition that is uniform over the admissible preloading histories with zero initial material age. Numerical calculations illustrate three spatial localization regimes of the radial stress minimum: at the material interface, within the accreted material, and at the inner surface. The results enable the identification of regimes of interface localization without reconstructing the entire spatial stress field.",
+  "authors": [
+   "Andrii V. Siasiev",
+   "Roman O. Bilichenko"
+  ],
+  "categories": [
+   "physics.class-ph"
+  ],
+  "comment": "22 pages, 2 figures, 2 tables",
+  "first_author": "Andrii V. Siasiev",
+  "pdf_url": "http://arxiv.org/pdf/2612.13779",
+  "primary_category": "physics.class-ph",
+  "published": "2026-12-07",
+  "tags": [
+   "mechanical-properties",
+   "rheology"
+  ],
+  "title": "Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-07"
+ },
  "2612.13938": {
   "abstract": "Self-imaging - lens-less revival of a coherent field at discrete axial planes - offers a route to three-dimensional light patterning. The Montgomery effect generalizes self-imaging to aperiodic, tightly localized fields by confining the spatial spectrum to components whose axial wavenumbers are equally spaced. Experimental realizations have so far operated at low numerical aperture, where the paraxial square-root law for the spatial frequencies suffices. Here, we show that a paraxially designed Montgomery field fails at high numerical aperture in two distinct ways: its self-imaging period contracts, and it accumulates a residual phase, equivalent to spherical aberration, that restricts the paraxial design to a limited axial distance. Implementing instead the exact self-imaging condition with phase-only flat optics - dielectric metasurfaces and grayscale multi-level diffractive optics - we observe axial arrays of 0.8-$μ$m spots at a numerical aperture of $\\approx\\!0.29$ revived over more than 50 planes separated by 50~$μ$m, and of 2.3-$μ$m spots revived over more than 100 axial planes spanning 120 mm distance. These results establish the non-paraxial Montgomery effect as a design principle for compact multi-plane light patterns, with applications in multi-plane microscopy, three-dimensional optical trapping, additive manufacturing, and laser processing.",
   "authors": [
@@ -1588,6 +1612,32 @@
   ],
   "updated": "2026-12-08"
  },
+ "2612.14307": {
+  "abstract": "The attenuation of shallow sediments controls how strongly earthquake ground motion is amplified, yet it is far harder to constrain than velocity. Vertical-array inversions usually return one best-fitting value per layer, leaving open whether it is constrained by the data or reflects trade-offs among layers. Here we estimate the $S$-wave damping constant $h = (2Q_s)^{-1}$ of each layer, with its posterior distribution, from a ten-level vertical array that samples the upper 58 m of sediments at Omoto, Iwate, Japan. The spectral ratios of 73 weak-motion records to the bedrock sensor show troughs much shallower than one-dimensional viscoelastic theory predicts, so we use only the heights and frequencies of the first three spectral peaks. The posterior is sampled with a Laplace likelihood whose scale parameters absorb the model misfit and that is corrected for correlated residuals. For a two-layer model divided at a geological boundary at 26.5 m, $h$ is 2.1% (16-84% range, 1.4-2.7%) in the upper layer and 1.1% (0.6-1.7%) in the lower layer, corresponding to $Q_s$ of 24 and 44. The two values trade off, but both are clearly constrained relative to the prior. The posterior is about twice as wide as the scatter from bootstrap resampling of the earthquakes, as expected when the likelihood accounts for model misfit. With three or more layers, some layers remain poorly constrained and point estimates become unstable. The number of constrainable layers is set not by the number of sensors but by the usable peaks, their sensitivity to each layer and how well theory reproduces them. We find no clear frequency dependence of $Q_s$ between 0.3 and 5.3 Hz. These results show that posterior distributions, rather than point estimates, are needed to judge which features of an attenuation profile are supported by the data.",
+  "authors": [
+   "Harusato Kimura",
+   "Kimitoshi Sakai",
+   "Daiki Yamashita",
+   "Hiroko Imamura",
+   "Hitoshi Morikawa"
+  ],
+  "categories": [
+   "physics.geo-ph"
+  ],
+  "comment": null,
+  "first_author": "Harusato Kimura",
+  "pdf_url": "http://arxiv.org/pdf/2612.14307",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-09"
+ },
  "2612.14700": {
   "abstract": "Alternating electric fields favour crystallisation and suppress liquid--liquid phase separation (LLPS) in protein--salt solutions, as recently shown for lysozyme in the presence of sodium thiocyanate (NaSCN); yet, the molecular origin of these observations remains unresolved. We introduce a coarse-grained, patchy-ellipsoid protein model in which explicit ions interact with a heterogeneously charged protein surface through tunable short-range sticky potentials and long-range Coulomb forces. Implicit-solvent Langevin dynamics simulations of a single protein were performed across a systematic grid of patch--ion potential forms, stickiness parameters, and applied field amplitudes. With increasing field, the number of adsorbed SCN$^{-}$ ions decreases for long-ranged patch--ion potentials but passes through a maximum for short-ranged ones; the effective protein charge, nevertheless, rises monotonically towards its bare value. The dipole moment, by contrast, passes through a maximum, which is due to the anisotropy of the adsorption with respect to the field direction. These findings offer an explanation for dedicated experiments reported here, in which the crystallisation boundary first shifts to lower salt concentration at low field and then moves upward as the field is increased, as expected for crystallisation governed by dipolar interactions. The simulations thus provide a consistent microscopic rationalisation of the field-induced effects on protein phase behaviour.",
   "authors": [
@@ -1617,5 +1667,167 @@
    "Sustainability & Functional Applications"
   ],
   "updated": "2026-12-09"
+ },
+ "2612.15416": {
+  "abstract": "Heat transport in low-symmetry crystals, layered materials, and nanostructures is inherently direction-dependent. Quantifying the in-plane and cross-plane thermal conductivity requires measurements that isolate heat flow along a well-defined direction, ideally without contact. Frequency-domain thermoreflectance (FDTR) with a line-shaped heater confines heat flow perpendicular to the line, and its beam-offset variant (BO-FDTR), probing at offsets much larger than the beam widths, is highly sensitive to in-plane heat flow. Here, we extend the analysis of BO-FDTR in three respects. First, we develop a multilayer Green's function analysis that accounts for the finite heater length; restricting the fit to large offsets with a free constant at each frequency makes it insensitive to the beam widths. For gold-coated glass, a crossover between gold- and glass-dominated lateral heat flow enables the simultaneous determination of the thermal conductivities of transducer and substrate, and we give an empirical criterion predicting the crossover frequency. Second, line- and point-shaped heaters on a 2 μm thick Si membrane yield diffusivities that agree within 5 %, and their independent extraction from amplitude and phase provides an internal validation. We further establish the minimum heater length for undistorted phase and amplitude trends, approximately ten and four thermal penetration depths, respectively. This material-independent design rule quantitatively explains the low-frequency deviations observed on two membranes with very different diffusivities. Third, we introduce an ultrathin, non-percolating gold nanoparticle transducer that ensures sample-dominated in-plane heat transport, preserving a single-material analysis for transparent samples, as demonstrated for a 50 nm thick SiNx membrane.",
+  "authors": [
+   "Simon Freund",
+   "Pubali Chaudhury",
+   "Mariano Campoy Quiles",
+   "Markus Retsch",
+   "Juan Sebastián Reparaz"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Simon Freund",
+  "pdf_url": "http://arxiv.org/pdf/2612.15416",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "membranes",
+   "thermal-conductivity"
+  ],
+  "title": "Advanced analysis of beam-offset frequency-domain thermoreflectance with a line-shaped heater: A contactless tool for studying directional thermal transport",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16063": {
+  "abstract": "The addition of a minute concentration of polymers to a Newtonian solvent causes a number of instabilities to occur in rectilinear flows such as the Gorodtsov-Leonov modes, the center mode, and the polymer diffusive instability (PDI). Here, we examine how velocity-gradient-based Navier slip modifies these instabilities in plane Poiseuille flow for a FENE-P viscoelastic fluid considering inertialess flow and the finite Reynolds number case using linear stability analysis and direct numerical simulations. We study a wall-localized mode, termed slip-PDI, which becomes unstable beyond a critical slip length and becomes unstable over an increasingly broad range of Weissenberg numbers and Reynolds numbers as slip increases. Unlike the conventional PDI, which is enhanced by inertia, the slip-induced unstable region is bounded above in Reynolds number. Wall slip is shown to make both the Gorodtsov-Leonov modes and center modes more unstable. In the inertialess limit, the nonlinear development of the slip-PDI produces a two-dimensional travelling wave that becomes unstable to spanwise disturbances, leading to a chaotic state that is identified with elastic turbulence. At finite Reynolds numbers, the nonlinear evolution of the slip-PDI leads to two-dimensional elasto-inertial turbulence, characterized by the detachment of initially wall-localized polymer-stretch sheets into the channel interior.",
+  "authors": [
+   "Isaac J. G. Lewis",
+   "Miguel Beneitez",
+   "C. Ricardo Constante-Amores"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Isaac J. G. Lewis",
+  "pdf_url": "http://arxiv.org/pdf/2612.16063",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-10",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Slip-induced instability and transition in viscoelastic channel flow",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16162": {
+  "abstract": "The molecular weight ($M_{\\rm n}$) dependence of local polymer dynamics and molecular packing in low-$cis$ (amorphous) polybutadiene across the entanglement threshold ($M_{\\rm n} = 0.45$k--3.3M Da) was systematically investigated via spin relaxation of diamagnetic muons bonded to the polymer chains. The observed effective linewidth $Λ_{\\rm eff}(T)$ at the low-temperature limit exhibits a remarkable increase with decreasing $M_{\\rm n}$, providing direct microscopic evidence for an increased spatial density of surrounding proton nuclear moments due to the enhanced local packing density in shorter chain systems. With increasing $T$, $Λ_{\\rm eff}(T)$ exhibits a sharp decrease above $T^*$ due to the molecular motion, where $T^*$ shifts upward from $\\approx$100 K to 150 K with decreasing $M_{\\rm n}$ (opposite to the glass transition temperature $T_{\\rm g}$). Furthermore, the effective fluctuation frequency $ν_{\\rm eff}(T)$ reveals a distinct dichotomy in relaxation modes: while a broad fluctuation mode attributed to the elemental (E) process featuring a distribution of activation energies persists across all molecular weights, highly cooperative multiple modes attributed to the Johari-Goldstein (JG) process emerges predominantly in the shorter-chain regime. These findings demonstrate the unique capability of muon spin relaxation to unravel spatial and temporal correlation of relaxation dynamics in polymers.",
+  "authors": [
+   "S. Takeshita",
+   "H. Okabe",
+   "M. Hiraishi",
+   "K. M. Kojima",
+   "A. Koda",
+   "H. Seto",
+   "F. L. Pratt",
+   "T. Masui",
+   "N. Wakabayashi",
+   "R. Kadono"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8 pages, 5 figures",
+  "first_author": "S. Takeshita",
+  "pdf_url": "http://arxiv.org/pdf/2612.16162",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-10",
+  "tags": [
+   "glass-transition"
+  ],
+  "title": "Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16235": {
+  "abstract": "We numerically investigated the stretching, thinning, and breakup of filaments in very dilute aqueous polyethylene oxide (PEO) solutions under conditions representative of ejection from a piezo-driven extensional rheometer equipped with a drop-on-demand (DOD) head. The liquid-gas interface was captured using a volume-of-fluid method. The viscoelastic response of the liquid phase was described using the finitely extensible nonlinear elastic-Peterlin (FENE-P) model. For each of the seven polymer concentrations, the model relaxation time was set to the extensional relaxation time obtained from the DOD measurements and was held constant, whereas eight values of the finite extensibility parameter $L^2$ were compared. At the reference value $L^2=3720$, the simulations reproduced the experimentally observed transition from a nearly concentration-independent extensional relaxation time at low concentrations to a power-law increase with concentration. Regarding the finite extensibility effects, the extensional relaxation time extracted from the simulated filament thinning and the time integral of the mean axial polymer stress up to nozzle pinch-off varied nonmonotonically with $L^2$ at the representative high concentration. Furthermore, spatiotemporal distributions of the chain stretch and polymer stress revealed that regions of high stretch and stress were localized under the representative low-concentration condition, whereas they extended over a wide range and persisted for a long time under the representative high-concentration condition.",
+  "authors": [
+   "Haruki Ishikawa",
+   "Masakazu Muto",
+   "Tomohiro Nimura",
+   "Shinji Tamano"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Haruki Ishikawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.16235",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-10",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16261": {
+  "abstract": "Major ampullate spider silk fibers exhibit outstanding mechanical properties, yet understanding the structure-property relationships remains challenging due to significant mechanical variability across species and processing conditions. Here, we develop a unified, microscopically motivated constitutive framework that captures the uniaxial tensile response of spider silk across molecular alignments and species diversity. The macroscopic response is decoupled into two parallel mechanisms: an elasto-plastic network, representing the distortion and dissociation of intermolecular hydrogen bonds, and an entropic network, governed by non-Gaussian stretching of amorphous polypeptide chains. Chain-level behavior is mapped to the continuum using a micro-sphere integration scheme accounting for referential chain orientation. The framework is validated against extensive experimental data across eleven species and diverse alignment states. The model agrees with experimental data and reveals how processing and evolutionary adaptations modulate microstructural parameters, including intermolecular bond density, chain alignment, and initial chain stretch. This framework provides a predictive foundation for designing bioinspired fibers with tailored mechanical properties.",
+  "authors": [
+   "Renata Olivé",
+   "José Pérez-Riguero",
+   "Gustavo Victor Guinea",
+   "Noy Cohen"
+  ],
+  "categories": [
+   "physics.bio-ph"
+  ],
+  "comment": null,
+  "first_author": "Renata Olivé",
+  "pdf_url": "http://arxiv.org/pdf/2612.16261",
+  "primary_category": "physics.bio-ph",
+  "published": "2026-12-10",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Spider silk fibers: A unified micromechanical framework across molecular alignments and species",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17345": {
+  "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
+  "authors": [
+   "Li-Zhong Szu-Tu",
+   "Ting-Lin Wu",
+   "Chia-Jui Chang",
+   "He Syu",
+   "Yi-Ruei Liu",
+   "Wei-Lun Chao",
+   "Yu-Lun Liu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://sytwu.github.io/VITRO/",
+  "first_author": "Li-Zhong Szu-Tu",
+  "pdf_url": "http://arxiv.org/pdf/2612.17345",
+  "primary_category": "cs.CV",
+  "published": "2026-12-10",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+  "topics": [
+   "Generative Design & Inverse Design"
+  ],
+  "updated": "2026-12-10"
  }
 }

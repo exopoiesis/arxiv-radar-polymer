@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15416.html">Advanced analysis of beam-offset frequency-domain thermoreflectance with a line-shaped heater: A contactless tool for studying directional thermal transport</a></div><div class="paper-tags"><a href="membranes-360d.html">membranes</a></div></td>
+<td>Simon Freund et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15416">2612.15416</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10744.html">Ambient-Dried Carbon Xerogels with Reduced Graphene Oxide for Thermoelectric Thermal Insulation</a></div></td>
 <td>Shoeb Athar et al.</td>
@@ -308,11 +314,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18089.html">Direct Observation of Energy Transport Dynamics and High Thermal Conductance across Single Solid-Molecule Junctions</a></div></td>
 <td>Md. Shahriar Hossain Shuvo et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18089">2512.18089</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.03372.html">Optimal Sizing and Material Choice for Additively Manufactured Compact Plate Heat Exchangers</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
-<td>Mehmet Basaran et al.</td>
-<td><a href="http://arxiv.org/abs/2504.03372">2504.03372</a></td>
 </tr>
 </tbody></table>

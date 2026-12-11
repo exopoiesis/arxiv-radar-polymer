@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>spectroscopy — 30d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="spectroscopy-7d.html">7d</a> <strong>30d</strong> <a href="spectroscopy-90d.html">90d</a> <a href="spectroscopy-360d.html">360d</a> <a href="spectroscopy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,11 +50,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24391.html">Structure and Thermal Conductivity of Epoxy-Graphene Oxide Composites from 4.5 to 300 K</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a></div></td>
 <td>A. Jeżowski et al.</td>
 <td><a href="http://arxiv.org/abs/2611.24391">2611.24391</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13800.html">Additively manufactured ceramic platforms for miniaturized optical frequency references and robust atomic sensor systems</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
-<td>Marc Christ et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13800">2611.13800</a></td>
 </tr>
 </tbody></table>

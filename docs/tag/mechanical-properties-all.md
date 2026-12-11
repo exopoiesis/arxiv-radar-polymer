@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mechanical-properties — all</h1>
-  <span class="paper-count">911 papers</span>
+  <span class="paper-count">916 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div></td>
+<td>Isaac J. G. Lewis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16235.html">Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry</a></div></td>
+<td>Haruki Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16235">2612.16235</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div></td>
+<td>Renata Olivé et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div></td>
+<td>Harusato Kimura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14307">2612.14307</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12394.html">From Graph Laplacian to Ring Polymer Dynamics: Part I</a></div></td>
@@ -38,6 +62,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12188.html">A circular probe of nanomechanical nonlinearity</a></div></td>
 <td>Joel Moser</td>
 <td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="rheology-all.html">rheology</a></div></td>
+<td>Andrii V. Siasiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>

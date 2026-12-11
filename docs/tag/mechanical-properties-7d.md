@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div></td>
+<td>Isaac J. G. Lewis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16235.html">Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry</a></div></td>
+<td>Haruki Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16235">2612.16235</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div></td>
+<td>Renata Olivé et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div></td>
+<td>Harusato Kimura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14307">2612.14307</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12394.html">From Graph Laplacian to Ring Polymer Dynamics: Part I</a></div></td>
@@ -40,33 +64,15 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
+<td>Andrii V. Siasiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09429.html">From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari</a></div><div class="paper-tags"><a href="soft-matter-7d.html">soft-matter</a></div></td>
 <td>Michiko Shimokawa et al.</td>
 <td><a href="http://arxiv.org/abs/2612.09429">2612.09429</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05425.html">Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a> · <a href="spectroscopy-7d.html">spectroscopy</a> · <a href="tem-7d.html">tem</a></div></td>
-<td>Nisha Pawar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05425">2612.05425</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05806.html">In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions</a></div></td>
-<td>Yanglei Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05806">2612.05806</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05822.html">Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver</a></div></td>
-<td>Yanglei Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05822">2612.05822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05864.html">Coherent structures of purely elastic turbulence in pipe flow</a></div></td>
-<td>Keaton J. Burns et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05864">2612.05864</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>rheology — 30d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="rheology-7d.html">7d</a> <strong>30d</strong> <a href="rheology-90d.html">90d</a> <a href="rheology-360d.html">360d</a> <a href="rheology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10787.html">High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
 <td>Seyyed Kaveh Hedayati et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10787">2612.10787</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Andrii V. Siasiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -44,17 +50,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17638.html">AI-guided robotic in situ fabrication of curvature- and tissue-adaptive wireless bioelectronics</a></div><div class="paper-tags"><a href="dielectric-properties-30d.html">dielectric-properties</a></div></td>
 <td>Hiroyuki Tetsuka et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17638">2611.17638</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13969.html">Rheology of Parametric Odd Materials</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Pedro Cosme et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13969">2611.13969</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14104.html">Purely elastic centre-mode instability in channel and pipe flows of a simplified Phan-Thien-Tanner fluid</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Calum S. Skene et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14104">2611.14104</a></td>
 </tr>
 </tbody></table>

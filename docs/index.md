@@ -5,15 +5,57 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-10._
+_Updated 2026-12-11._
 
-**3858** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3866** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15416.html">Advanced analysis of beam-offset frequency-domain thermoreflectance with a line-shaped heater: A contactless tool for studying directional thermal transport</a></div><div class="paper-tags"><a href="tag/membranes-30d.html">membranes</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
+<td>Simon Freund et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15416">2612.15416</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Isaac J. G. Lewis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16162.html">Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
+<td>S. Takeshita et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16162">2612.16162</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16235.html">Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Haruki Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16235">2612.16235</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Renata Olivé et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17345.html">VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing</a></div><div class="paper-tags"><a href="tag/diffusion-model-30d.html">diffusion-model</a></div></td>
+<td>Li-Zhong Szu-Tu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17345">2612.17345</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Harusato Kimura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14307">2612.14307</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
@@ -151,47 +193,5 @@ _Updated 2026-12-10._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12188.html">A circular probe of nanomechanical nonlinearity</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Joel Moser</td>
 <td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09297.html">First-Principles Inverse Design of Block Copolymer Anion Exchange Membranes</a></div><div class="paper-tags"><a href="tag/membranes-30d.html">membranes</a> · <a href="tag/polymerization-30d.html">polymerization</a></div></td>
-<td>Justin Tahmassebpur et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09297">2612.09297</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09425.html">Rise and fall of complexity at thermal resolution</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Yue Li</td>
-<td><a href="http://arxiv.org/abs/2612.09425">2612.09425</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09429.html">From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/soft-matter-30d.html">soft-matter</a></div></td>
-<td>Michiko Shimokawa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09429">2612.09429</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09506.html">Helium-silicate miscibility in super-Earths and sub-Neptunes</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Akash Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09506">2612.09506</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09730.html">Coupled odd viscosity and edge flows drive phase separation in active spinner mixtures</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Yu Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09730">2612.09730</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09739.html">CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Dalal E. Aldossary et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09739">2612.09739</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09914.html">Short-range multipolar resolution of London dispersion without empirical damping</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/mlff-30d.html">mlff</a></div></td>
-<td>Jiwon Huh</td>
-<td><a href="http://arxiv.org/abs/2612.09914">2612.09914</a></td>
 </tr>
 </tbody></table>

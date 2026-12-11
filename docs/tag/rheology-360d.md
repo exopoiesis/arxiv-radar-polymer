@@ -22,6 +22,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.10787">2612.10787</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
+<td>Andrii V. Siasiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06118.html">Observation of Conditional Hydrodynamic Brownian Motion</a></div></td>
 <td>Jason Boynewicz et al.</td>
@@ -728,11 +734,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16590.html">Recent Advances in Metallic Glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="inverse-design-360d.html">inverse-design</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="multiscale-modeling-360d.html">multiscale-modeling</a></div></td>
 <td>Silvia Bonfanti et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16590">2512.16590</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13520.html">Kovacs-like memory effect in strain stiffening collagen networks</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
-<td>Abhishek Ghadai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13520">2512.13520</a></td>
 </tr>
 </tbody></table>

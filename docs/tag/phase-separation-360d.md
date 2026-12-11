@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">286 papers</span>
+  <span class="paper-count">284 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1718,17 +1718,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.20170.html">Unconventional magnetization in the multiphase superconductor PdBi$_2$</a></div></td>
 <td>Wenjun Kuang et al.</td>
 <td><a href="http://arxiv.org/abs/2504.20170">2504.20170</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.20312.html">Phase Separation in Kitaev Chain</a></div></td>
-<td>Kazuhiro Kuboki</td>
-<td><a href="http://arxiv.org/abs/2510.20312">2510.20312</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13071.html">3D lattice Monte Carlo modeling of morphology formation of Si/SiOx nanocomposites during phase separation of nonstoichiometric Si oxide films</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Ivan Oliinyk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13071">2512.13071</a></td>
 </tr>
 </tbody></table>

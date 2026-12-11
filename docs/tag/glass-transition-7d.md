@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16162.html">Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence</a></div></td>
+<td>S. Takeshita et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16162">2612.16162</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10709.html">Glass Formation of Two-Dimensional Carbide</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Zhongyong Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10709">2612.10709</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05723.html">The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids</a></div></td>
-<td>Shiv Prakash Mishra et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05723">2612.05723</a></td>
 </tr>
 </tbody></table>

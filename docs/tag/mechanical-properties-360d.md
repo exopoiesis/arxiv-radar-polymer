@@ -16,6 +16,30 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div></td>
+<td>Isaac J. G. Lewis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16235.html">Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry</a></div></td>
+<td>Haruki Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16235">2612.16235</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div></td>
+<td>Renata Olivé et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div></td>
+<td>Harusato Kimura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14307">2612.14307</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12394.html">From Graph Laplacian to Ring Polymer Dynamics: Part I</a></div></td>
 <td>Dingyi Pan et al.</td>
@@ -38,6 +62,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12188.html">A circular probe of nanomechanical nonlinearity</a></div></td>
 <td>Joel Moser</td>
 <td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="rheology-360d.html">rheology</a></div></td>
+<td>Andrii V. Siasiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -2924,35 +2954,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13230.html">Mechanical Heterogeneity and the Nuclear Mechanome: Towards an Omics-Level Understanding of Nuclear Function</a></div></td>
 <td>Lucia Benito-Barca et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13230">2512.13230</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.02132.html">Return point memory in knitted fabrics</a></div></td>
-<td>Elizabeth J. Dresselhaus et al.</td>
-<td><a href="http://arxiv.org/abs/2512.02132">2512.02132</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11646.html">Marrying critical oscillators with traveling waves shapes nonlinear sound processing in the cochlea</a></div></td>
-<td>Henri Ver Hulst et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11646">2512.11646</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13220.html">Experimental design of a millifluidic flow-focusing method for biomimetic nanocellulose and hemicellulose-based biopolymer fibres</a></div><div class="paper-tags"><a href="hydrogels-360d.html">hydrogels</a></div></td>
-<td>Moisy Amélie et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13220">2512.13220</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13520.html">Kovacs-like memory effect in strain stiffening collagen networks</a></div><div class="paper-tags"><a href="rheology-360d.html">rheology</a></div></td>
-<td>Abhishek Ghadai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13520">2512.13520</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13897.html">Seismic wave propagation in viscoelastic media under Atangana-Baleanu fractional dynamics: Model formulation and numerical simulations</a></div></td>
-<td>Taylan Demir et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13897">2512.13897</a></td>
 </tr>
 </tbody></table>
