@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">187 papers</span>
+  <span class="paper-count">189 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
+<td>Mads Sørensen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16487">2612.16487</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="glass-transition-360d.html">glass-transition</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Dmytro Khomenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13938.html">Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect</a></div></td>

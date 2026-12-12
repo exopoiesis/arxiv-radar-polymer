@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>coarse-grained — 30d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <strong>30d</strong> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16539.html">Ising theory of topological transitions in planar dimer-loop models</a></div></td>
+<td>Jay Pandey et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16539">2612.16539</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16911.html">Conformational Free Energies from Within-State Fluctuations</a></div></td>
+<td>Eli Eydlin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16911">2612.16911</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17236.html">oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model</a></div></td>
+<td>Andrea Bonato et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17236">2612.17236</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="phase-separation-30d.html">phase-separation</a></div></td>
@@ -140,17 +158,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18236.html">Deciphering multiple binding modes in large protein complexes via Enhanced Sampling and beta-VAE: the CYFIP1-eIF4E case</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a> · <a href="enhanced-sampling-30d.html">enhanced-sampling</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Francesco Pignotti et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18236">2611.18236</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15806.html">Heterogeneous ice nucleation with TIP4P/Ice: the role of lattice mismatch</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>M. Camarillo et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15806">2611.15806</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15845.html">Potts Order Preempts Emergence of 2-Form U(1) Spin Liquidity in Three-Dimensional Spin Vorticity Models</a></div><div class="paper-tags"><a href="membranes-30d.html">membranes</a></div></td>
-<td>Michael D. Burke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15845">2611.15845</a></td>
 </tr>
 </tbody></table>

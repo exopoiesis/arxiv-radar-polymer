@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="additive-manufacturing-90d.html">additive-manufacturing</a></div></td>
+<td>Mads Sørensen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16487">2612.16487</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-05</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09013.html">Phase Diagrams of Two-Dimensional Screened-Coulombic Two-Component Liquids</a></div></td>
 <td>Eva Pospíšilová et al.</td>
@@ -290,11 +296,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14586.html">A New Framework for Interfacial Statistics: Exact n-Point Correlations of Gaussian Level Sets</a></div></td>
 <td>Aleksei M. Cherkasov et al.</td>
 <td><a href="http://arxiv.org/abs/2609.14586">2609.14586</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13715.html">Event-Time Order-Flow Memory, Operational-Time Impact, and Subordinated Market Observables</a></div></td>
-<td>Christopher Angstmann et al.</td>
-<td><a href="http://arxiv.org/abs/2609.13715">2609.13715</a></td>
 </tr>
 </tbody></table>

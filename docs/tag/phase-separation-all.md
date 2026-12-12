@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-separation — all</h1>
-  <span class="paper-count">575 papers</span>
+  <span class="paper-count">576 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <a href="phase-separation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a></div></td>
 <td>Agaya Johnson et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14700">2612.14700</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15407.html">Ultramassive white dwarf models for asteroseismology</a></div></td>
+<td>Francisco C. De Gerónimo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15407">2612.15407</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>

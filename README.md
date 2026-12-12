@@ -1,8 +1,8 @@
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 3866 papers across 26 months.
+**Total corpus:** 3874 papers across 26 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -85,7 +85,7 @@
 |**2025-04-29**|**Evaluating Effects of Augmented SELFIES for Molecular Understanding Using QK-LSTM**|Collin Beaudoin et al.|[2504.20789](http://arxiv.org/abs/2504.20789)|[md](abstracts/2504.20789.md)|
 |**2025-03-30**|**POINT$^{2}$: A Polymer Informatics Training and Testing Database**|Jiaxin Xu et al.|[2503.23491](http://arxiv.org/abs/2503.23491)|[md](abstracts/2503.23491.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Property Prediction & QSPR
 
@@ -142,7 +142,7 @@
 |**2026-11-16**|**RevealLO: Global-Scale FWI Including Long-Period Major-Arc Surface Wave and Multi-Orbit Body Wave Data**|C. J. Schiller et al.|[2611.21322](http://arxiv.org/abs/2611.21322)|[md](abstracts/2611.21322.md)|
 |**2026-11-15**|**Resolvent-based modeling of turbulent flow over multilayer compliant surfaces**|Rutvij Bhagwat et al.|[2611.20281](http://arxiv.org/abs/2611.20281)|[md](abstracts/2611.20281.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Generative Design & Inverse Design
 
@@ -199,12 +199,16 @@
 |**2025-12-25**|**Hierarchical Stacking Optimization Using Dirichlet's Process (SoDip): Towards Accelerated Design for Graft Polymerization**|Amgad Ahmed Ali Ibrahim et al.|[2512.22279](http://arxiv.org/abs/2512.22279)|[md](abstracts/2512.22279.md)|
 |**2025-12-14**|**Mechanisms of inductively coupled BCl3-plasma interaction with the GaN surfaceMechanisms of inductively coupled BCl3-plasma interaction with the GaN surface**|Anton Kobelev et al.|[2512.12569](http://arxiv.org/abs/2512.12569)|[md](abstracts/2512.12569.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Molecular Dynamics & Multiscale Modeling
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**Topological Non-Ergodic H-Bridge and Lock-In/Lock-Out Transitions Based on Boltzmann's Kinetic Framework: Nonvolatile Glass in Configuration Space**|Rho Shin Myong|[2612.16146](http://arxiv.org/abs/2612.16146)|[md](abstracts/2612.16146.md)|
+|**2026-12-10**|**Ising theory of topological transitions in planar dimer-loop models**|Jay Pandey et al.|[2612.16539](http://arxiv.org/abs/2612.16539)|[md](abstracts/2612.16539.md)|
+|**2026-12-10**|**Conformational Free Energies from Within-State Fluctuations**|Eli Eydlin et al.|[2612.16911](http://arxiv.org/abs/2612.16911)|[md](abstracts/2612.16911.md)|
+|**2026-12-10**|**oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model**|Andrea Bonato et al.|[2612.17236](http://arxiv.org/abs/2612.17236)|[md](abstracts/2612.17236.md)|
 |**2026-12-08**|**Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions**|Yury A. Budkov et al.|[2612.13234](http://arxiv.org/abs/2612.13234)|[md](abstracts/2612.13234.md)|
 |**2026-12-08**|**A Nonperturbative Renormalization Group approach to crystalline membranes under stress**|O. Coquand et al.|[2612.13238](http://arxiv.org/abs/2612.13238)|[md](abstracts/2612.13238.md)|
 |**2026-12-08**|**Percolation and contact correlations in fractal polymer networks**|Artem Vergazov et al.|[2612.13591](http://arxiv.org/abs/2612.13591)|[md](abstracts/2612.13591.md)|
@@ -251,17 +255,15 @@
 |**2026-11-18**|**Reliability-based Sizing of Energy Storage for Large Load Integration**|Atri Bera et al.|[2611.25176](http://arxiv.org/abs/2611.25176)|[md](abstracts/2611.25176.md)|
 |**2026-11-17**|**Polymer adsorption on vicinal surfaces**|Nathann T. Rodrigues et al.|[2611.22966](http://arxiv.org/abs/2611.22966)|[md](abstracts/2611.22966.md)|
 |**2026-11-16**|**Foundation Tensor Networks Generalize Across Lattice Hamiltonians**|Ryan T. Grimm et al.|[2611.17655](http://arxiv.org/abs/2611.17655)|[md](abstracts/2611.17655.md)|
-|**2026-11-16**|**FiuMD: Heterogeneous Batching for Coarse-Grained Molecular Dynamics with Neural Network Potentials**|Hugo D. Hernández R. et al.|[2611.20429](http://arxiv.org/abs/2611.20429)|[md](abstracts/2611.20429.md)|
-|**2026-11-16**|**Shortest-path percolation and structural robustness of quantum internet networks**|Victor H. F. Francheto et al.|[2611.21855](http://arxiv.org/abs/2611.21855)|[md](abstracts/2611.21855.md)|
-|**2026-11-15**|**Self-assembly of dipolar nanoclusters on an attractive substrate: A coarse-grained simulation approach**|Denis Gessert et al.|[2611.20002](http://arxiv.org/abs/2611.20002)|[md](abstracts/2611.20002.md)|
-|**2026-11-14**|**Interplay of interfacial energetics and selective Ni segregation in the morphology of co-precipitates in low-alloy steels**|Jia-Hong Ke et al.|[2611.19060](http://arxiv.org/abs/2611.19060)|[md](abstracts/2611.19060.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Microstructure, Morphology & Characterization
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-09**|**Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation**|Agaya Johnson et al.|[2612.14700](http://arxiv.org/abs/2612.14700)|[md](abstracts/2612.14700.md)|
+|**2026-12-09**|**Ultramassive white dwarf models for asteroseismology**|Francisco C. De Gerónimo et al.|[2612.15407](http://arxiv.org/abs/2612.15407)|[md](abstracts/2612.15407.md)|
 |**2026-12-08**|**An Energy Stable and Boundedness-Preserving Lumped Mass Finite Element Scheme with Exponential Integrator for the Diblock-Copolymer-Homopolymer Model under Soft Confinement**|Xiao Li et al.|[2612.12377](http://arxiv.org/abs/2612.12377)|[md](abstracts/2612.12377.md)|
 |**2026-12-08**|**TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2**|D. del Ser et al.|[2612.13025](http://arxiv.org/abs/2612.13025)|[md](abstracts/2612.13025.md)|
 |**2026-12-07**|**Beyond concentration polarization in ultrafiltration: phase separation, hysteresis, and the limiting flux**|Yoav Tsori|[2612.11189](http://arxiv.org/abs/2612.11189)|[md](abstracts/2612.11189.md)|
@@ -310,10 +312,8 @@
 |**2026-10-09**|**Biomolecular condensates and their pathologies: A colloidal, interfacial, and transport perspective**|Vineeth Godavarti et al.|[2610.14398](http://arxiv.org/abs/2610.14398)|[md](abstracts/2610.14398.md)|
 |**2026-10-08**|**Dissipative solutions for viscoelastic phase separation with degenerate mobility: a dynamic transport approach**|Moritz Immanuel Gau et al.|[2610.11034](http://arxiv.org/abs/2610.11034)|[md](abstracts/2610.11034.md)|
 |**2026-10-08**|**Bi-FORK: Generative Modeling of High-Dimensional Bifurcating Systems**|Anna Zimmel et al.|[2610.12449](http://arxiv.org/abs/2610.12449)|[md](abstracts/2610.12449.md)|
-|**2026-10-06**|**Fluctuating chemically active droplets**|Guido L. A. Kusters et al.|[2610.08154](http://arxiv.org/abs/2610.08154)|[md](abstracts/2610.08154.md)|
-|**2026-10-05**|**Quantum spectral thermodynamics and active learning enable million-scale exploration of high-entropy ceramics**|Jie Sun et al.|[2610.06467](http://arxiv.org/abs/2610.06467)|[md](abstracts/2610.06467.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Synthesis, Kinetics & Automation
 
@@ -346,12 +346,14 @@
 |**2025-04-04**|**A greener process for poly-L-lactic acid production and chemical upcycling under mild conditions using highly active alkali-metal based catalysts**|Christian Rentero et al.|[2504.03811](http://arxiv.org/abs/2504.03811)|[md](abstracts/2504.03811.md)|
 |**2025-01-26**|**BoTier: Multi-Objective Bayesian Optimization with Tiered Composite Objectives**|Mohammad Haddadnia et al.|[2501.15554](http://arxiv.org/abs/2501.15554)|[md](abstracts/2501.15554.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Processing, Manufacturing & Composites
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing**|Mads Sørensen et al.|[2612.16487](http://arxiv.org/abs/2612.16487)|[md](abstracts/2612.16487.md)|
+|**2026-12-10**|**Plasticity in heat affected zones of additively manufactured metallic glasses**|Dmytro Khomenko et al.|[2612.17012](http://arxiv.org/abs/2612.17012)|[md](abstracts/2612.17012.md)|
 |**2026-12-08**|**Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes**|Wasif Rahman et al.|[2612.12816](http://arxiv.org/abs/2612.12816)|[md](abstracts/2612.12816.md)|
 |**2026-12-08**|**Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect**|Oscar de Vries et al.|[2612.13938](http://arxiv.org/abs/2612.13938)|[md](abstracts/2612.13938.md)|
 |**2026-12-07**|**High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting**|Seyyed Kaveh Hedayati et al.|[2612.10787](http://arxiv.org/abs/2612.10787)|[md](abstracts/2612.10787.md)|
@@ -400,10 +402,8 @@
 |**2026-10-03**|**Event Cameras for Melt-Pool Monitoring in Additive Manufacturing: A Benchmark and a Cross-Machine Transfer Analysis**|Mohamad Yazan Sadoun et al.|[2610.06973](http://arxiv.org/abs/2610.06973)|[md](abstracts/2610.06973.md)|
 |**2026-10-02**|**Design, Fabrication, and Free-Space Characterization of a Two-Photon-Polymerized Nano-printed Photonic Lantern**|Kyra Watts et al.|[2610.03484](http://arxiv.org/abs/2610.03484)|[md](abstracts/2610.03484.md)|
 |**2026-10-01**|**Characterization and Quantification of Immiscible Polymer Blend Compatibilization by Phyllosilicate Clays**|Ankit Patidar et al.|[2610.01576](http://arxiv.org/abs/2610.01576)|[md](abstracts/2610.01576.md)|
-|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|Zhugang Liu et al.|[2610.01856](http://arxiv.org/abs/2610.01856)|[md](abstracts/2610.01856.md)|
-|**2026-09-23**|**Iterative Learning Control of the Cooling Rate in a Dual-Laser Powder Bed Fusion Process**|Lauren Bogo et al.|[2609.28734](http://arxiv.org/abs/2609.28734)|[md](abstracts/2609.28734.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Sustainability & Functional Applications
 
@@ -460,7 +460,7 @@
 |**2026-09-07**|**Aggressive Phase Separation in Dense Mixtures of Passive and Active Particles**|Purnendu Pathak et al.|[2609.07572](http://arxiv.org/abs/2609.07572)|[md](abstracts/2609.07572.md)|
 |**2026-09-04**|**Liquid-liquid phase separation precedes crystallization in supercooled water-glycerol solutions**|Iason Andronis et al.|[2609.04929](http://arxiv.org/abs/2609.04929)|[md](abstracts/2609.04929.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Conducting, Responsive & Compartment Polymers
 
@@ -517,12 +517,13 @@
 |**2026-01-11**|**Wetting-coupled phase separation as an energetic mechanism for active bacterial adhesion**|Dixi Yang et al.|[2601.06754](http://arxiv.org/abs/2601.06754)|[md](abstracts/2601.06754.md)|
 |**2026-01-08**|**Local Multimodal Dynamics in Mixed Ionic-Electronic Conductors and Their Fingerprints in Organic Electrochemical Transistor Operation**|Shubham Tanwar et al.|[2601.05179](http://arxiv.org/abs/2601.05179)|[md](abstracts/2601.05179.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Informatics & Data Infrastructure
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics**|Philipp Kollenz et al.|[2612.17082](http://arxiv.org/abs/2612.17082)|[md](abstracts/2612.17082.md)|
 |**2026-12-06**|**CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction**|Dalal E. Aldossary et al.|[2612.09739](http://arxiv.org/abs/2612.09739)|[md](abstracts/2612.09739.md)|
 |**2026-12-06**|**Short-range multipolar resolution of London dispersion without empirical damping**|Jiwon Huh|[2612.09914](http://arxiv.org/abs/2612.09914)|[md](abstracts/2612.09914.md)|
 |**2026-12-04**|**Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery**|Onur Boyar et al.|[2612.06661](http://arxiv.org/abs/2612.06661)|[md](abstracts/2612.06661.md)|
@@ -572,9 +573,8 @@
 |**2026-09-17**|**Proof of a positive coherent-error threshold for topological quantum codes**|Shiro Tamiya et al.|[2609.20708](http://arxiv.org/abs/2609.20708)|[md](abstracts/2609.20708.md)|
 |**2026-09-16**|**Design and Experimental Validation of a 3D Printed Torsional Series Elastic Actuator for Safe Human Robot Interaction**|Joel Hidalgo Pisco et al.|[2609.19367](http://arxiv.org/abs/2609.19367)|[md](abstracts/2609.19367.md)|
 |**2026-09-15**|**In-Situ Quantum Optical Measurement for Colloidal Quantum Dots Confined in an Optical Trap**|Zhi-Bo Ni et al.|[2609.16692](http://arxiv.org/abs/2609.16692)|[md](abstracts/2609.16692.md)|
-|**2026-09-13**|**Language-Guided Representation Learning for Robust Cross-Sensor Material Recognition**|Mashood M. Mohsan et al.|[2609.14783](http://arxiv.org/abs/2609.14783)|[md](abstracts/2609.14783.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer informatics, Polymer Genome
 
@@ -598,7 +598,7 @@
 |**2024-12-11**|**Polymer Composites Informatics for Flammability, Thermal, Mechanical and Electrical Property Predictions**|Huan Tran et al.|[2412.08407](http://arxiv.org/abs/2412.08407)|[md](abstracts/2412.08407.md)|
 |**2024-11-15**|**DECaPS and SMA discovery of a highly-inclined class I YSO with an outflow: IRAS 08235-4316**|Joshua Bennett Lovell et al.|[2411.10518](http://arxiv.org/abs/2411.10518)|[md](abstracts/2411.10518.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer property prediction
 
@@ -610,7 +610,7 @@
 |**2025-07-23**|**All-sky search for long-duration gravitational-wave transients in the first part of the fourth LIGO-Virgo-KAGRA Observing run**|The LIGO Scientific Collaboration et al.|[2507.12282](http://arxiv.org/abs/2507.12282)|[md](abstracts/2507.12282.md)|
 |**2024-12-11**|**Polymer Composites Informatics for Flammability, Thermal, Mechanical and Electrical Property Predictions**|Huan Tran et al.|[2412.08407](http://arxiv.org/abs/2412.08407)|[md](abstracts/2412.08407.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer composites, ML for materials
 
@@ -624,7 +624,7 @@
 |**2025-04-01**|**Understanding process-structure-property relation for elastoplastic behavior of polymer nanocomposites with agglomeration anomalies and gradient interphase percolation**|Prajakta Prabhune et al.|[2412.01967](http://arxiv.org/abs/2412.01967)|[md](abstracts/2412.01967.md)|
 |**2025-01-27**|**Time-Integrated Southern-Sky Neutrino Source Searches with 10 Years of IceCube Starting-Track Events at Energies Down to 1 TeV**|R. Abbasi et al.|[2501.16440](http://arxiv.org/abs/2501.16440)|[md](abstracts/2501.16440.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer MD, free energy
 
@@ -639,7 +639,7 @@
 |**2025-04-07**|**IEC-Independent Coupling Between Water Uptake and Ionic Conductivity in Anion-Conducting Polymer Films**|Joan Montes de Oca et al.|[2504.05179](http://arxiv.org/abs/2504.05179)|[md](abstracts/2504.05179.md)|
 |**2025-02-02**|**Attention-Based Functional-Group Coarse-Graining: A Deep Learning Framework for Molecular Prediction and Design**|Ming Han et al.|[2502.00910](http://arxiv.org/abs/2502.00910)|[md](abstracts/2502.00910.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer ML, materials informatics
 
@@ -654,7 +654,7 @@
 |**2025-02-27**|**Rouse Mode Analysis of Chain Relaxation in Reversibly Crosslinked Polymer Melts**|Rahul Karmakar et al.|[2503.09609](http://arxiv.org/abs/2503.09609)|[md](abstracts/2503.09609.md)|
 |**2025-02-24**|**An Explainable AI Model for Binary LJ Fluids**|Israrul H Hashmi et al.|[2502.17357](http://arxiv.org/abs/2502.17357)|[md](abstracts/2502.17357.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer dynamics, glass transition
 
@@ -665,7 +665,7 @@
 |**2026-03-27**|**Liquid structure adjacent to solid surfaces follows the superposition principle**|Qian Ai et al.|[2603.25992](http://arxiv.org/abs/2603.25992)|[md](abstracts/2603.25992.md)|
 |**2025-03-10**|**Microscopic Theory of Nonlinear Rheology and Double Yielding in Dense Attractive Glass Forming Colloidal Suspensions**|Anoop Mutneja et al.|[2503.07436](http://arxiv.org/abs/2503.07436)|[md](abstracts/2503.07436.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:soft matter, active matter
 
@@ -679,7 +679,7 @@
 |**2025-07-10**|**Active phase separation: new phenomenology from non-equilibrium physics**|M. E. Cates et al.|[2412.02854](http://arxiv.org/abs/2412.02854)|[md](abstracts/2412.02854.md)|
 |**2025-03-14**|**Hamiltonian Heat Baths, Coarse-Graining and Irreversibility: A Microscopic Dynamical Entropy from Classical Mechanics**|Mingnan Ding et al.|[2503.11334](http://arxiv.org/abs/2503.11334)|[md](abstracts/2503.11334.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer dynamics, hydrodynamics
 
@@ -689,7 +689,7 @@
 |**2025-05-29**|**Polymer-modulated evaporation flow enables scalable self-assembly of highly aligned nanowires**|Liyiming Tao et al.|[2505.23227](http://arxiv.org/abs/2505.23227)|[md](abstracts/2505.23227.md)|
 |**2025-04-03**|**Response of magnetic particle to rotating magnetic field in viscoelastic fluid**|Han Gao et al.|[2504.02389](http://arxiv.org/abs/2504.02389)|[md](abstracts/2504.02389.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer simulation, soft matter
 
@@ -697,7 +697,7 @@
 |---|---|---|---|---|
 |**2025-05-16**|**Structure and dynamics of ionic liquids under shear flow**|Abbas Gholami et al.|[2505.11007](http://arxiv.org/abs/2505.11007)|[md](abstracts/2505.11007.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## via:author-whitelist:polymer thermodynamics
 
@@ -705,4 +705,4 @@
 |---|---|---|---|---|
 |**2025-10-10**|**Simulating dynamic bonding in soft materials**|Tyla R. Holoman et al.|[2510.08879](http://arxiv.org/abs/2510.08879)|[md](abstracts/2510.08879.md)|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>

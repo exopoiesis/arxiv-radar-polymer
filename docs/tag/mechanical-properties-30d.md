@@ -34,6 +34,12 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="glass-transition-30d.html">glass-transition</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Dmytro Khomenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div></td>
 <td>Harusato Kimura et al.</td>
@@ -230,11 +236,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16740.html">Near-Threshold Kink Trapping Enhances Defect Healing in an Adaptive $\boldsymbol{φ^4}$ Chain</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a></div></td>
 <td>Sh. Minapoor et al.</td>
 <td><a href="http://arxiv.org/abs/2611.16740">2611.16740</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14872.html">Soft material mechanical property degradation at high strain rates</a></div><div class="paper-tags"><a href="polymer-degradation-30d.html">polymer-degradation</a></div></td>
-<td>Victor Sanchez et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14872">2611.14872</a></td>
 </tr>
 </tbody></table>

@@ -5,9 +5,9 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-11._
+_Updated 2026-12-12._
 
-**3866** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3874** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -25,6 +25,12 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Isaac J. G. Lewis et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16146.html">Topological Non-Ergodic H-Bridge and Lock-In/Lock-Out Transitions Based on Boltzmann&#x27;s Kinetic Framework: Nonvolatile Glass in Configuration Space</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
+<td>Rho Shin Myong</td>
+<td><a href="http://arxiv.org/abs/2612.16146">2612.16146</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
@@ -46,6 +52,42 @@ _Updated 2026-12-11._
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Mads Sørensen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16487">2612.16487</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16539.html">Ising theory of topological transitions in planar dimer-loop models</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Jay Pandey et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16539">2612.16539</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16911.html">Conformational Free Energies from Within-State Fluctuations</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Eli Eydlin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16911">2612.16911</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Dmytro Khomenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17082.html">All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/composites-30d.html">composites</a></div></td>
+<td>Philipp Kollenz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17082">2612.17082</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17236.html">oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Andrea Bonato et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17236">2612.17236</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17345.html">VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing</a></div><div class="paper-tags"><a href="tag/diffusion-model-30d.html">diffusion-model</a></div></td>
 <td>Li-Zhong Szu-Tu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17345">2612.17345</a></td>
@@ -61,6 +103,12 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
 <td>Agaya Johnson et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14700">2612.14700</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15407.html">Ultramassive white dwarf models for asteroseismology</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Francisco C. De Gerónimo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15407">2612.15407</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -145,53 +193,5 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10716.html">Finite-size capillarity and bridge stability in patterned slits with laterally shifted walls</a></div></td>
 <td>Alexandr Malijevský</td>
 <td><a href="http://arxiv.org/abs/2612.10716">2612.10716</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10744.html">Ambient-Dried Carbon Xerogels with Reduced Graphene Oxide for Thermoelectric Thermal Insulation</a></div><div class="paper-tags"><a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Shoeb Athar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10744">2612.10744</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10787.html">High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
-<td>Seyyed Kaveh Hedayati et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10787">2612.10787</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10802.html">Effective thermoelectric properties of a two-dimensional doubly periodic medium with restructuring</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
-<td>A. A. Snarskii et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10802">2612.10802</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11189.html">Beyond concentration polarization in ultrafiltration: phase separation, hysteresis, and the limiting flux</a></div></td>
-<td>Yoav Tsori</td>
-<td><a href="http://arxiv.org/abs/2612.11189">2612.11189</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11429.html">Coordination-locked entanglement for wave attenuation and impact resistance</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/polymer-degradation-30d.html">polymer-degradation</a></div></td>
-<td>Yuchen Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11429">2612.11429</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12097.html">Quantum approximation of the hardcore partition function with Rydberg atoms</a></div></td>
-<td>Tian Xia et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12097">2612.12097</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12145.html">OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
-<td>Achuth Chandrasekhar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12145">2612.12145</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12188.html">A circular probe of nanomechanical nonlinearity</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Joel Moser</td>
-<td><a href="http://arxiv.org/abs/2612.12188">2612.12188</a></td>
 </tr>
 </tbody></table>

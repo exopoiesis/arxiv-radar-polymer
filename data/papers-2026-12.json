@@ -1664,7 +1664,37 @@
   "title": "Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation",
   "topics": [
    "Conducting, Responsive & Compartment Polymers",
+   "Microstructure, Morphology & Characterization",
    "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15407": {
+  "abstract": "The composition of ultra-massive white dwarfs (UMWD, MWD > 1.05M) has been subject of debate in recent years. These objects can emerge from distinct progenitor channels, leading to cores composed of either oxygen-neon (ONe), carbon-oxygen (CO), or even a hybrid carbon-oxygen-neon (CONe) composition. By means of asteroseismology, it would be possible to discern the internal composition of pulsating white dwarfs, thus differentiating their origins. Therefore, the development of an extended range of robust numerical models with up-to-date input physics that encompass the possible interior compositions is essential to disentangle their chemical structure and, in consequence, its diverse evolutionary pathways and origins. We present two extended grids of fully evolutionary UMWD models designed for asteroseismic studies. Our goal is to provide a theoretical framework to characterize the growing population of ultra-massive ZZ Ceti stars identified primarly through dedicated ground-based photometric campaigns. We focus on disentangling the differences between ONe and CO core compositions. We computed evolutionary sequences for stellar masses between 1.05 . MWD/M 1.29 and total hydrogen content in the range 10-11 . MH/MWD . 10-6 , for both CO- and ONe-core compositions using the LPCODE stellar evolutionary code, incorporating a self-consistent treatment of crucial physical processes such as time-dependent element diffusion and phase separation during core crystallization. These updated models provide a substantial improvement over existing ones, offering a denser and updated grid of in the case of the ONe-core composition and a completely new grid for CO-core compositions, resulting from a rotating progenitor scenario. Our results highlight that asteroseismology remains the most powerful tool for probing the internal composition of these stars.",
+  "authors": [
+   "Francisco C. De Gerónimo",
+   "Alejandro H. Córsico",
+   "Pilar Gil Pons",
+   "Leandro G. Althaus",
+   "Murat Uzundag",
+   "Santiago Torres",
+   "Alberto Rebassa-Mansergas",
+   "María E. Camisassa"
+  ],
+  "categories": [
+   "astro-ph.SR"
+  ],
+  "comment": "12 pages, 12 figures, 3 tables. Accepted for publication in Astronomy & Astrophysics",
+  "first_author": "Francisco C. De Gerónimo",
+  "pdf_url": "http://arxiv.org/pdf/2612.15407",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-09",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Ultramassive white dwarf models for asteroseismology",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
   ],
   "updated": "2026-12-09"
  },
@@ -1716,6 +1746,30 @@
   "title": "Slip-induced instability and transition in viscoelastic channel flow",
   "topics": [
    "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16146": {
+  "abstract": "A topological theory of the glass transition is developed, starting from a kinetic master equation of two fluctuations in phase space. The theory is based on three foundational principles: Boltzmann's gain-loss and nonequilibrium entropy production, duality, and Pauli-like exclusion. A functional of seven order parameters describes the pre- and final glass transitions, and the equilibrium harmonic bridge between them. The causal, constraint- and dissipation-driven global framework predicts a topological homeomorphism between nonvolatile melt-pre-glass-final-glass transitions in configuration space and volatile materials' gas-liquid-solid transitions in velocity space.",
+  "authors": [
+   "Rho Shin Myong"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.dis-nn",
+   "cond-mat.soft"
+  ],
+  "comment": "8 pages, 3 figures",
+  "first_author": "Rho Shin Myong",
+  "pdf_url": "http://arxiv.org/pdf/2612.16146",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-10",
+  "tags": [
+   "glass-transition"
+  ],
+  "title": "Topological Non-Ergodic H-Bridge and Lock-In/Lock-Out Transitions Based on Boltzmann's Kinetic Framework: Nonvolatile Glass in Configuration Space",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-10"
  },
@@ -1799,6 +1853,166 @@
   "title": "Spider silk fibers: A unified micromechanical framework across molecular alignments and species",
   "topics": [
    "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16487": {
+  "abstract": "Modeling the microstructure evolution in Additive Manufacturing (AM) processes remains challenging, computationally expensive, and difficult to scale. Nonetheless, feed-forward model based online optimization/control of the AM process, especially those deployable through edge computing, necessitates development of microstructure predictive models with a low computational time. Surrogate models based on advanced neural networks offer a potential solution. Correspondingly, we formulated the microstructure prediction problem with emphasis on the spatiotemporal characteristics of the microstructure evolution. A multi-stage framework, composed of a U-Net encoder--decoder and a recurrent convolutional architecture, is introduced to capture both the spatial and the temporal correlations. The spatiotemporal module was analyzed with two widely used networks: Convolutional LSTM (ConvLSTM) and Predictive Recurrent Neural Network (PredRNN). The models were trained on a large synthetic dataset of microstructure evolution generated through calibated multiphysics simulations of the investigated laser-based AM process. The results show good accuracy for one-step ahead prediction of microstructure evolution, indicating the application potential of recurrent convolutional architectures for microstructure evolution modeling for online process optimization/control. Overall, recurrent neural architectures can be used efficiently for this task and can contribute to the progress of AM.",
+  "authors": [
+   "Mads Sørensen",
+   "Eva Fasting Narvestad",
+   "Sebastián Basterrech",
+   "Sankhya Mohanty"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Preliminary work presented at WCCM-ECCOMAS 2026. Available at: https://colloquiam.com/s/Basterrech*_et_al_2026a. Length: 14 pages. Figures: 4. Tables: 2",
+  "first_author": "Mads Sørensen",
+  "pdf_url": "http://arxiv.org/pdf/2612.16487",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "additive-manufacturing",
+   "polymer-morphology"
+  ],
+  "title": "Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16539": {
+  "abstract": "We develop an effective theory for the Ising character of recently identified phase transitions between two topologically-distinct liquid phases in a class of two-dimensional frustrated spin $S=1$ magnets with competing anisotropies, whose low-temperature physics admits a description in terms of fully-packed dimer-loop models on planar lattices. The key ingredient of this theory is our identification of local Ising variables $ζ$ and the corresponding dual Ising variables $τ$, both of which admit a precise operational definition in terms of the original dimer-loop model and its observables. In nonbipartite dimer-loop models, we demonstrate that $σ(\\vec{r})$, the local uniform magnetization density of $ζ$, has critical behavior characteristic of the ferromagnetic Ising transition in two dimensions, while the test defect correlators of the dimer-loop model are correctly described by correlators of the dual Ising spin $τ$. In the bipartite case, we argue that long-distance correlations of the Ising variables $ζ$ have two components. One of these is controlled by the correlations of $σ(\\vec{r})$, while the other is an oscillatory component with interesting critical behavior. We parametrize the strength of the corresponding oscillatory part of $ζ$ by a coarse-grained field $ψ_{I}(\\vec{r})$, and relate $ψ_{I}(\\vec{r})$ to the height field $h(\\vec{r})$ of the usual coarse-grained height theory for such fully-packed models. This provides a complete description of all observed critical properties, as well as properties of the two phases.",
+  "authors": [
+   "Jay Pandey",
+   "Kedar Damle"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "20 pages, PRB format",
+  "first_author": "Jay Pandey",
+  "pdf_url": "http://arxiv.org/pdf/2612.16539",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-10",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Ising theory of topological transitions in planar dimer-loop models",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16911": {
+  "abstract": "Free energy differences between conformational states of a molecular system determine their equilibrium populations and play a central role in governing the system's functional behavior. For states separated by high barriers, between which transitions are rare, computing these differences remains challenging. Here, we present an approach for computing free energy differences between states without sampling such transitions. Instead, the free energy of each state is obtained from its mean energy and configurational entropy. The latter is estimated with a neural network that learns the Kullback-Leibler divergence between the state's probability density and a tractable base density via the Donsker-Varadhan representation, using only within-state samples. With exact expectation values, the resulting entropy estimate provides an upper bound on the true entropy. We test the method on four systems: an ideal polymer chain, the Müller-Brown potential, a coarse-grained self-interacting peptide, and alanine dipeptide in vacuum. In all cases, the estimated free energy differences agree with reference values to within $0.2\\,k_BT$.",
+  "authors": [
+   "Eli Eydlin",
+   "Zohar Ringel",
+   "Dan Mendels"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.stat-mech",
+   "physics.comp-ph"
+  ],
+  "comment": "7 pages, 4 figures; Supplemental Material (9 pages) included",
+  "first_author": "Eli Eydlin",
+  "pdf_url": "http://arxiv.org/pdf/2612.16911",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-10",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Conformational Free Energies from Within-State Fluctuations",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17012": {
+  "abstract": "Metallic glasses are non-equilibrium materials whose structure and mechanical properties depend on the thermal history. This history is particularly important in additive manufacturing, where repeated thermal cycles in the heat affected zones can induce partial crystallization, producing crystalline-amorphous interfaces whose role in plastic deformation remains poorly understood at the atomic scale. Here, we study the atomistic mechanisms that govern the mechanical response of partially crystallized metallic glasses under additive manufacturing-like thermal histories. Using a realistic model of crystalline-amorphous CuZr, prepared through a hybrid Monte Carlo protocol, we investigate the effects of cooling rate, repeated thermal cycling, and crystalline fraction on subsequent plastic deformation. Our results show that crystal growth above the glass transition is largely insensitive to the initial preparation history. Furthermore, repeated thermal cycling increases the crystalline fraction, enhancing stiffness and shifting yielding to lower strains while leaving the maximum stress approximately unchanged. Remarkably, despite the marked elastic difference between the two phases, plastic deformation does not preferentially localize at the crystalline-amorphous interface. Shear bands develop instead within the surrounding glass, consistent with local mechanical measurements showing no interfacial softening or enhanced plastic strain. These results reveal how thermal history governs the mechanical response of partially crystallized metallic glasses and clarify the role of crystalline-amorphous regions in additively manufactured metallic glasses.",
+  "authors": [
+   "Dmytro Khomenko",
+   "Anshul D. S. Parmar",
+   "Amin Esfandiarpour",
+   "Michael L. Falk",
+   "Silvia Bonfanti"
+  ],
+  "categories": [
+   "cond-mat.dis-nn"
+  ],
+  "comment": "12 pages, 7 figures",
+  "first_author": "Dmytro Khomenko",
+  "pdf_url": "http://arxiv.org/pdf/2612.17012",
+  "primary_category": "cond-mat.dis-nn",
+  "published": "2026-12-10",
+  "tags": [
+   "additive-manufacturing",
+   "glass-transition",
+   "mechanical-properties",
+   "monte-carlo"
+  ],
+  "title": "Plasticity in heat affected zones of additively manufactured metallic glasses",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17082": {
+  "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+  "authors": [
+   "Philipp Kollenz",
+   "Lissy Phung",
+   "Moritz Lang",
+   "Felix Deschler"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Philipp Kollenz",
+  "pdf_url": "http://arxiv.org/pdf/2612.17082",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-10",
+  "tags": [
+   "benchmarking",
+   "composites"
+  ],
+  "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17236": {
+  "abstract": "DNA sequence encodes not only genetic information but also structural and mechanical information through sequence-dependent variations in duplex geometry and elasticity. These variations give rise to intrinsic curvature, heterogeneous flexibility and sequence-specific responses to mechanical stress that play important roles in genome organisation, protein-DNA interactions and DNA nanotechnology. Existing coarse-grained DNA models generally capture thermodynamics and large-scale mechanics well, but are rarely explicitly designed to reproduce the sequence dependence of DNA shape and elasticity. Here we introduce oxDNA3, a coarse-grained DNA model that incorporates sequence-dependent structure and mechanics into the oxDNA framework. Guided by atomistically informed predictions from cgNA+, experimental measurements and nearest-neighbour thermodynamics, we introduce physically motivated sequence-dependent interactions that generate variations in local geometry and elasticity without imposing target structures through external restraints. The resulting model reproduces sequence-dependent roll, tilt, twist and rise, captures sequence-specific intrinsic curvature and elastic heterogeneity, and yields persistence lengths consistent with experimental measurements while largely retaining the thermodynamic accuracy and computational efficiency of previous oxDNA models. oxDNA3 provides a unified description of DNA thermodynamics, structure and mechanics across multiple length scales, extending the applicability of coarse-grained simulations to problems where sequence-dependent DNA shape and elasticity are central.",
+  "authors": [
+   "Andrea Bonato",
+   "Thomas E. Ouldridge",
+   "Ard A. Louis",
+   "Jonathan P. K. Doye",
+   "Lorenzo Rovigatti",
+   "Michael Matthies",
+   "Oliver Henrich"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mes-hall",
+   "physics.bio-ph"
+  ],
+  "comment": "25 pages, 17 figures, 21 pages supplement",
+  "first_author": "Andrea Bonato",
+  "pdf_url": "http://arxiv.org/pdf/2612.17236",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-10",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-10"
  },

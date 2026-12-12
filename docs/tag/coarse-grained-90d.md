@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>coarse-grained — 90d</h1>
-  <span class="paper-count">50 papers</span>
+  <span class="paper-count">52 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <strong>90d</strong> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16539.html">Ising theory of topological transitions in planar dimer-loop models</a></div></td>
+<td>Jay Pandey et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16539">2612.16539</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16911.html">Conformational Free Energies from Within-State Fluctuations</a></div></td>
+<td>Eli Eydlin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16911">2612.16911</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17236.html">oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model</a></div></td>
+<td>Andrea Bonato et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17236">2612.17236</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a></div></td>
@@ -308,11 +326,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15405.html">A Symmetry-Constrained Fourier--Morse Framework for Compact Anisotropic Interaction Potentials</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
 <td>Hadis Ghodrati et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15405">2609.15405</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13616.html">First-order integrability-breaking phase transitions in dynamical systems</a></div></td>
-<td>Anne Ketri P. da Fonseca et al.</td>
-<td><a href="http://arxiv.org/abs/2609.13616">2609.13616</a></td>
 </tr>
 </tbody></table>

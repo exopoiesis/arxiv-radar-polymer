@@ -34,6 +34,12 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-90d.html">additive-manufacturing</a> · <a href="glass-transition-90d.html">glass-transition</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Dmytro Khomenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14307.html">Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array</a></div></td>
 <td>Harusato Kimura et al.</td>
@@ -764,11 +770,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15584.html">Multiscale modeling of host-pathogen interactions and mucociliary clearance during non-tuberculous mycobacterial pulmonary infection</a></div><div class="paper-tags"><a href="polymer-degradation-90d.html">polymer-degradation</a> · <a href="rheology-90d.html">rheology</a></div></td>
 <td>Jindong Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15584">2609.15584</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13658.html">Thixotropy versus viscoelasticity: a matter of time</a></div></td>
-<td>Rishabh V. More</td>
-<td><a href="http://arxiv.org/abs/2609.13658">2609.13658</a></td>
 </tr>
 </tbody></table>

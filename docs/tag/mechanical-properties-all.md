@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mechanical-properties — all</h1>
-  <span class="paper-count">916 papers</span>
+  <span class="paper-count">917 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,6 +32,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div></td>
 <td>Renata Olivé et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="glass-transition-all.html">glass-transition</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
+<td>Dmytro Khomenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>

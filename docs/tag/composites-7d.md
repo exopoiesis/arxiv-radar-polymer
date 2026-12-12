@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17082.html">All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>
+<td>Philipp Kollenz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17082">2612.17082</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10802.html">Effective thermoelectric properties of a two-dimensional doubly periodic medium with restructuring</a></div></td>
 <td>A. A. Snarskii et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10802">2612.10802</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07420.html">Complex cubic model at order $1/N^3$</a></div></td>
-<td>John A. Gracey et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07420">2612.07420</a></td>
 </tr>
 </tbody></table>
