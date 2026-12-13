@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>tem — 360d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><a href="tem-7d.html">7d</a> <a href="tem-30d.html">30d</a> <a href="tem-90d.html">90d</a> <strong>360d</strong> <a href="tem-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -110,11 +110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19904.html">Three-dimensional atom-by-atom mapping of nanoscale precipitates in single Te inclusions in Cd0.9Zn0.1Te crystal</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
 <td>Eloïse Rahier et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19904">2512.19904</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15989.html">Visualizing metal-mediated nucleation and growth of GaN</a></div><div class="paper-tags"><a href="crystallinity-360d.html">crystallinity</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Abby Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15989">2512.15989</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>phase-separation — 30d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <strong>30d</strong> <a href="phase-separation-90d.html">90d</a> <a href="phase-separation-360d.html">360d</a> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -104,17 +104,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20555.html">Bending Rigidity of Smectic Filaments</a></div></td>
 <td>Haotian Long et al.</td>
 <td><a href="http://arxiv.org/abs/2611.20555">2611.20555</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17254.html">Inter-Nanoparticle Repulsion Effect on Self-Organization in Polymer Nanocomposites: A Langevin Dynamics Simulation Study</a></div><div class="paper-tags"><a href="crystallinity-30d.html">crystallinity</a> · <a href="nanocomposites-30d.html">nanocomposites</a></div></td>
-<td>Paawan Chandrakanth et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17254">2611.17254</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18783.html">Motility-induced phase separation drives aggregation in chemotactic systems</a></div></td>
-<td>Letong Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18783">2611.18783</a></td>
 </tr>
 </tbody></table>

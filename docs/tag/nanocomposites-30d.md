@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>nanocomposites — 30d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><a href="nanocomposites-7d.html">7d</a> <strong>30d</strong> <a href="nanocomposites-90d.html">90d</a> <a href="nanocomposites-360d.html">360d</a> <a href="nanocomposites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,11 +38,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27636.html">Chromatic calorimetry using nanocomposites: status and future challenges</a></div></td>
 <td>Anne-Mazarine Lyon et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27636">2611.27636</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17254.html">Inter-Nanoparticle Repulsion Effect on Self-Organization in Polymer Nanocomposites: A Langevin Dynamics Simulation Study</a></div><div class="paper-tags"><a href="crystallinity-30d.html">crystallinity</a> · <a href="phase-separation-30d.html">phase-separation</a></div></td>
-<td>Paawan Chandrakanth et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17254">2611.17254</a></td>
 </tr>
 </tbody></table>
