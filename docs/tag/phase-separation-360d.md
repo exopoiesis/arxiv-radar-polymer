@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">284 papers</span>
+  <span class="paper-count">280 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1694,29 +1694,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17827.html">Convection Patterns in Nonequilibrium Kawasaki Dynamics at Low Temperature</a></div></td>
 <td>Meander Van den Brande et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17827">2512.17827</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16150.html">Predicting the Interfacial Energy and Morphology of DNA Condensates</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="flory-huggins-360d.html">flory-huggins</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Sihan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16150">2512.16150</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16370.html">Extending the Flory-Huggins Theory for Crystalline Multicomponent Mixtures</a></div><div class="paper-tags"><a href="flory-huggins-360d.html">flory-huggins</a></div></td>
-<td>Maxime Siber et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16370">2512.16370</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16390.html">Interplay of Crystallization and Amorphous Spinodal Decomposition during Thermal Annealing of Organic Photoactive Layers</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Maxime Siber et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16390">2512.16390</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16405.html">A single-chain nanoparticle-based mean-field theory for associative polymers</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a></div></td>
-<td>Marco Cappa et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16405">2512.16405</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13779.html">Localization of a Radial Stress Extremum in a Hereditary Model with a Moving Boundary</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
 <td>Andrii V. Siasiev et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13779">2612.13779</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09429.html">From Fracture to Flow: Crossover Dynamics of Interfacial Carbon Black Films in Sumi-wari</a></div><div class="paper-tags"><a href="soft-matter-7d.html">soft-matter</a></div></td>
-<td>Michiko Shimokawa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09429">2612.09429</a></td>
 </tr>
 </tbody></table>

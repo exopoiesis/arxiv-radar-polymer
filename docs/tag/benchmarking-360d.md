@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>benchmarking — 360d</h1>
-  <span class="paper-count">172 papers</span>
+  <span class="paper-count">168 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <strong>360d</strong> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1022,29 +1022,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22831.html">Convergent numerical schemes for the viscoelastic Giesekus model in two dimensions</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Endre Süli et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22831">2512.22831</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13267.html">Lagrangian Heterogeneous Multiscale Method (LHMM) for Simulating Polymer Solutions/Melts Behavior under Complex Flows using DPD-SPH</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="rheology-360d.html">rheology</a></div></td>
-<td>Edgar A. Patiño-Nariño et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13267">2512.13267</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16110.html">ClusTEK: A grid clustering algorithm augmented with diffusion imputation and origin-constrained connected-component analysis: Application to polymer crystallization</a></div></td>
-<td>Elyar Tourani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16110">2512.16110</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16305.html">Can Transformers overcome the lack of data in the simulation of history-dependent flows?</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
-<td>P. Urdeitx et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16305">2512.16305</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16877.html">Multimer Embedding for Molecular Crystals Utilizing up to Tetramer Interactions</a></div></td>
-<td>Alexander List et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16877">2512.16877</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-morphology — 360d</h1>
-  <span class="paper-count">206 papers</span>
+  <span class="paper-count">204 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <strong>360d</strong> <a href="polymer-morphology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1238,17 +1238,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18104.html">Microstructure-based Variational Neural Networks for Robust Uncertainty Quantification in Materials Digital Twins</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
 <td>Andreas E. Robertson et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18104">2512.18104</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16150.html">Predicting the Interfacial Energy and Morphology of DNA Condensates</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="flory-huggins-360d.html">flory-huggins</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Sihan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16150">2512.16150</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16390.html">Interplay of Crystallization and Amorphous Spinodal Decomposition during Thermal Annealing of Organic Photoactive Layers</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Maxime Siber et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16390">2512.16390</a></td>
 </tr>
 </tbody></table>

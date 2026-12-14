@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">489 papers</span>
+  <span class="paper-count">486 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2930,23 +2930,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17575.html">The resonance behavior of a bubble near a boundary</a></div></td>
 <td>Thomas Micol et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17575">2512.17575</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13267.html">Lagrangian Heterogeneous Multiscale Method (LHMM) for Simulating Polymer Solutions/Melts Behavior under Complex Flows using DPD-SPH</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="rheology-360d.html">rheology</a></div></td>
-<td>Edgar A. Patiño-Nariño et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13267">2512.13267</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16305.html">Can Transformers overcome the lack of data in the simulation of history-dependent flows?</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
-<td>P. Urdeitx et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16305">2512.16305</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16590.html">Recent Advances in Metallic Glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="inverse-design-360d.html">inverse-design</a> · <a href="multiscale-modeling-360d.html">multiscale-modeling</a> · <a href="rheology-360d.html">rheology</a></div></td>
-<td>Silvia Bonfanti et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16590">2512.16590</a></td>
 </tr>
 </tbody></table>

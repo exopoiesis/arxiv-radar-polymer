@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">189 papers</span>
+  <span class="paper-count">187 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1136,17 +1136,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19756.html">LiquiFab -- Building with liquids in weightlessness</a></div></td>
 <td>Erez Hochman et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19756">2512.19756</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16333.html">Closed Loop Reference Optimization for Extrusion Additive Manufacturing</a></div><div class="paper-tags"><a href="extrusion-360d.html">extrusion</a></div></td>
-<td>Rawan Hoteit et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16333">2512.16333</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16590.html">Recent Advances in Metallic Glasses</a></div><div class="paper-tags"><a href="inverse-design-360d.html">inverse-design</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="multiscale-modeling-360d.html">multiscale-modeling</a> · <a href="rheology-360d.html">rheology</a></div></td>
-<td>Silvia Bonfanti et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16590">2512.16590</a></td>
 </tr>
 </tbody></table>

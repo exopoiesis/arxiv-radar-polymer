@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>coarse-grained — 360d</h1>
-  <span class="paper-count">189 papers</span>
+  <span class="paper-count">186 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <strong>360d</strong> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1130,23 +1130,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18615.html">Phase separation kinetics of 2-TIPS at low density: Cluster growth by ballistic agglomeration</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-separation-360d.html">phase-separation</a></div></td>
 <td>Nayana Venkatareddy et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18615">2512.18615</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16150.html">Predicting the Interfacial Energy and Morphology of DNA Condensates</a></div><div class="paper-tags"><a href="flory-huggins-360d.html">flory-huggins</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-separation-360d.html">phase-separation</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Sihan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16150">2512.16150</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16405.html">A single-chain nanoparticle-based mean-field theory for associative polymers</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Marco Cappa et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16405">2512.16405</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16499.html">Timelike Entanglement Entropy and Renormalization Group Flow Irreversibility</a></div></td>
-<td>Dimitrios Giataganas</td>
-<td><a href="http://arxiv.org/abs/2512.16499">2512.16499</a></td>
 </tr>
 </tbody></table>
