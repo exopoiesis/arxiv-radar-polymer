@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-morphology — 360d</h1>
-  <span class="paper-count">204 papers</span>
+  <span class="paper-count">205 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <strong>360d</strong> <a href="polymer-morphology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22245.html">Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects</a></div><div class="paper-tags"><a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
+<td>Pouria Emtenani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22245">2612.22245</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20171.html">Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study</a></div><div class="paper-tags"><a href="hydrogels-360d.html">hydrogels</a></div></td>
+<td>Sanhita Das</td>
+<td><a href="http://arxiv.org/abs/2612.20171">2612.20171</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
@@ -1232,11 +1244,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22279.html">Hierarchical Stacking Optimization Using Dirichlet&#x27;s Process (SoDip): Towards Accelerated Design for Graft Polymerization</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="crystallinity-360d.html">crystallinity</a> · <a href="membranes-360d.html">membranes</a> · <a href="polymerization-360d.html">polymerization</a></div></td>
 <td>Amgad Ahmed Ali Ibrahim et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22279">2512.22279</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18104.html">Microstructure-based Variational Neural Networks for Robust Uncertainty Quantification in Materials Digital Twins</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
-<td>Andreas E. Robertson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18104">2512.18104</a></td>
 </tr>
 </tbody></table>

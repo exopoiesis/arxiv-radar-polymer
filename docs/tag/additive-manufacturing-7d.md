@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22352.html">Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform</a></div></td>
+<td>Zhen Gao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22352">2612.22352</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19781.html">MagWhisper3D: A Magnetic Covert Channel for Design File Leakage in 3D Printers</a></div></td>
+<td>Seyed Ali Ghazi Asgar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19781">2612.19781</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="polymer-morphology-7d.html">polymer-morphology</a></div></td>
 <td>Mads Sørensen et al.</td>
@@ -32,17 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13938.html">Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect</a></div></td>
 <td>Oscar de Vries et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13938">2612.13938</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10787.html">High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
-<td>Seyyed Kaveh Hedayati et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10787">2612.10787</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12145.html">OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing</a></div></td>
-<td>Achuth Chandrasekhar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12145">2612.12145</a></td>
 </tr>
 </tbody></table>

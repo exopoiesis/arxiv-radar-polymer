@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hydrogels — all</h1>
-  <span class="paper-count">177 papers</span>
+  <span class="paper-count">178 papers</span>
   <nav class="window-nav"><a href="hydrogels-7d.html">7d</a> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <a href="hydrogels-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20171.html">Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
+<td>Sanhita Das</td>
+<td><a href="http://arxiv.org/abs/2612.20171">2612.20171</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12940.html">Reactive Accelerated Aging for In Vitro Hydrogel Degradation Studies</a></div><div class="paper-tags"><a href="polymer-degradation-all.html">polymer-degradation</a> · <a href="polymerization-all.html">polymerization</a></div></td>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">112 papers</span>
+  <span class="paper-count">111 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17966.html">Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts</a></div></td>
+<td>Jason Cantarella et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17966">2612.17966</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Ostap Kalyuzhnyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="glass-transition-360d.html">glass-transition</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
@@ -668,23 +680,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02654.html">Thermalized buckling of extensible, semiflexible polymers</a></div></td>
 <td>Richard Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02654">2601.02654</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17443.html">Cooling mechanism controls motility-induced phase separation in inertial active liquids</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Manuel Mayo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17443">2512.17443</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17801.html">Quantum Monte Carlo studies of U(1) lattice gauge models of Kondo breakdown</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
-<td>Gaopei Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17801">2512.17801</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18070.html">Configurational entropy of randomly double-folding ring polymers</a></div></td>
-<td>Pieter H. W. van der Hoek et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18070">2512.18070</a></td>
 </tr>
 </tbody></table>

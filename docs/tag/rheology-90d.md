@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20922.html">Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
+<td>Kunal Kumar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20922">2612.20922</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10787.html">High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting</a></div><div class="paper-tags"><a href="additive-manufacturing-90d.html">additive-manufacturing</a></div></td>
 <td>Seyyed Kaveh Hedayati et al.</td>
@@ -194,11 +200,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21297.html">Granular thermostat implementation within the soft-sphere Discrete Element Method (DEM) framework, considerations and limitations</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Marco Previtali et al.</td>
 <td><a href="http://arxiv.org/abs/2609.21297">2609.21297</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16903.html">Bayesian inference in active microrheology with wall and particle-particle interactions</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
-<td>Parajal Rai et al.</td>
-<td><a href="http://arxiv.org/abs/2609.16903">2609.16903</a></td>
 </tr>
 </tbody></table>

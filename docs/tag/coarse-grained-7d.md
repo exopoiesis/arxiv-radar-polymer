@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>coarse-grained — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20290.html">Learning Dissipative Particle Dynamics without gradient descent</a></div><div class="paper-tags"><a href="mlff-7d.html">mlff</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Maissa Nouicer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20290">2612.20290</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
+<td>Ostap Kalyuzhnyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18667.html">The Information Content of Network Dynamics across Scales</a></div></td>
+<td>Cosimo Agostinelli et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18667">2612.18667</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16539.html">Ising theory of topological transitions in planar dimer-loop models</a></div></td>

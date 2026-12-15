@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>composites — 360d</h1>
-  <span class="paper-count">155 papers</span>
+  <span class="paper-count">156 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <strong>360d</strong> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Felipe Hawthorne et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20374.html">Geometrical and Topological Properties of Disordered Ultradense Stealthy Hyperuniform Disk Packings</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
+<td>Allen H. Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20374">2612.20374</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18741.html">Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites</a></div></td>
+<td>Jean Bénézech et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18741">2612.18741</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17082.html">All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
@@ -932,17 +950,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19774.html">Rapid reduction of nitrophenols using reusable magnetic \textit{h}-BN/Ni--NiO nanocomposites</a></div><div class="paper-tags"><a href="catalyst-design-360d.html">catalyst-design</a> · <a href="nanocomposites-360d.html">nanocomposites</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="tem-360d.html">tem</a></div></td>
 <td>Anjali Varshney et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19774">2512.19774</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17801.html">Quantum Monte Carlo studies of U(1) lattice gauge models of Kondo breakdown</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Gaopei Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17801">2512.17801</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18104.html">Microstructure-based Variational Neural Networks for Robust Uncertainty Quantification in Materials Digital Twins</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Andreas E. Robertson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18104">2512.18104</a></td>
 </tr>
 </tbody></table>

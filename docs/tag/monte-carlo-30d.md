@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>monte-carlo — 30d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <strong>30d</strong> <a href="monte-carlo-90d.html">90d</a> <a href="monte-carlo-360d.html">360d</a> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17966.html">Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts</a></div></td>
+<td>Jason Cantarella et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17966">2612.17966</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="coarse-grained-30d.html">coarse-grained</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Ostap Kalyuzhnyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="glass-transition-30d.html">glass-transition</a> · <a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
@@ -68,11 +80,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21855.html">Shortest-path percolation and structural robustness of quantum internet networks</a></div><div class="paper-tags"><a href="polymer-degradation-30d.html">polymer-degradation</a></div></td>
 <td>Victor H. F. Francheto et al.</td>
 <td><a href="http://arxiv.org/abs/2611.21855">2611.21855</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19060.html">Interplay of interfacial energetics and selective Ni segregation in the morphology of co-precipitates in low-alloy steels</a></div><div class="paper-tags"><a href="polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Jia-Hong Ke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19060">2611.19060</a></td>
 </tr>
 </tbody></table>

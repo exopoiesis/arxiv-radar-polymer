@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22352.html">Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform</a></div></td>
+<td>Zhen Gao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22352">2612.22352</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19781.html">MagWhisper3D: A Magnetic Covert Channel for Design File Leakage in 3D Printers</a></div></td>
+<td>Seyed Ali Ghazi Asgar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19781">2612.19781</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
 <td>Mads Sørensen et al.</td>
@@ -1124,17 +1136,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22397.html">Integrating Wide and Deep Neural Networks with Squeeze-and-Excitation Blocks for Multi-Target Property Prediction in Additively Manufactured Fiber Reinforced Composites</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
 <td>Behzad Parvaresh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22397">2512.22397</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.09652.html">GraphCompNet: A Position-Aware Model for Predicting and Compensating Shape Deviations in 3D Printing</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Juheon Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2502.09652">2502.09652</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19756.html">LiquiFab -- Building with liquids in weightlessness</a></div></td>
-<td>Erez Hochman et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19756">2512.19756</a></td>
 </tr>
 </tbody></table>

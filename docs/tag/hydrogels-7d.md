@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20171.html">Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study</a></div><div class="paper-tags"><a href="polymer-morphology-7d.html">polymer-morphology</a></div></td>
+<td>Sanhita Das</td>
+<td><a href="http://arxiv.org/abs/2612.20171">2612.20171</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12940.html">Reactive Accelerated Aging for In Vitro Hydrogel Degradation Studies</a></div><div class="paper-tags"><a href="polymer-degradation-7d.html">polymer-degradation</a> · <a href="polymerization-7d.html">polymerization</a></div></td>
 <td>Alina Schadenhofer et al.</td>
 <td><a href="http://arxiv.org/abs/2612.12940">2612.12940</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11429.html">Coordination-locked entanglement for wave attenuation and impact resistance</a></div><div class="paper-tags"><a href="polymer-degradation-7d.html">polymer-degradation</a></div></td>
-<td>Yuchen Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11429">2612.11429</a></td>
 </tr>
 </tbody></table>

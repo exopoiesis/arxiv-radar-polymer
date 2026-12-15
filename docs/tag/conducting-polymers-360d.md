@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>conducting-polymers — 360d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="conducting-polymers-7d.html">7d</a> <a href="conducting-polymers-30d.html">30d</a> <a href="conducting-polymers-90d.html">90d</a> <strong>360d</strong> <a href="conducting-polymers-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,11 +86,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21629.html">The Origin of Organic Magnetoresistance Using Time-Domain Magnetic Spectroscopy</a></div></td>
 <td>Paul Ben Ishai et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21629">2512.21629</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17869.html">Experimentally Mapping the Phase Diagrams of Photoexcited Small Polarons</a></div></td>
-<td>Jocelyn L. Mendes et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17869">2512.17869</a></td>
 </tr>
 </tbody></table>

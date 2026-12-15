@@ -2043,5 +2043,544 @@
    "Generative Design & Inverse Design"
   ],
   "updated": "2026-12-10"
+ },
+ "2612.17966": {
+  "abstract": "We give natural conditions under which the Self-Assembly Monte Carlo sampler for configurations of chains and rings in a graph is ergodic. In particular, we prove that SAMC is ergodic on rectangular boxes in the cubic lattice with an even number of vertices. We use SAMC sampling to re-examine computational results of Dai and Doyle on the relationship between knot probability and knot complexity in confined self-avoiding knots, finding a master curve relating the two for random Hamiltonian cycle knots in approximately spherical domains on the diamond and cubic lattices. Neither lattice type nor domain shape changes the master curve.",
+  "authors": [
+   "Jason Cantarella",
+   "Seth Nelson"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.soft",
+   "math.GT"
+  ],
+  "comment": "10 pages, 7 figures. Code and data: https://doi.org/10.5281/zenodo.24870992",
+  "first_author": "Jason Cantarella",
+  "pdf_url": "http://arxiv.org/pdf/2612.17966",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-11",
+  "tags": [
+   "monte-carlo"
+  ],
+  "title": "Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18279": {
+  "abstract": "We study a model for phase separation in a discrete medium with nonlocal diffusive coupling. Our main focus is on stable steady states with a single interface. Starting from existence and uniqueness results for these profiles, we describe the transition from sharp to diffusive interfaces and the emergence of multiple coexisting spatially irregular steady states with a stable mixed phase around the interface.",
+  "authors": [
+   "Michael Herrmann",
+   "Karsten Matthies",
+   "Jan-Patrick Meyer",
+   "Matthias Wolfrum"
+  ],
+  "categories": [
+   "math.AP",
+   "math.DS"
+  ],
+  "comment": "31 pages, 10 figures",
+  "first_author": "Michael Herrmann",
+  "pdf_url": "http://arxiv.org/pdf/2612.18279",
+  "primary_category": "math.AP",
+  "published": "2026-12-11",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Localization phenomena and multi-stability in a bistable diffusive discrete medium",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18402": {
+  "abstract": "We study the influence of arm-length polydispersity on conformational properties of star-shaped polymers, focusing on the size ratio $g_c$ and asphericity $A_d$. The molecular weight (number of monomers) for each of the arms is sampled from the Schulz Zimm distribution, characterized by the dispersity parameter $k$ ($\\text{PDI} = 1 + 1/k$). We use the continuous chain model approach as well as three distinct simulation methods: lattice Monte Carlo (MC), coarse-grained molecular dynamics (MD), and dissipative particle dynamics (DPD) in order to test whether conformational universality holds in the presence of polydispersity. We find that all methods used are in good quantitative agreement with one another. Our results demonstrate that polydispersity leads to the increase of both the relative size of the polymer and conformational asymmetry, with a stronger effect for stars with a larger number of arms $f$.",
+  "authors": [
+   "Ostap Kalyuzhnyi",
+   "Khristine Haydukivska"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Ostap Kalyuzhnyi",
+  "pdf_url": "http://arxiv.org/pdf/2612.18402",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-11",
+  "tags": [
+   "coarse-grained",
+   "molecular-dynamics",
+   "monte-carlo"
+  ],
+  "title": "Polydispersity manifestation on conformational properties of star polymers",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18520": {
+  "abstract": "The kagome superlattice is an important open architecture in condensed-matter physics and materials science, supporting unusual electronic, optical and mechanical properties across diverse systems. Nevertheless, self-assembling this structure from simple building blocks remains a longstanding challenge because conventional routes face narrow design tolerances, kinetic trapping, and competing dense-packing phases. Here we introduce a geometric selection scheme for monomer design that bypasses these limitations: a set of simple geometric conditions selects a kagome-compatible local motif and propagates this energetically preferred coordination into lattice-scale order. Molecular dynamics simulations of ball-stick polygons validate the scheme by showing that diverse types of monomers obeying this scheme, irrespective of convexity or symmetry, robustly crystallize into kagome superlattices over broad thermal parameter ranges. Moreover, the pore size and shape of the kagome superlattice are independently tunable through monomer geometry, and assembly across all successful designs proceeds without competing intermediates and thus avoids trapping into metastable states. We further propose experimentally plausible implementations spanning more than three orders of magnitude in length, from molecular crystals to patchy colloids. The geometric selection principle may also extend to other complex structures with uniform local environments, potentially facilitating the experimental realization of functional materials.",
+  "authors": [
+   "Ruijian Zhu",
+   "Yanting Wang"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Ruijian Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.18520",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-11",
+  "tags": [
+   "mechanical-properties",
+   "molecular-dynamics"
+  ],
+  "title": "Robust kagome superlattice self-assembly via geometric selection",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18667": {
+  "abstract": "Complex systems display multiple scales of organization and dynamical evolution: particular structures or behaviors may appear only at specific resolutions while being invisible at others, suggesting the presence of multiple informative levels of description. When modeling complex systems with networks, exploring scales is effectively operationalized by renormalization techniques. However, current approaches mostly consider network structures in themselves, disregarding the dynamical processes that networks often support. Here, we address this gap and put forward a pipeline combining coarse-graining with an information-theoretic perspective to probe multivariate systems across scales. By analyzing empirical data of neural activity and several models of processes on networks, we show that coarse-grained descriptions of modular systems exhibit emergent behaviors---such as causal decoupling and downward causation---highlighting the presence of intrinsic scales. Further, we observe a trade-off between predictability and reconstruction under coarse-graining: coarser scales lead to a more predictable dynamics but worsen the inference of the network topology from dynamics. Analytical calculations for Gaussian processes uncover the role of coarse-graining as a noise filter, explaining the observed information gain. Finally, we compare a structure-driven coarse-graining that leverages the actual wiring and a dynamics-driven one, which relies only on the observed time series data and is thus more generally applicable. The framework we propose establishes a general approach to detect emergent phenomena in complex systems. Additionally, our results highlight the scale-dependent nature of information, with implications ranging from network inference, to higher-order interactions and neural computation.",
+  "authors": [
+   "Cosimo Agostinelli",
+   "Bernardo Pereira",
+   "Alain Barrat",
+   "Giovanni Petri"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.dis-nn",
+   "physics.soc-ph"
+  ],
+  "comment": null,
+  "first_author": "Cosimo Agostinelli",
+  "pdf_url": "http://arxiv.org/pdf/2612.18667",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-11",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "The Information Content of Network Dynamics across Scales",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18713": {
+  "abstract": "In this paper, we discuss an inverse problem for identifying the order $γ$ of a singularity in weakly singular memory kernels in the integro-differential equations of both parabolic and hyperbolic type stated in a spatial bounded domain $Ω\\subset\\mathbb{R}^{n},$ $n\\geq 1$. The particular cases of such problems arise in the linear viscoelasticity and the heat conduction in materials with memory. To prove the global well-posedness of this problem, we propose a unified approach (for both types of equations) based on the explicit formula linking $γ$ with a unique local classical solution ''in average'' of the corresponding direct problems. The existence of more regular solutions and stability estimates are also addressed in the work. Moreover, the proposed method gives rise to a constructive regularized numerical algorithm to reconstruct a singular part of memory kernels, which is effective in the practically important case of discrete noisy measurements. Finally, the performance of this algorithm demonstrated by series numerical tests for one-, two- and three-dimensional domain $Ω$.",
+  "authors": [
+   "Yevgeniya V. Semenova",
+   "Vasyl Semenov",
+   "Nataliya Vasylyeva"
+  ],
+  "categories": [
+   "math.AP",
+   "math.NA",
+   "math.OC"
+  ],
+  "comment": null,
+  "first_author": "Yevgeniya V. Semenova",
+  "pdf_url": "http://arxiv.org/pdf/2612.18713",
+  "primary_category": "math.AP",
+  "published": "2026-12-11",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18741": {
+  "abstract": "We present an extension of the multi-scale spectral generalized finite element method (MS-GFEM), originally introduced by Babuska & Lipton (Multiscale Model. Simul. 9, 2011) for linear problems, to efficiently solve large-scale nonlinear problems in composite structures, without relying on any scale separation assumptions. The method constructs a high-quality coarse approximation space by solving local generalized eigenproblems within A-harmonic subspaces across subdomains. We extend MS-GFEM to include nonlinear behaviour, such as geometric nonlinearities for large displacements and cohesive zones to model inter-ply decohesion in aerospace components. The nonlinear MS-GFEM framework is integrated into an inexact Newton-Raphson solver using a two-scale strategy: the coarse space is updated at each load step and held fixed during the inner nonlinear iterations. To solve the full problem efficiently, a two-level, restricted additive Schwarz (RAS) domain decomposition method is used. It combines local subdomain solves with the global coarse approximation. This reduces a nonlinear problem with over two million degrees of freedom to a global coarse problem approx. 200 times smaller, solved alongside independent local problems of a few thousand DoF each. This enables a robust, scalable and parallel solution in just a few hours, without requiring prior knowledge of a domain decomposition or the position of nonlinearities.",
+  "authors": [
+   "Jean Bénézech",
+   "Anne Reinarz",
+   "Linus Seelinger",
+   "Chupeng Ma",
+   "Robert Scheichl",
+   "Richard Butler"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Jean Bénézech",
+  "pdf_url": "http://arxiv.org/pdf/2612.18741",
+  "primary_category": "math.NA",
+  "published": "2026-12-11",
+  "tags": [
+   "composites"
+  ],
+  "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18761": {
+  "abstract": "Long, electromigration current-heated monocrystalline nanowires are morphologically unstable, and they ultimately break into small segments via a pinchoff at the thin necks. This paper develops a physico-mathematical model and a thermal/stress analysis of the electromigrated surface-deposited nanowire, where the axial diameter dependence of the thermal conductivity and the electric resistivity is accounted for. Using a geometric model of a single, thin, wire volume-conserving axisymmetric neck, we determine the critical applied voltage and the current density that are required to melt a neck of a given thickness, while the rest of the nanowire has a diameter implied by a volume conservation. These quantities, as well as the total stress (the sum of the electromigration and thermal stresses) are presented as functions of the experiment design parameters. Results show match to a third-party experiments.",
+  "authors": [
+   "Mikhail Khenner"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall",
+   "math-ph",
+   "physics.app-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Mikhail Khenner",
+  "pdf_url": "http://arxiv.org/pdf/2612.18761",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "thermal-conductivity"
+  ],
+  "title": "Insights into critical conditions for failure of neck-forming electromigrated nanowires",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19022": {
+  "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+  "authors": [
+   "Guoyue Xu",
+   "Renzheng Zhang",
+   "Yuhan Liu",
+   "Sobin Alosious",
+   "Mengzhao Jia",
+   "Zehong Wang",
+   "Qian Ouyang",
+   "Yanfang Ye",
+   "Meng Jiang",
+   "Tengfei Luo"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Guoyue Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.19022",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "gnn",
+   "molecular-dynamics"
+  ],
+  "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "topics": [
+   "Property Prediction & QSPR",
+   "Representation & Foundation Models"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19379": {
+  "abstract": "We consider a model system of two-dimensional ultrasoft star polymers interacting by realistic effective pair potentials, which displays crystallization and reentrant melting upon increasing the density. We establish the validity of two-step continuous melting with a robust hexatic phase across the full attraction range. In the reentrant region, the hexatic phase broadens, tracking the density scale of defect proliferation. The KTHNY-predicted cusp of the hexatic orientational correlation function exponent follows a square-root law with the density deviation from the transition value on both sides of the liquid--hexatic transition, while the density slopes of the initial couplings set its nonuniversal amplitude.",
+  "authors": [
+   "Reyhaneh A. Farimani",
+   "Christos N. Likos"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Reyhaneh A. Farimani",
+  "pdf_url": "http://arxiv.org/pdf/2612.19379",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "One Melting Scenario, Different Manifestations: KTHNY in Two-Dimensional Star Polymers",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19781": {
+  "abstract": "Protecting design intellectual property (IP) is a critical security concern in additive manufacturing systems. Prior side-channel attacks on 3D printers have exploited acoustic, optical, vibration, power, and stepper motor magnetic emissions. However, existing approaches often require active printing, multiple sensing devices, physical contact, or a direct line of sight, limiting their practical applicability. In this work, we introduce a novel magnetic covert channel that exploits the heating bed of a 3D printer to covertly exfiltrate design information using a single, low-cost magnetic sensor. We characterize these emissions through analytical modeling using the Biot-Savart law, electromagnetic simulation, and real-world measurements. Experimental results demonstrate the successful reconstruction of a multi-layer specimen with high geometric fidelity. Furthermore, we evaluate communication reliability over varying distances, demonstrate smartphone-based reception, and validate the applicability of the proposed channel across different commercially available 3D printer platforms.",
+  "authors": [
+   "Seyed Ali Ghazi Asgar",
+   "Narasimha Reddy"
+  ],
+  "categories": [
+   "cs.CR"
+  ],
+  "comment": null,
+  "first_author": "Seyed Ali Ghazi Asgar",
+  "pdf_url": "http://arxiv.org/pdf/2612.19781",
+  "primary_category": "cs.CR",
+  "published": "2026-12-12",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "MagWhisper3D: A Magnetic Covert Channel for Design File Leakage in 3D Printers",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20171": {
+  "abstract": "In polymers, the time required for healing depends not only on material relaxation but also on the extent and geometry of damage. This is particularly relevant when recovery involves the spatial transport and reorganisation of polymer chains. Whereas non-local descriptions of progressive damage introduce a finite process-zone length, the corresponding spatial scale of healing is often absent from local constitutive descriptions. The present work is a preliminary investigation of scratch healing using the geometric damage-healing framework proposed by the author. A prescribed, spatially distributed damage field modifies the material metric, and the associated Ricci curvature provides a measure of the damaged geometry. The healing equation combines local recovery, a damage-gradient contribution and spatial interaction through the Laplacian of the healing variable. Experimental scratch profiles, recovered areas and closure times in thermoplastic polyurethane, hydrogels and vitrimer coatings are used to examine the role of these contributions. The non-local model accounts for the dependence of hydrogel closure time on scratch width, whereas a local model with a separately calibrated but common timescale does not. The influence of temperature is examined through an Arrhenius healing timescale. The curvature distributions and the possible emergence of healed ligaments enclosing residual damage illustrate the importance of scratch morphology. The analysis focuses on prescribed, finite-width surface damage.",
+  "authors": [
+   "Sanhita Das"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Sanhita Das",
+  "pdf_url": "http://arxiv.org/pdf/2612.20171",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-12",
+  "tags": [
+   "hydrogels",
+   "polymer-morphology"
+  ],
+  "title": "Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20290": {
+  "abstract": "Coarse-graining replaces groups of particles with single effective ones, making time and length scales accessible that fine-grained molecular dynamics simulations cannot reach. The effective interaction, however, is no longer conservative: modeling it requires a dissipative force and an associated random force by the fluctuation-dissipation relation. Machine-learned force fields that integrate physical laws offer great promise compared to pure black-box approaches in physically consistent modeling. Optimizing network parameters using iterative gradient descent algorithms (e.g., Adam) is, however, often computationally expensive and can lead to slow convergence. In this contribution, we build the dissipative DPD structure into a random feature graph network instead: the force is pairwise, acts along the line joining the two particles by construction, and splits into a conservative and a dissipative term. The hidden weights of the graph network are sampled at random from a data-dependent distribution, instead of using iterative optimization with gradient descent. This allows us to use a single linear system solve to train the final layer weights. We evaluate our framework on coarse-grained data generated with LAMMPS and report that training the same architecture with gradient descent is 3.9x worse on accuracy while being 630x slower. We further evaluate our method and report that it can reproduce the physics of the reference: its temperature, equilibrium structure, and short-time dynamics.",
+  "authors": [
+   "Maissa Nouicer",
+   "Atamert Rahma",
+   "Maximilian Gollwitzer",
+   "Felix Dietrich"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "21 pages, 6 figures. Accepted at the NeurIPS 2026 Workshop ML4Molecules: Agentic Systems for Molecular Sciences, Paris. Code: https://github.com/MAyssa7/sampling-weights-of-graph-networks-for-molecular-dynamics",
+  "first_author": "Maissa Nouicer",
+  "pdf_url": "http://arxiv.org/pdf/2612.20290",
+  "primary_category": "cs.LG",
+  "published": "2026-12-12",
+  "tags": [
+   "coarse-grained",
+   "mlff",
+   "molecular-dynamics"
+  ],
+  "title": "Learning Dissipative Particle Dynamics without gradient descent",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20374": {
+  "abstract": "Ultradense stealthy hyperuniform (SHU) sphere packings combine a structure factor that vanishes identically over an extended range of wave numbers around the origin with a minimum-separation constraint [J. Kim and S. Torquato, J. Chem. Phys. 163, 024902 (2025)]. We investigate nearest-neighbor void statistics and continuum percolation of 2D SHU disk packings at the maximum numerically attained packing fraction $φ_{\\max}(χ)$ for each stealthiness $χ$. The void nearest-neighbor probability density $H_V(r)$ exhibits an exact short-range form and a contact-associated cusp weakening with increasing $χ$. Features in the low-$χ$ polycrystalline regime reveal heterogeneous local voids, while comparisons with rigorous two-point bounds highlight higher-order correlations. We construct a piecewise approximation for $H_V(r)$ reproducing its exact form within the core radius with an effective fitted cutoff distinct from the thermodynamic maximum-hole radius. Percolation is studied by growing penetrable concentric shells around impenetrable cores and measuring cumulative directional wrapping probabilities. At $χ=0.0025$ and $0.10$, finite-size median wrapping radii nearly equal the core radii, whereas higher-$χ$ packings require finite shells. Directly measured $N=4000$ median wrapping radii vary nonmonotonically with $χ$, reaching a minimum near $χ=0.30$ before rising at higher $χ$. These estimated critical radii $r_c$ are substantially smaller than in standard SHU systems at low $χ$. The decorated disks' critical volume fraction $φ_c$ also varies nonmonotonically, staying nearly constant at higher $χ$ despite decreasing core packing fractions, unlike its upward trend in standard SHU systems. These benchmarks inform the design of SHU-based composites with tailored void structure and connected functional phases.",
+  "authors": [
+   "Allen H. Chen",
+   "Salvatore Torquato"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.dis-nn",
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Allen H. Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.20374",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-13",
+  "tags": [
+   "benchmarking",
+   "composites"
+  ],
+  "title": "Geometrical and Topological Properties of Disordered Ultradense Stealthy Hyperuniform Disk Packings",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20922": {
+  "abstract": "Swelling of a compliant conduit modifies both flow geometry and fluid constitutive state when the wall selectively absorbs solvent while retaining polymer. In such systems, fluid viscoelasticity and wall compliance form a dynamic feedback loop linking rheology, pressure, and channel height. Here, we develop a reduced theory for pressure-driven transport of a dilute polymer solution through a shallow compliant channel whose walls swell by solvent uptake. The fluid follows the simplified Phan-Thien-Tanner model with viscosity and relaxation time coupled to local polymer concentration, while wall deformation combines swelling-induced closure with pressure-induced elastic opening. Using lubrication theory, we derive a nonlinear diffusion equation coupling solvent absorption, concentration-dependent rheology, swelling, and fluid-pressure-induced deformation. An asymptotic solution for weak pressure compliance and weak nonlinear rheology agrees closely with numerical solutions of the reduced equation. Two competing physical pathways emerge: swelling-induced channel collapse raises fluid pressure and amplifies spatial height variations, whereas viscoelastic shear thinning lowers the pressure needed for an imposed flow rate, suppressing spatial variations. Selective solvent uptake adds a compositional pathway by enriching retained polymer and generating spatiotemporally varying rheology. The resulting framework identifies parameter regimes where an initially weak nonlinear rheological response becomes dynamically significant as the channel collapses, through absorption-induced rheological shifts, and across their overlap. These findings elucidate mechano-chemical coupling between solvent transport, evolving rheology, and compliant-wall deformation for flow regulation in swelling soft microfluidics.",
+  "authors": [
+   "Kunal Kumar",
+   "Suman Chakraborty"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cond-mat.soft"
+  ],
+  "comment": "28 pages, 6 figures",
+  "first_author": "Kunal Kumar",
+  "pdf_url": "http://arxiv.org/pdf/2612.20922",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-13",
+  "tags": [
+   "mechanical-properties",
+   "rheology"
+  ],
+  "title": "Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21314": {
+  "abstract": "Bulk metallic glasses span diverse alloy families, but alloys based on tungsten (W)-the metal with the highest melting temperature-have remained a conspicuous exception because of their poor glass-forming ability. Here we report the first family of W-based bulk metallic glasses, discovered through an a priori alloy-design strategy guided by an icosahedral-rich Frank-Kasper phase. The resulting W-Co-Ta-B glasses combine record-breaking glass transition temperatures approaching 1,200K with high stiffness, hardness, and exceptional wear resistance up to 1,073K. Electron nanodiffraction, neutron diffraction, and ab initio molecular dynamics reveal pronounced five-fold order and diverse distorted motifs. Geometric frustration, efficient atomic packing, and diverse local environments increase the topological and chemical complexity of crystallization, establishing Frank-Kasper phases as structural and compositional prototypes for discovering new glass-forming alloys.",
+  "authors": [
+   "Limin Lai",
+   "Shengbiao Zhang",
+   "Chenyang Li",
+   "Carter Francis",
+   "Jian Liu",
+   "Joerg C. Neuefeind",
+   "Ke An",
+   "Paul M. Voyles",
+   "Wei Chen",
+   "Shengfeng Guo",
+   "Wen Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Limin Lai",
+  "pdf_url": "http://arxiv.org/pdf/2612.21314",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "glass-transition",
+   "molecular-dynamics"
+  ],
+  "title": "Tungsten-based bulk metallic glasses",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22245": {
+  "abstract": "Controlling phonon-mediated heat transport in semiconductor thin films requires understanding the interplay between finite dimensions and microstructural disorder. In scandium nitride, reported thermal conductivities vary widely even at comparable thicknesses. We combine temperature-dependent time-domain thermoreflectance, first-principles coupled electron-phonon Boltzmann transport calculations and electron microscopy to distinguish these effects. For films grown at 1000 $^\\circ$C, room-temperature cross-plane thermal conductivity increases from 13.8 to 24.6 W m$^{-1}$ K$^{-1}$ as thickness increases from 200 to 500 nm. Calculations attribute less than one third of this increase to surface scattering, indicating a thickness-dependent microstructural contribution. Lowering the growth temperature to 200 $^\\circ$C reduces thermal conductivity nearly sevenfold to 1.5 W m$^{-1}$ K$^{-1}$ despite increasing film thickness. Electron microscopy reveals misoriented crystalline columns 4-6 nm wide, consistent with enhanced phonon scattering at internal boundaries. Here, we show that growth-controlled microstructure governs thermal transport beyond finite-size effects, helping explain the wide variation in reported conductivities.",
+  "authors": [
+   "Pouria Emtenani",
+   "Jamal Abou Haibeh",
+   "Shazan Ahmad Bhat",
+   "Moritz Metschl",
+   "Felix Nippert",
+   "Duc V. Dinh",
+   "Qichen Song",
+   "Mikel Gómez Ruiz",
+   "Jonas Lähnemann",
+   "Jonas Rose",
+   "Tolga Wagner",
+   "Ines Häusler",
+   "Hüseyin Çelik",
+   "Christoph T. Koch",
+   "Gregor Koblmüller",
+   "Christian Thomsen",
+   "Samuel Huberman",
+   "Markus R. Wagner"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "19 pages, 11 figures, 2 tables, including Supplementary Information",
+  "first_author": "Pouria Emtenani",
+  "pdf_url": "http://arxiv.org/pdf/2612.22245",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "polymer-morphology",
+   "thermal-conductivity"
+  ],
+  "title": "Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22351": {
+  "abstract": "Cracks and delamination in solid oxide fuel cells can arise from the stresses that heating and cooling build between the cell materials and at their interfaces, and predicting them requires the stiffness of porous layers at the operating temperature, for which data remain scarce. In this study, we use molecular dynamics to obtain the mechanical properties of porous La${0.6}$Sr${0.4}$Co${0.2}$Fe${0.8}$O$_{3-δ}$ (LSCF), gadolinium-doped ceria (GDC) and their $50/50$ composite. The structures were built by compacting nanoparticles, taken through three thermal cycles and, in separate runs, deformed between $300$ and $1100$~K. The compacted structures retain residual stress that continues to relax: the first heating swells all three irreversibly, and in later cycles their linear expansion coefficient follows the order measured by dilatometry at about half its magnitude. During deformation, this ongoing relaxation causes the stress to drift; a conventional least-squares fit yields a bulk modulus that rises with temperature in LSCF and GDC, whereas simulation-box fluctuations show no such rise, indicating that part of the relaxation is counted as stiffness. To separate these effects, a drift--history regression was developed that fits a stress-drift and a strain-history term alongside the elastic matrix across the six deformation runs, yielding all $21$ elastic constants between $300$ and $1100$~K. At $300$~K, the resulting elastic modulus lies within or just below the range measured on sintered samples, and in all three structures both the elastic and shear moduli are lower at $1100$~K than at $300$~K.",
+  "authors": [
+   "Felipe Hawthorne",
+   "Pedro A. Santos-Florez",
+   "Levy A. Galindo",
+   "Thiago Lopes",
+   "Nigel P. Brandon",
+   "Erich A. Müller",
+   "Cristiano F. Woellner",
+   "Daniela A. Damasceno"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Felipe Hawthorne",
+  "pdf_url": "http://arxiv.org/pdf/2612.22351",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "composites",
+   "mechanical-properties",
+   "molecular-dynamics"
+  ],
+  "title": "Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22352": {
+  "abstract": "This paper presents the design, fabrication, control, and experimental evaluation of a low-cost four-degree-of-freedom (4-DOF) 3D-printed delta robot, with particular emphasis on its potential as a multidisciplinary engineering teaching platform. The robot combines additively manufactured mechanical components, stepper motors with encoder feedback, a Raspberry Pi, a programmable motor driver, and camera-based object detection to perform pick-rotate-place operations. Forward and inverse kinematics, workspace constraints, feedforward-feedback control, camera calibration, and vision-guided manipulation are developed and experimentally investigated. Beyond the technical demonstration, the paper proposes a scaffolded learning framework in which students can participate in mechanical design, additive manufacturing, assembly, motion modelling, control programming, computer vision, and system integration. The reported manufacturing cost of approximately CAD 800 to CAD 1,000 suggests a potentially accessible alternative to commercial robotic training equipment, although the cost basis and reproducibility require further documentation. The experimental results validate aspects of the robot's technical performance; classroom implementation and learning-outcome evaluation are identified as future work.",
+  "authors": [
+   "Zhen Gao",
+   "Wenbo Wang",
+   "Tom Wanyama",
+   "Ishwar Singh"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": "25 pages, 29 figures",
+  "first_author": "Zhen Gao",
+  "pdf_url": "http://arxiv.org/pdf/2612.22352",
+  "primary_category": "cs.RO",
+  "published": "2026-12-14",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22910": {
+  "abstract": "Let $(X,μ)$ be a $σ$-finite measure space, and let $A$ be a non-negative self-adjoint operator on $L^2(X)$ whose heat semigroup satisfies $\\|e^{-tA}\\|_{L^2\\to L^\\infty}\\lesssim t^{-β}$ for some $β>0$. In this paper, we study the Cauchy problem for the semilinear wave equation with both frictional and viscoelastic damping terms   \\[   \\partial_t^2 u + Au + \\partial_t u +\\partial_t A u = F(u), \\qquad |F(u)|\\lesssim |u|^{p},   \\]   where $p>1$. Using the spectral decomposition of $A$, first we derive $L^q-L^2$ decay estimates for the corresponding linear problem, $1\\le q\\le 2$.   We then prove the global existence of solutions for small initial data for the supercritical case $p\\geq 1+\\frac{q}{2β}$. The abstract framework covers, among others, the Laplacian on $\\mathbb{R}^n$, the subLaplacian on the Heisenberg group, the Dirichlet Laplacian on open sets, Schrödinger operators with Kato-type or repulsive delta potentials, uniformly elliptic operators, the Laplacian on the Sierpinski gasket, and fractional powers of such operators.",
+  "authors": [
+   "Masahiro Ikeda",
+   "Vishvesh Kumar",
+   "Shyam Swarup Mondal"
+  ],
+  "categories": [
+   "math.AP"
+  ],
+  "comment": "34 pages",
+  "first_author": "Masahiro Ikeda",
+  "pdf_url": "http://arxiv.org/pdf/2612.22910",
+  "primary_category": "math.AP",
+  "published": "2026-12-14",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Nonlinear viscoelastic damped wave equations on metric measure spaces",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-14"
  }
 }
