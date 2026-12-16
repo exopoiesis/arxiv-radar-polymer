@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mechanical-properties — all</h1>
-  <span class="paper-count">922 papers</span>
+  <span class="paper-count">928 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23497.html">Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="nanocomposites-all.html">nanocomposites</a></div></td>
+<td>Olivier Couture et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23497">2612.23497</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24044.html">Linear stability analysis of pulsatile viscoelastic channel flow</a></div></td>
+<td>Duosi Fan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24044">2612.24044</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="hydrogels-all.html">hydrogels</a> · <a href="inverse-design-all.html">inverse-design</a></div></td>
+<td>Hagen Holthusen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24137">2612.24137</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24343.html">Periodic homogenization of viscoelasticity with Riesz fractional strain</a></div><div class="paper-tags"><a href="composites-all.html">composites</a></div></td>
+<td>Hermann Douanla et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24343">2612.24343</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24793.html">Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
+<td>Xiangyu Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24793">2612.24793</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
@@ -26,6 +56,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22910.html">Nonlinear viscoelastic damped wave equations on metric measure spaces</a></div></td>
 <td>Masahiro Ikeda et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22910">2612.22910</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23391.html">A Spontaneous Cavitation Instability Reveals Rate-Dependent Mechanics of Soft Viscoelastic Solids</a></div></td>
+<td>Junyoung Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23391">2612.23391</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-13</td>

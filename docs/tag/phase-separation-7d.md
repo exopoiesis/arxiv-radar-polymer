@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Appala Naidu Rayavarapu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24359">2612.24359</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18279.html">Localization phenomena and multi-stability in a bistable diffusive discrete medium</a></div></td>
 <td>Michael Herrmann et al.</td>
@@ -32,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15407.html">Ultramassive white dwarf models for asteroseismology</a></div></td>
 <td>Francisco C. De Gerónimo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15407">2612.15407</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13025.html">TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2</a></div></td>
-<td>D. del Ser et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13025">2612.13025</a></td>
 </tr>
 </tbody></table>

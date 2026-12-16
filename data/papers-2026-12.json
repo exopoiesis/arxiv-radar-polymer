@@ -2559,6 +2559,28 @@
   ],
   "updated": "2026-12-14"
  },
+ "2612.22858": {
+  "abstract": "We consider the half-space KPZ equation on $\\mathbb{R}_{\\ge 0}$ with narrow wedge initial data and a Neumann boundary condition with parameter $α\\in \\mathbb{R}$. We study the associated KPZ sheet when the starting and ending positions are both in $O(T^{2/3})$ of $β_TT^{2/3}$ where $β_T\\to \\infty$ as $T\\to \\infty$. We show that when $α=μ_TT^{-1/3}$ and $\\max\\{-μ_T,0\\}/β_T \\to 0$, the rescaled half-space KPZ sheet converges in distribution to the full-space directed landscape. The condition $\\max\\{-μ_T,0\\}/β_T \\to 0$ is sharp. We show that when $μ_T=-cβ_T$, with $c>0$ fixed, the one-point fluctuations transition from GUE Tracy-Widom to Gaussian as the rescaled length of the polymer crosses $4/c$. Our main contribution is to show how shift invariance of the model can be combined with path-crossing inequalities to establish these bulk limit results.",
+  "authors": [
+   "Sayan Das",
+   "Jimmy He",
+   "Ran Tao"
+  ],
+  "categories": [
+   "math.PR"
+  ],
+  "comment": "29 pages, 6 figures",
+  "first_author": "Sayan Das",
+  "pdf_url": "http://arxiv.org/pdf/2612.22858",
+  "primary_category": "math.PR",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "Half-space KPZ equation in the bulk",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-14"
+ },
  "2612.22910": {
   "abstract": "Let $(X,μ)$ be a $σ$-finite measure space, and let $A$ be a non-negative self-adjoint operator on $L^2(X)$ whose heat semigroup satisfies $\\|e^{-tA}\\|_{L^2\\to L^\\infty}\\lesssim t^{-β}$ for some $β>0$. In this paper, we study the Cauchy problem for the semilinear wave equation with both frictional and viscoelastic damping terms   \\[   \\partial_t^2 u + Au + \\partial_t u +\\partial_t A u = F(u), \\qquad |F(u)|\\lesssim |u|^{p},   \\]   where $p>1$. Using the spectral decomposition of $A$, first we derive $L^q-L^2$ decay estimates for the corresponding linear problem, $1\\le q\\le 2$.   We then prove the global existence of solutions for small initial data for the supercritical case $p\\geq 1+\\frac{q}{2β}$. The abstract framework covers, among others, the Laplacian on $\\mathbb{R}^n$, the subLaplacian on the Heisenberg group, the Dirichlet Laplacian on open sets, Schrödinger operators with Kato-type or repulsive delta potentials, uniformly elliptic operators, the Laplacian on the Sierpinski gasket, and fractional powers of such operators.",
   "authors": [
@@ -2582,5 +2604,359 @@
    "Property Prediction & QSPR"
   ],
   "updated": "2026-12-14"
+ },
+ "2612.23253": {
+  "abstract": "The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. TANGO captures elasticity, strain hardening, and fracture in a single forward pass with predictive uncertainty. Its learned representation organizes networks by constraint density and connectivity, revealing when structural novelty limits reliability. TANGO evaluates 20,000 topologies at over seven orders of magnitude lower cost than simulation. Most importantly, TANGO enables inverse design from mechanics to molecular structure, identifying networks whose independently simulated responses reproduce target curves.",
+  "authors": [
+   "Arman Moussavi",
+   "Ahmet Burak Yildirim",
+   "Sinan Keten"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "42 pages, 9 figures, 3 tables. Main text (25 pages, 5 figures) followed by Supplementary Information (17 pages, 4 figures, 3 tables)",
+  "first_author": "Arman Moussavi",
+  "pdf_url": "http://arxiv.org/pdf/2612.23253",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-14",
+  "tags": [
+   "coarse-grained",
+   "inverse-design"
+  ],
+  "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks",
+  "topics": [
+   "Generative Design & Inverse Design"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.23391": {
+  "abstract": "Soft viscoelastic solids exhibit strongly rate-dependent mechanical behavior, yet connecting their quasistatic response to transient, finite-deformation dynamics remains challenging. Here, we demonstrate that evaporation-induced cavitation provides an intrinsic rate switch, transforming slow diffusion-controlled loading into rapid inertial deformation. A liquid inclusion embedded in a soft solid gradually shrinks over hours, developing hydrostatic tension until spontaneous cavitation triggers rapid cavity expansion over tens to hundreds of microseconds. This transition increases the local strain rate from approximately 0.0001-0.001 to 10,000-100,000 1/s. We combine the measurements of cavity expansion with a finite-deformation viscoelastic model to characterize the rate-dependent response of four polydimethylsiloxane (PDMS) formulations. Conventional oscillatory shear rheometry, extended through time-temperature superposition, provides complementary information about their broadband linear viscoelastic response. By integrating the relaxation processes identified from rheometry and EIC within a generalized Maxwell framework, we reconstruct frequency-dependent storage and loss moduli over widely separated time scales. These findings establish spontaneous cavitation as a means of probing transient mechanics and demonstrate how complementary measurements across widely separated time scales can provide a unified constitutive description of viscoelastic solids.",
+  "authors": [
+   "Junyoung Kim",
+   "Rui Huang",
+   "Jinlong Guo",
+   "Krishnaswamy Ravi-Chandar",
+   "Jin Yang"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Junyoung Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.23391",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-14",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "A Spontaneous Cavitation Instability Reveals Rate-Dependent Mechanics of Soft Viscoelastic Solids",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.23497": {
+  "abstract": "Vitrimer nanocomposites as a class of polymeric materials have gained significant attention of late for their dynamic crosslinks and tunable mechanical properties. However, an atomistic explanation of how nanofillers impact the dynamics of vitrimers has not yet been reached. To investigate the atomistic impact of grafted and ungrafted nanofillers on vitrimers, we performed molecular dynamics simulations. We compare the structure and dynamics of a vitrimer and its nanocomposites with both grafted and ungrafted polyoctahedral silsesquioxane (POSS) nanofillers with a thermoset control. Our results for the unfilled vitrimer and thermoset systems match experimental observations. We also find that the impact of POSS functionalization on the structure and thermomechanical properties of the nanocomposites may be rationalized by considering the changes in free volume and the crosslink density. Our results show that bond exchange reactions (BERs) and segmental dynamics are slowed by the inclusion of both ungrafted and grafted POSS, with more significant effects in the latter case. Finally, comparisons with the vitrimer system without bond exchanges reveal that the bond exchange reactions (BERs) have a major impact on the material's properties, along with the rigidity of its constituents. These results have implications for the design of vitrimer nanocomposites more broadly.",
+  "authors": [
+   "Olivier Couture",
+   "Argyrios Karatrantos",
+   "Daniel F. Schmidt",
+   "Matthias Rupp"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "25 pages, 6 figures, 1 table, includes Supplementary Information (25 pages, 24 figures, 15 tables). For associated code, see https://github.com/nova-explorer/vast-pea",
+  "first_author": "Olivier Couture",
+  "pdf_url": "http://arxiv.org/pdf/2612.23497",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-15",
+  "tags": [
+   "mechanical-properties",
+   "molecular-dynamics",
+   "nanocomposites"
+  ],
+  "title": "Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24044": {
+  "abstract": "We investigate the linear stability of pulsatile viscoelastic channel flow using Floquet analysis, focusing on the elasticity-modified Tollmien-Schlichting (TS) wall mode in the inertia-dominated regime. Employing an analytical time-periodic base flow, we show that sufficiently strong fluid elasticity can reverse the stabilizing effect of high-frequency pulsation. For instance, at a Womersley number $Wo=13$, pulsation stabilizes Newtonian flow but destabilizes its viscoelastic counterpart at high Weissenberg numbers ($Wi$). We identify a crossover Womersley number, $Wo^*$, separating pulsation-induced destabilization from stabilization. Its dependence on $Wi$ is non-monotonic, exhibiting a slight decrease at lower $Wi$ followed by a pronounced rise at higher $Wi$. This increase becomes more pronounced as the solvent-to-total viscosity ratio decreases, thereby substantially extending the destabilizing frequency range. A Floquet averaged perturbation kinetic energy analysis reveals distinct mechanisms governing this stability transition. At weak elasticity, Reynolds stress production remains the primary energy source, and stabilization with increasing Wo stems mainly from its suppression. At strong elasticity, however, positive polymer stress work becomes the dominant energy source while Reynolds stress production acts as an energy sink. Although polymer stress work increases with $Wo$, concurrent rises in solvent viscous dissipation and negative Reynolds stress production outweigh this input, driving stabilization. These findings demonstrate that elasticity fundamentally alters both the stability response to pulsation and the energetic origin of the frequency-dependent transition.",
+  "authors": [
+   "Duosi Fan",
+   "Chiyu Xie"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "10 pages, 4 figures",
+  "first_author": "Duosi Fan",
+  "pdf_url": "http://arxiv.org/pdf/2612.24044",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-15",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Linear stability analysis of pulsatile viscoelastic channel flow",
+  "topics": [
+   "Informatics & Data Infrastructure",
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24137": {
+  "abstract": "An inelastic material carries its past in an internal state that governs every subsequent stress but is observed by no experiment. Hydrogels are such materials: they are nonlinear viscoelastic at finite strains, and their response changes with their composition. Inelastic neural materials describe the energetic and the dissipation potential by neural networks that satisfy the second law of thermodynamics by construction, yet they have almost exclusively been trained on stresses. This raises the question: Can a single inelastic neural material, conditioned on the composition, be discovered from structural forces alone and inverted to design hydrogels with desired mechanical functions?   Here, we embed conditioned Input Convex Neural Networks for both potentials into Finite Element Model Updating and obtain the gradient through the coupled problems by an adjoint method. We compare Feature-wise Linear Modulation (FiLM) with a Mixture of Experts (MoE); both preserve thermodynamic consistency by construction.   From the grip force of one uniaxial tension protocol on agarose hydrogels with contents between 1.9 and 10.3%, we discover one constitutive model for the family of gels, with mean coefficients of determination of 0.959 (FiLM) and 0.968 (MoE). Without refit, the model predicts an unseen cyclic protocol, including the progressive softening from cycle to cycle at intermediate contents. Inverting the model, FiLM recovers all six contents omitted from training within 0.66 percentage points, whereas MoE misses the two stiffest gels by up to 1.92 percentage points. Our results establish a bidirectional link between composition and mechanics and open the way to the inverse design of hydrogels with several design parameters.",
+  "authors": [
+   "Hagen Holthusen",
+   "Lieselotte Daub",
+   "Gunnar Possart",
+   "Kevin Linka",
+   "Ellen Kuhl"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.AI"
+  ],
+  "comment": "45 pages, 18 figures, 7 tables",
+  "first_author": "Hagen Holthusen",
+  "pdf_url": "http://arxiv.org/pdf/2612.24137",
+  "primary_category": "cs.CE",
+  "published": "2026-12-15",
+  "tags": [
+   "hydrogels",
+   "inverse-design",
+   "mechanical-properties"
+  ],
+  "title": "Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions",
+  "topics": [
+   "Generative Design & Inverse Design",
+   "Property Prediction & QSPR",
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24274": {
+  "abstract": "In this paper, we establish the moderate deviation principle for positive continuous additive functionals under the critical polymer measure. We consider a discontinuous homopolymer model driven by a symmetric $α$-stable process in the weakly transient case ($α< d < 2α$). At the exact critical phase, the macroscopic pinning ceases to occur, and the standard Gaussian fluctuations break down. To overcome this fundamental difficulty, we do not rely on the spectral expansion of the Feynman--Kac semigroup. Instead, we bound the Feynman--Kac functional from both sides: from above by the exponential of the principal eigenvalue times a factor that grows at most linearly in time, uniformly in the starting point, and from below through a pointwise lower bound for the principal eigenfunction, which we derive from the potential theory of Dirichlet forms. Combined with the non-analytic fractional scaling of the principal eigenvalue obtained from a precise resolvent expansion, these bounds identify the limit of the scaled cumulant generating function. As a result, we reveal a fractional moderate deviation principle whose range of scales is determined by the dimension $d$ and the stability index $α$, capturing a weaker form of concentration directly from the trajectory of the process that can never be observed through the macroscopic large deviation principle.",
+  "authors": [
+   "Yasuhito Nishimori",
+   "Kaneharu Tsuchida"
+  ],
+  "categories": [
+   "math.PR"
+  ],
+  "comment": "21 pages",
+  "first_author": "Yasuhito Nishimori",
+  "pdf_url": "http://arxiv.org/pdf/2612.24274",
+  "primary_category": "math.PR",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Fractional Moderate Deviations for Symmetric Stable Processes with Critical Potentials",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24334": {
+  "abstract": "We introduce a general class of lattice recursions on \\(\\mathbb{Z}_{+}^2 \\) with prescribed product invariant measures: given any two probability distributions for i.i.d. increments on the bottom and left boundaries, we construct a recursion for which this boundary law is stationary under lattice shifts. This construction recovers classical models such as last-passage percolation and exactly solvable directed polymers, while also yielding a much broader family that includes new models with potentially rich integrable structure and many others not expected to be exactly solvable. For some choices of initial laws we obtain \\(O(N^{1/4}) \\) fluctuations consistent with the Edwards-Wilkinson universality class, whereas for models with a nonaffine averaged local update, under appropriate assumptions, we generalize the Cator-Groeneboom coupling technique and the Rains-EJS identity to establish \\(O(N^{1/3}) \\) fluctuation bounds consistent with the KPZ class. To this end, we introduce a generalized notion of a quenched polymer path, leading to robust methods that work uniformly at positive and zero temperature as well as in settings lacking a natural notion of temperature.",
+  "authors": [
+   "Bartosz Kołodziejek",
+   "Evan Sorensen",
+   "Xiaolin Zeng"
+  ],
+  "categories": [
+   "math.PR"
+  ],
+  "comment": "90 pages",
+  "first_author": "Bartosz Kołodziejek",
+  "pdf_url": "http://arxiv.org/pdf/2612.24334",
+  "primary_category": "math.PR",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "KPZ and Edwards-Wilkinson scale fluctuation bounds for a generalized class of lattice growth models",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24343": {
+  "abstract": "Homogenization of viscoelastic composites can create memory, and nonlocal elasticity couples a body to the material outside it. We study both effects together, for periodic composites whose strain is the Riesz fractional strain $e^s u=\\text{sym}\\nabla^s u$ of order $s\\in(0,1]$. Displacements vanish outside a bounded domain $Ω$, the motion is inertial and has zero past history, and the constitutive laws are given by their Laplace symbols, in a class that contains fractional Kelvin--Voigt laws of every temporal order in $(0,1]$, phases of different orders and purely elastic phases. As the period tends to zero, the effective law is the homogenized symbol inside $Ω$ and, for $0<s<1$, the arithmetic average of the symbol outside $Ω$, where the nonlocal strain of a displacement supported in $Ω$ can be nonzero. The displacements and the exterior strains converge strongly and the stresses weakly, and correctors built from the cell problems make the error tend to zero in $H^s$, weighted in time for the evolution problem. For Bernstein laws, the effective interior law is again a Bernstein law, with a variational formula for its viscosity. For Kelvin--Voigt phases with positive semidefinite viscosity, we characterize the strain directions in which homogenization creates memory: they are those in which the viscous stress of the elastically corrected strain has nonzero periodic divergence. A laminate whose constituents share a single relaxation rate develops an additional rate in its effective interior law.",
+  "authors": [
+   "Hermann Douanla",
+   "Jean Louis Woukeng"
+  ],
+  "categories": [
+   "math.AP",
+   "math-ph"
+  ],
+  "comment": "39 pages, 1 figure",
+  "first_author": "Hermann Douanla",
+  "pdf_url": "http://arxiv.org/pdf/2612.24343",
+  "primary_category": "math.AP",
+  "published": "2026-12-15",
+  "tags": [
+   "composites",
+   "mechanical-properties"
+  ],
+  "title": "Periodic homogenization of viscoelasticity with Riesz fractional strain",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24359": {
+  "abstract": "The hard disk model is a foundational system for understanding two-dimensional phase behavior. Its extension to binary mixtures introduces additional structural complexity and kinetic constraints that hinder the formation of ordered phases. Although geometric constructions predict a variety of binary crystals at high densities, these phases often fail to self-assemble in simulations due to slow dynamics and competing phase separation. Here, we investigate the spontaneous formation of the H$_2$ hexagonal binary hard disk crystal in additive mixtures using event-driven molecular dynamics. We show that crystallization is highly sensitive to thermodynamic conditions, requires long equilibration, and is facilitated by particle swap moves. Despite its high packing fraction, the H$_2$ crystal forms spontaneously at equimolar composition and near-ideal size ratio but is kinetically hindered at intermediate densities by the formation of competing one-component hexagonal phases. Our results identify the conditions under which H$_2$ binary crystals spontaneously form and show that their emergence can proceed through non-classical nucleation pathways involving metastable intermediates. These findings offer new insights into entropy-driven self-assembly in two-dimensional mixtures and inform strategies for realizing complex order in colloidal and granular materials.",
+  "authors": [
+   "Appala Naidu Rayavarapu",
+   "Navid Panchi",
+   "Michael Engel",
+   "Praveen K. Bommineni"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "7 pages, 5 figures, Supplementary Material (4 figures) included. Movies S1-S3 available with the published article",
+  "first_author": "Appala Naidu Rayavarapu",
+  "pdf_url": "http://arxiv.org/pdf/2612.24359",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-15",
+  "tags": [
+   "molecular-dynamics",
+   "phase-separation"
+  ],
+  "title": "Formation of hexagonal binary crystals in additive hard disk mixtures",
+  "topics": [
+   "Microstructure, Morphology & Characterization",
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24582": {
+  "abstract": "We present a first-principles treatment of equilibrium structure formation from anisotropic particles with short-ranged, specific interactions, with a focus on the entropic partition function of structures at the colloidal scale. We rigorously derive the equilibrium statistics of self-assembled structures, show how the law of mass action and its non-ideal corrections emerge, and develop methods to compute the entropic partition function at different levels of approximation. These methods range from a closed-form harmonic approximation that removes the need for the numerical treatment previously required for anisotropic particles, to a mean field theory that does not require a microscopic model of the interactions, only a structure's symmetry, its number of particles and bonds, and a single concentration scale. Throughout, we combine our results with a pedagogical account of the underlying theory and provide numerous examples illustrating applications to practical problems.",
+  "authors": [
+   "Maximilian C. Hübl",
+   "Carl P. Goodrich"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Maximilian C. Hübl",
+  "pdf_url": "http://arxiv.org/pdf/2612.24582",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Statistical mechanics of structure formation from anisotropic components",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24716": {
+  "abstract": "We develop a finite element method for the Oldroyd-B equations based on an energy-conserving discretization of the ideal incompressible system. The method evolves a deformation factor of the conformation tensor, which determines the polymeric stress. A single transformation of test functions transfers two stabilizations for conformation transport to the factor equation. Conformation upwinding acts on interelement jumps of the conformation tensor, while log-determinant diffusion regularizes a natural material invariant of the ideal system. Both terms are energy-neutral in the sense that neither contributes to the discrete elastic-energy balance. These constructions illustrate how transport structure can guide stabilization design for multiphysics systems with advected fields. We combine these stabilizations with centered velocity-deformation coupling and the energy-conserving velocity upwinding of Natale and Cotter [IMA J. Numer. Anal., 38 (2018), pp. 1388-1419]. The resulting fully discrete ideal scheme conserves total energy exactly for unforced periodic flow. The ideal scheme is extended to the full Oldroyd-B system by incorporating solvent viscosity and treating the relaxation of the conformation tensor through Strang splitting. Numerical experiments demonstrate spatial accuracy and the effectiveness of the stabilizations for both the ideal and full systems.",
+  "authors": [
+   "Haochen Li",
+   "Shuonan Wu"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Haochen Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.24716",
+  "primary_category": "math.NA",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Energy-neutral stabilization of deformation transport for viscoelastic flow",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24743": {
+  "abstract": "Grafting polymers covalently to spherical nanoparticles (-gNPs) enables simultaneous control of dispersion, packing, and interfacial energy. Despite extensive studies on linear-grafted composites, the role of graft chain topology on graft brush conformation and interfacial miscibility with surrounding matrix remains poorly understood. To address this gap, poly(methyl methacrylate) (PMMA) loop-grafted nanoparticles are synthesized using the thiol-ene click reaction that connects thiol ends of linear PMMA grafts with the alkene groups of divinylbenzene. The reaction occurring at low particle solution concentrations converts only a fraction of linears into non-concatenated loops, leaving the quantification of fraction of loops and linears a challenging task for experiments. The mixture of loop and linear grafts on the same particle is instead explored computationally as a new strategy to control the interfacial properties by varying loop graft fraction (lambda_loop = 0, 0.5, and 1). Chemistry-specific coarse-grained molecular dynamics (MD) simulations are employed to investigate this effect of loop graft fraction on properties. Results show that loop grafts swell via threading with both linear grafts and matrix chains in lambda_loop = 0.5 composite, which topology-resolved entanglement analysis quantifies as loop-matrix and loop-linear primitive-path kinks. This swelling enhances the relative viscosity of loop-grafted nanocomposites as shown in both experiments and simulations. Ultimately, this work resolves how linear chains influence the conformation of loops, and establishes the loop graft fraction, lambda_loop, as a new control parameter for tuning graft conformation and interfacial mixing in grafted nanoparticle composites.",
+  "authors": [
+   "Sri Maddukuri",
+   "Christopher Mbonu",
+   "Arman Moussavi",
+   "Pinar Akcora",
+   "Sinan Keten"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 5 figures, 4 tables. Supplementary Information included as an appendix. Manuscript under review at RSC Soft Matter",
+  "first_author": "Sri Maddukuri",
+  "pdf_url": "http://arxiv.org/pdf/2612.24743",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-15",
+  "tags": [
+   "coarse-grained",
+   "composites",
+   "molecular-dynamics",
+   "nanocomposites"
+  ],
+  "title": "Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24790": {
+  "abstract": "Roberts has presented classical thermodynamics as a gauge theory, with heat as an Ehresmann connection on a one-dimensional fibre bundle over work configurations, and flatness characterising equilibrium. There, the geometric structure is postulated. In this paper, I construct it from classical Hamiltonian mechanics without assuming a probability measure. Given symplectic phase spaces, Hamiltonians, and force observables indexed by work configurations, consistent macroscopic force assignments are given by a probability measure, and canonical comparison independence, absolute continuity, and ergodicity select the microcanonical ensemble at regular energies. Under regularity, Roberts's postulates become theorems: the macroscopic bundle is flat and globally trivialised by its adiabatic hypersurfaces, with zero geometric entropy even when the microscopic bundle has monodromy. In contrast, other invariant measures can lead to curved connections and the second law is not a consequence of either the dynamics or the geometry: Kelvin's principle follows from passive initial preparation and fails for the time-reversed preparation of any process with positive mean work.",
+  "authors": [
+   "Ripunjay Dwivedi"
+  ],
+  "categories": [
+   "physics.hist-ph",
+   "cond-mat.stat-mech",
+   "math-ph"
+  ],
+  "comment": "24 pages, 1 table",
+  "first_author": "Ripunjay Dwivedi",
+  "pdf_url": "http://arxiv.org/pdf/2612.24790",
+  "primary_category": "physics.hist-ph",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "Microscopic Explication for gauge-theoretic formulations of Thermodynamics",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.24793": {
+  "abstract": "Viscoelastic polymeric foams are widely used in engineering applications where their low density, high compliance, and large compressibility are desirable. However, understanding their mechanical response is challenging because of their heterogeneous microstructure and highly rate- and temperature-dependent viscoelastic behavior. In this study, we characterized an open-cell polyurethane foam through uniaxial tension and compression experiments over a wide range of temperatures and strain rates. Digital image correlation (DIC) was employed to capture deformation fields, revealing pronounced strain localization during compression, whereas a more homogeneous deformation was observed under tension, leading to nonlinear tension-compression asymmetry. Moreover, the foam exhibited strongly rate- and temperature-dependent behavior, posing significant challenges for constitutive modeling. Here, we developed and calibrated a finite-deformation constitutive model, incorporating both temperature and rate effects to capture the nonlinear viscoelastic response under compression. The model accounts for the high compressibility associated with pore compaction, pronounced volumetric-distortional coupling, and the temperature- and rate-sensitive non-equilibrium response. Furthermore, unloading behavior was described through the incorporation of a back-stress contribution to the non-equilibrium response. The proposed model showed good agreement with experimental results under uniaxial compression across a wide range of temperatures and strain rates. These results suggest that the model can be applicable to a broad class of open-cell polymer foams undergoing compression-dominated finite deformations.",
+  "authors": [
+   "Xiangyu Sun",
+   "Jialiang Tao",
+   "Beijun Shen",
+   "Alexander K. Landauer",
+   "Thao D. Nguyen",
+   "David L. Henann",
+   "Christian Franck"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Xiangyu Sun",
+  "pdf_url": "http://arxiv.org/pdf/2612.24793",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-15",
+  "tags": [
+   "mechanical-properties",
+   "polymer-morphology"
+  ],
+  "title": "Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-15"
  }
 }

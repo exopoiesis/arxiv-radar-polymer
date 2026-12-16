@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>nanocomposites — all</h1>
-  <span class="paper-count">83 papers</span>
+  <span class="paper-count">85 papers</span>
   <nav class="window-nav"><a href="nanocomposites-7d.html">7d</a> <a href="nanocomposites-30d.html">30d</a> <a href="nanocomposites-90d.html">90d</a> <a href="nanocomposites-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23497.html">Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Olivier Couture et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23497">2612.23497</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24743.html">Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="composites-all.html">composites</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Sri Maddukuri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24743">2612.24743</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="spectroscopy-all.html">spectroscopy</a></div></td>

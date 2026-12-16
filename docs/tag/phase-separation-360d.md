@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Appala Naidu Rayavarapu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24359">2612.24359</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18279.html">Localization phenomena and multi-stability in a bistable diffusive discrete medium</a></div></td>
 <td>Michael Herrmann et al.</td>
@@ -1664,11 +1670,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18615.html">Phase separation kinetics of 2-TIPS at low density: Cluster growth by ballistic agglomeration</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Nayana Venkatareddy et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18615">2512.18615</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18322.html">Machine-Learned Many-Body Potentials for Charged Colloids reveal Gas-Liquid Spinodal Instabilities only in the strong-coupling regime of Primitive Models</a></div></td>
-<td>Thijs ter Rele et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18322">2512.18322</a></td>
 </tr>
 </tbody></table>

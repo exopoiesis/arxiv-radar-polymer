@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>membranes — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="membranes-30d.html">30d</a> <a href="membranes-90d.html">90d</a> <a href="membranes-360d.html">360d</a> <a href="membranes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15416.html">Advanced analysis of beam-offset frequency-domain thermoreflectance with a line-shaped heater: A contactless tool for studying directional thermal transport</a></div><div class="paper-tags"><a href="thermal-conductivity-7d.html">thermal-conductivity</a></div></td>
 <td>Simon Freund et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15416">2612.15416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13238.html">A Nonperturbative Renormalization Group approach to crystalline membranes under stress</a></div></td>
-<td>O. Coquand et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13238">2612.13238</a></td>
 </tr>
 </tbody></table>

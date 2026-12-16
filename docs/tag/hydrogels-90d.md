@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="inverse-design-90d.html">inverse-design</a> · <a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
+<td>Hagen Holthusen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24137">2612.24137</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20171.html">Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study</a></div><div class="paper-tags"><a href="polymer-morphology-90d.html">polymer-morphology</a></div></td>
 <td>Sanhita Das</td>
@@ -152,11 +158,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21501.html">Optimal control for duty-cycle-limited interferometry with single-NV centers</a></div></td>
 <td>Ugur Tamer et al.</td>
 <td><a href="http://arxiv.org/abs/2609.21501">2609.21501</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18364.html">A Scaling Framework for Mechanical Memristance: Dimensionless Metrics and Material Design Maps</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
-<td>Abdulla Alhembar et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18364">2609.18364</a></td>
 </tr>
 </tbody></table>
