@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26022.html">Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold</a></div><div class="paper-tags"><a href="flory-huggins-7d.html">flory-huggins</a></div></td>
+<td>Wenhui Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26022">2612.26022</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26649.html">Homogenization and phase separation with fixed wells -- The subcritical case</a></div></td>
+<td>Riccardo Cristoferi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26649">2612.26649</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Appala Naidu Rayavarapu et al.</td>
@@ -26,17 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18279.html">Localization phenomena and multi-stability in a bistable diffusive discrete medium</a></div></td>
 <td>Michael Herrmann et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18279">2612.18279</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14700.html">Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a></div></td>
-<td>Agaya Johnson et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14700">2612.14700</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15407.html">Ultramassive white dwarf models for asteroseismology</a></div></td>
-<td>Francisco C. De Gerónimo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15407">2612.15407</a></td>
 </tr>
 </tbody></table>

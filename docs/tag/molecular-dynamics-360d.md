@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">155 papers</span>
+  <span class="paper-count">154 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -938,11 +938,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20196.html">Turing Pattern Engineering Enables Kinetically Ultrastable yet Ductile Metallic Glasses</a></div><div class="paper-tags"><a href="glass-transition-360d.html">glass-transition</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Huanrong Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20196">2512.20196</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18615.html">Phase separation kinetics of 2-TIPS at low density: Cluster growth by ballistic agglomeration</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Nayana Venkatareddy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18615">2512.18615</a></td>
 </tr>
 </tbody></table>

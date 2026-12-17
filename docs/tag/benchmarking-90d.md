@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>benchmarking — 90d</h1>
-  <span class="paper-count">50 papers</span>
+  <span class="paper-count">49 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <strong>90d</strong> <a href="benchmarking-360d.html">360d</a> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -308,11 +308,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23611.html">Uni-Macro-FRPN: Full-Resolution and Cross-Scale Learning for Polymers</a></div><div class="paper-tags"><a href="bigsmiles-90d.html">bigsmiles</a> · <a href="block-copolymer-90d.html">block-copolymer</a> · <a href="polymer-informatics-90d.html">polymer-informatics</a></div></td>
 <td>Jintao Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2609.23611">2609.23611</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20461.html">Correlation-Free Transition Path Sampling through Shooting Point Generation Guided by Committor Learning</a></div><div class="paper-tags"><a href="enhanced-sampling-90d.html">enhanced-sampling</a></div></td>
-<td>Maximilian Negedly et al.</td>
-<td><a href="http://arxiv.org/abs/2609.20461">2609.20461</a></td>
 </tr>
 </tbody></table>

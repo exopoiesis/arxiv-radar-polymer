@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26022.html">Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold</a></div><div class="paper-tags"><a href="flory-huggins-360d.html">flory-huggins</a></div></td>
+<td>Wenhui Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26022">2612.26022</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26649.html">Homogenization and phase separation with fixed wells -- The subcritical case</a></div></td>
+<td>Riccardo Cristoferi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26649">2612.26649</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Appala Naidu Rayavarapu et al.</td>
@@ -1658,17 +1670,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19904.html">Three-dimensional atom-by-atom mapping of nanoscale precipitates in single Te inclusions in Cd0.9Zn0.1Te crystal</a></div><div class="paper-tags"><a href="tem-360d.html">tem</a></div></td>
 <td>Eloïse Rahier et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19904">2512.19904</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.13967.html">Excitonic Insulator and the Extended Falicov--Kimball Model Away from Half-Filling</a></div></td>
-<td>D. I. Golosov</td>
-<td><a href="http://arxiv.org/abs/2507.13967">2507.13967</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18615.html">Phase separation kinetics of 2-TIPS at low density: Cluster growth by ballistic agglomeration</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Nayana Venkatareddy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18615">2512.18615</a></td>
 </tr>
 </tbody></table>

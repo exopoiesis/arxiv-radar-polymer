@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hydrogels — all</h1>
-  <span class="paper-count">179 papers</span>
+  <span class="paper-count">180 papers</span>
   <nav class="window-nav"><a href="hydrogels-7d.html">7d</a> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <a href="hydrogels-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="inverse-design-all.html">inverse-design</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Hagen Holthusen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24137">2612.24137</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25386.html">Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning</a></div></td>
+<td>Ozkan Cigdem et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25386">2612.25386</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-12</td>

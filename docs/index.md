@@ -5,15 +5,39 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-16._
+_Updated 2026-12-17._
 
-**3909** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3914** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25676.html">Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Sergey Khrapak</td>
+<td><a href="http://arxiv.org/abs/2612.25676">2612.25676</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26022.html">Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold</a></div><div class="paper-tags"><a href="tag/flory-huggins-30d.html">flory-huggins</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Wenhui Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26022">2612.26022</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26482.html">Accelerating polymer self-consistent field theory iteration with a Fourier neural operator</a></div><div class="paper-tags"><a href="tag/block-copolymer-30d.html">block-copolymer</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Yongjin Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26482">2612.26482</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26649.html">Homogenization and phase separation with fixed wells -- The subcritical case</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Riccardo Cristoferi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26649">2612.26649</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.23497.html">Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a></div></td>
@@ -79,6 +103,12 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24793.html">Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
 <td>Xiangyu Sun et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24793">2612.24793</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25386.html">Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
+<td>Ozkan Cigdem et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25386">2612.25386</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -163,35 +193,5 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20290.html">Learning Dissipative Particle Dynamics without gradient descent</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/mlff-30d.html">mlff</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Maissa Nouicer et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20290">2612.20290</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17966.html">Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts</a></div><div class="paper-tags"><a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Jason Cantarella et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17966">2612.17966</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18279.html">Localization phenomena and multi-stability in a bistable diffusive discrete medium</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Michael Herrmann et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18279">2612.18279</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Ostap Kalyuzhnyi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Ruijian Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18667.html">The Information Content of Network Dynamics across Scales</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Cosimo Agostinelli et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18667">2612.18667</a></td>
 </tr>
 </tbody></table>

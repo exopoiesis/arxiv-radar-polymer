@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>glass-transition — 30d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="glass-transition-7d.html">7d</a> <strong>30d</strong> <a href="glass-transition-90d.html">90d</a> <a href="glass-transition-360d.html">360d</a> <a href="glass-transition-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,11 +68,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34286.html">Collective relaxation dynamics and vitrification in hexatic smectic binary equimolar mixtures containing component with varying C$_3$F$_7$CH$_2$OC$_m$H$_{2m}$- chain length</a></div><div class="paper-tags"><a href="spectroscopy-30d.html">spectroscopy</a></div></td>
 <td>Aleksandra Deptuch et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34286">2611.34286</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17655.html">Foundation Tensor Networks Generalize Across Lattice Hamiltonians</a></div></td>
-<td>Ryan T. Grimm et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17655">2611.17655</a></td>
 </tr>
 </tbody></table>
