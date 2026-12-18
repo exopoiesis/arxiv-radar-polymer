@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>coarse-grained — 90d</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">57 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <strong>90d</strong> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28110.html">Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution</a></div></td>
+<td>Amit Varakhedkar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28110">2612.28110</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27610.html">From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</a></div></td>
+<td>Rongchao Dong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27610">2612.27610</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24743.html">Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="nanocomposites-90d.html">nanocomposites</a></div></td>
@@ -344,11 +356,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26681.html">Mesoscale heterogeneity in protein hydrogels induced by dynamic unfolding and post-gelation rearrangements</a></div><div class="paper-tags"><a href="hydrogels-90d.html">hydrogels</a></div></td>
 <td>Victoria Byelova et al.</td>
 <td><a href="http://arxiv.org/abs/2609.26681">2609.26681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21204.html">Simulation and Network Assembly Pipelines for Dynamically Bonded Soft Materials</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="rheology-90d.html">rheology</a></div></td>
-<td>Tanner A. Wilcoxson et al.</td>
-<td><a href="http://arxiv.org/abs/2609.21204">2609.21204</a></td>
 </tr>
 </tbody></table>

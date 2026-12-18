@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>thermal-conductivity — 30d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><a href="thermal-conductivity-7d.html">7d</a> <strong>30d</strong> <a href="thermal-conductivity-90d.html">90d</a> <a href="thermal-conductivity-360d.html">360d</a> <a href="thermal-conductivity-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -62,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24414.html">On the thermal behavior of composites embedding extended general interfaces</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a></div></td>
 <td>Soheil Firooz et al.</td>
 <td><a href="http://arxiv.org/abs/2611.24414">2611.24414</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22573.html">Targeted material doping to enable the formation and coherent propagation of Laser Induced Periodic Surface Structures (LIPSS): the ZnO paradigm</a></div><div class="paper-tags"><a href="polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Gonzalo Gomez-Munoz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22573">2611.22573</a></td>
 </tr>
 </tbody></table>

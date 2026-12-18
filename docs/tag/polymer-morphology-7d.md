@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28392.html">A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography</a></div><div class="paper-tags"><a href="dielectric-properties-7d.html">dielectric-properties</a></div></td>
+<td>Luca Mantuanoa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28392">2612.28392</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26482.html">Accelerating polymer self-consistent field theory iteration with a Fourier neural operator</a></div><div class="paper-tags"><a href="block-copolymer-7d.html">block-copolymer</a></div></td>
 <td>Yongjin Lee et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20171.html">Geometry-dependent intrinsic healing of scratches in polymers: a preliminary non-local continuum study</a></div><div class="paper-tags"><a href="hydrogels-7d.html">hydrogels</a></div></td>
 <td>Sanhita Das</td>
 <td><a href="http://arxiv.org/abs/2612.20171">2612.20171</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16487.html">Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing</a></div><div class="paper-tags"><a href="additive-manufacturing-7d.html">additive-manufacturing</a></div></td>
-<td>Mads Sørensen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16487">2612.16487</a></td>
 </tr>
 </tbody></table>

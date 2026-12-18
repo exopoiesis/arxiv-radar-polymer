@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>coarse-grained — 360d</h1>
-  <span class="paper-count">190 papers</span>
+  <span class="paper-count">191 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <strong>360d</strong> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28110.html">Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution</a></div></td>
+<td>Amit Varakhedkar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28110">2612.28110</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27610.html">From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</a></div></td>
+<td>Rongchao Dong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27610">2612.27610</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24743.html">Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="nanocomposites-360d.html">nanocomposites</a></div></td>
@@ -1148,11 +1160,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22717.html">A rational length scale for large-eddy simulation of turbulence on anisotropic grids</a></div></td>
 <td>F. Xavier Trias et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22717">2512.22717</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19393.html">Kinetic theory of pattern formation in a generalized multi-species Vicsek model</a></div></td>
-<td>Eloise Lardet et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19393">2512.19393</a></td>
 </tr>
 </tbody></table>

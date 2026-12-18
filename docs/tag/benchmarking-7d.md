@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27676.html">Scalable and universal biomolecular inverse folding with ComplexMPNN</a></div></td>
+<td>Yijie Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27676">2612.27676</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20374.html">Geometrical and Topological Properties of Disordered Ultradense Stealthy Hyperuniform Disk Packings</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a></div></td>
 <td>Allen H. Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20374">2612.20374</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17082.html">All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a></div></td>
-<td>Philipp Kollenz et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17082">2612.17082</a></td>
 </tr>
 </tbody></table>

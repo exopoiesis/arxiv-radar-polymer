@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28392.html">A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography</a></div><div class="paper-tags"><a href="dielectric-properties-30d.html">dielectric-properties</a></div></td>
+<td>Luca Mantuanoa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28392">2612.28392</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26482.html">Accelerating polymer self-consistent field theory iteration with a Fourier neural operator</a></div><div class="paper-tags"><a href="block-copolymer-30d.html">block-copolymer</a></div></td>
 <td>Yongjin Lee et al.</td>
@@ -92,11 +98,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25779.html">Intelligent Imaging of Thermal Transport in Nanostructures</a></div><div class="paper-tags"><a href="thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
 <td>Xin Qian et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25779">2611.25779</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22573.html">Targeted material doping to enable the formation and coherent propagation of Laser Induced Periodic Surface Structures (LIPSS): the ZnO paradigm</a></div><div class="paper-tags"><a href="thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Gonzalo Gomez-Munoz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22573">2611.22573</a></td>
 </tr>
 </tbody></table>

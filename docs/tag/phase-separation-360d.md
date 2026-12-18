@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">276 papers</span>
+  <span class="paper-count">275 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1664,11 +1664,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.04750.html">Competing effect of disorder on phase separation in active systems</a></div></td>
 <td>Pratikshya Jena et al.</td>
 <td><a href="http://arxiv.org/abs/2504.04750">2504.04750</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19904.html">Three-dimensional atom-by-atom mapping of nanoscale precipitates in single Te inclusions in Cd0.9Zn0.1Te crystal</a></div><div class="paper-tags"><a href="tem-360d.html">tem</a></div></td>
-<td>Eloïse Rahier et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19904">2512.19904</a></td>
 </tr>
 </tbody></table>

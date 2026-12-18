@@ -16,10 +16,34 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27701.html">Global existence of classical solutions to the compressible viscoelastic system with large initial data of spherical symmetry</a></div></td>
+<td>Chun Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27701">2612.27701</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27708.html">Stability and instability of the Oldroyd-B viscoelastic heat-conducting system</a></div></td>
+<td>Qing Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27708">2612.27708</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27989.html">A glimpse into solid physics via holographic duality</a></div></td>
+<td>Wei-Jia Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27989">2612.27989</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25676.html">Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma</a></div></td>
 <td>Sergey Khrapak</td>
 <td><a href="http://arxiv.org/abs/2612.25676">2612.25676</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26407.html">A Fully Discrete Energy-Stable Finite Volume Scheme Based on the DRLM Framework for Incompressible Viscoelastic Flows</a></div></td>
+<td>Yingxia Xiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26407">2612.26407</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -86,29 +110,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18713.html">On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics</a></div></td>
 <td>Yevgeniya V. Semenova et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18713">2612.18713</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16063.html">Slip-induced instability and transition in viscoelastic channel flow</a></div></td>
-<td>Isaac J. G. Lewis et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16063">2612.16063</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16235.html">Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry</a></div></td>
-<td>Haruki Ishikawa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16235">2612.16235</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16261.html">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a></div></td>
-<td>Renata Olivé et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16261">2612.16261</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17012.html">Plasticity in heat affected zones of additively manufactured metallic glasses</a></div><div class="paper-tags"><a href="additive-manufacturing-7d.html">additive-manufacturing</a> · <a href="glass-transition-7d.html">glass-transition</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
-<td>Dmytro Khomenko et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17012">2612.17012</a></td>
 </tr>
 </tbody></table>

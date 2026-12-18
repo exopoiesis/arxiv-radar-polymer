@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>composites — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <a href="composites-360d.html">360d</a> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18741.html">Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites</a></div></td>
 <td>Jean Bénézech et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18741">2612.18741</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17082.html">All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>
-<td>Philipp Kollenz et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17082">2612.17082</a></td>
 </tr>
 </tbody></table>

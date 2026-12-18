@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>catalyst-design — 360d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><a href="catalyst-design-7d.html">7d</a> <a href="catalyst-design-30d.html">30d</a> <a href="catalyst-design-90d.html">90d</a> <strong>360d</strong> <a href="catalyst-design-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,11 +56,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.08183.html">Boosting high-current alkaline water electrolysis and carbon dioxide reduction with novel CuNiFe-based anodes</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="life-cycle-assessment-360d.html">life-cycle-assessment</a></div></td>
 <td>Nusrat Rashid et al.</td>
 <td><a href="http://arxiv.org/abs/2602.08183">2602.08183</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19774.html">Rapid reduction of nitrophenols using reusable magnetic \textit{h}-BN/Ni--NiO nanocomposites</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a> · <a href="nanocomposites-360d.html">nanocomposites</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="tem-360d.html">tem</a></div></td>
-<td>Anjali Varshney et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19774">2512.19774</a></td>
 </tr>
 </tbody></table>

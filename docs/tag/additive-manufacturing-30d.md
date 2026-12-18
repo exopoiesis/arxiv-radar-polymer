@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28301.html">An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network</a></div></td>
+<td>Chenglin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28301">2612.28301</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22352.html">Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform</a></div></td>
 <td>Zhen Gao et al.</td>
@@ -86,11 +92,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28772.html">MM-Open5x: Practical Conformal Electronics via Multi-Material Multi-Axis Additive Manufacturing</a></div></td>
 <td>Iván Revenga Riesco et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28772">2611.28772</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22983.html">3D-VASE: Volumetric-Aware Scalable and Efficient Multi-Layer Design Synthesis for 3D-Printed Microfluidics</a></div></td>
-<td>Yushen Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22983">2611.22983</a></td>
 </tr>
 </tbody></table>

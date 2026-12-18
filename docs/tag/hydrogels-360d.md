@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>hydrogels — 360d</h1>
-  <span class="paper-count">91 papers</span>
+  <span class="paper-count">90 papers</span>
   <nav class="window-nav"><a href="hydrogels-7d.html">7d</a> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <strong>360d</strong> <a href="hydrogels-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -554,11 +554,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.02219.html">Dual Cross-Linked Hydrogels: Linear Rheology and Fractional Calculus Modeling</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Agniva Dutta et al.</td>
 <td><a href="http://arxiv.org/abs/2509.02219">2509.02219</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19464.html">Phase coexistence in thermo-responsive PNIPAM hydrogels triggered by mechanical forces</a></div></td>
-<td>Noy Cohen</td>
-<td><a href="http://arxiv.org/abs/2512.19464">2512.19464</a></td>
 </tr>
 </tbody></table>
