@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,17 +98,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20922.html">Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
 <td>Kunal Kumar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20922">2612.20922</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Ruijian Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18713.html">On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics</a></div></td>
-<td>Yevgeniya V. Semenova et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18713">2612.18713</a></td>
 </tr>
 </tbody></table>

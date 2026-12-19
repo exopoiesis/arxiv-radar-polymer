@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,23 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20290.html">Learning Dissipative Particle Dynamics without gradient descent</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a> · <a href="mlff-7d.html">mlff</a></div></td>
 <td>Maissa Nouicer et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20290">2612.20290</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
-<td>Ostap Kalyuzhnyi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
-<td>Ruijian Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19022.html">PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a></div></td>
-<td>Guoyue Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19022">2612.19022</a></td>
 </tr>
 </tbody></table>

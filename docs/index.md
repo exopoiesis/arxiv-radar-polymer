@@ -5,9 +5,9 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-18._
+_Updated 2026-12-19._
 
-**3926** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3928** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -73,6 +73,18 @@ _Updated 2026-12-18._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28392.html">A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography</a></div><div class="paper-tags"><a href="tag/dielectric-properties-30d.html">dielectric-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
 <td>Luca Mantuanoa et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28392">2612.28392</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29128.html">Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>A. Bhardwaj et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29128">2612.29128</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29433.html">Imaging spin-glass formation one flip at a time</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
+<td>David Atri Schuller et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29433">2612.29433</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-18._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25386.html">Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
 <td>Ozkan Cigdem et al.</td>
 <td><a href="http://arxiv.org/abs/2612.25386">2612.25386</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Limin Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21314">2612.21314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.22245.html">Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Pouria Emtenani et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22245">2612.22245</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29433.html">Imaging spin-glass formation one flip at a time</a></div></td>
+<td>David Atri Schuller et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29433">2612.29433</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Limin Lai et al.</td>
@@ -518,11 +524,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.16678.html">Tracking shear mode dynamics across the glass transition in a 2D colloidal system</a></div></td>
 <td>Jimin Bai et al.</td>
 <td><a href="http://arxiv.org/abs/2505.16678">2505.16678</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20196.html">Turing Pattern Engineering Enables Kinetically Ultrastable yet Ductile Metallic Glasses</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Huanrong Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20196">2512.20196</a></td>
 </tr>
 </tbody></table>

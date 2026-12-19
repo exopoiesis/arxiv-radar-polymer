@@ -3414,5 +3414,66 @@
    "Property Prediction & QSPR"
   ],
   "updated": "2026-12-17"
+ },
+ "2612.29128": {
+  "abstract": "NiTi shape memory alloys were processed using spark plasma sintering (SPS) technology. The influence of processing route involving high temperature sintering followed by single step annealing and aging treatments was systematically investigated. Relationship of microstructure evolution, porosity, densification behavior, phase transformation characteristics, scratch behavior and functional performance with process parameters were evaluated. The annealing leads to sharper as well as more defined phase transformations, lower hardness and better compaction when compared to SPS samples. On other hand, aging (at 350 °C) of annealed SPS samples precipitates the Ni4Ti3 which enhances the localized scratch behavior and functional properties when compared to SPS and post annealed SPS NiTi samples evaluated from nanoindentation. The combined effect of sintering temperature (at 1100 °C) and annealing treatment have resulted in the best compaction (0.24% porosity) while SPS sample sintered at 1150 °C (SA1150) demonstrates 0.86% porosity. Best combination of functional properties (stable recovered depth of 0.2 μm, recovery ratio ~99.5%, accumulated unrecovered depth (AUD) ~0.03 μm for 200 cycles and average coefficient of friction CoF ~0.18) were observed after aging the post annelid SPS samples sintered at 1150 °C (SAA1150) when compared among the other SPS samples. The SAA1150 shows ~16.9 % higher recovered depth, ~40.5% lower AUD, ~14.5% lower CoF when compared to the other SPS samples. The presented process - structure - property relationship for NiTi fabricated by SPS provide valuable insight into the optimization of sintering and post processing treatments for advanced functional applications.",
+  "authors": [
+   "A. Bhardwaj",
+   "Ubaid Ahmed",
+   "O. Tyc",
+   "J. Kopeček",
+   "S. Habr",
+   "E. Iaparova",
+   "S. Samal"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "44 pages, 20 figures",
+  "first_author": "A. Bhardwaj",
+  "pdf_url": "http://arxiv.org/pdf/2612.29128",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "polymer-morphology"
+  ],
+  "title": "Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.29433": {
+  "abstract": "Glasses, including those occurring in frustrated magnets, are many-body systems whose dynamics freeze in a rugged energy landscape. Mean-field theory predicts that, in equilibrium, the configurations of a spin glass organize into a tree-like ultrametric hierarchy, a structure recently observed statically from spin microstates and from photonic mode ensembles. Glassy dynamics has been imaged microscopically, but ultrametricity has never been watched as it emerges in time. Here we do so by nondestructively imaging the fifteen spins of a cavity-mediated spin glass every twenty-five microseconds, across hundreds of glass replicas throughout its ten-millisecond-scale lifetime. We find that a hierarchy is established soon after driving the spins through the glass transition, but then the dynamics proceed by sparse single-spin flips that split, translate, and merge its branches. In this way, the occupied configurations can branch, replica by replica, into the ultrametric structure, even though the glass is driven and dissipative. The branching results from weakly constrained spins, while a rigid backbone of strongly constrained spins, predicted from the measured couplings, does not branch after it orders. The hierarchical picture behind rejuvenation and memory in spin glasses can now be tested spin flip by spin flip. Because this spin glass also stores associative memories, monitoring its dynamics connects glass formation to neural computation on rugged energy landscapes.",
+  "authors": [
+   "David Atri Schuller",
+   "Giulia Z. Socolof",
+   "Deven P. Bowman",
+   "Rin Kuroda",
+   "Surya Ganguli",
+   "Sarang Gopalakrishnan",
+   "Jonathan Keeling",
+   "Brendan P. Marsh",
+   "Benjamin L. Lev"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.dis-nn",
+   "cond-mat.quant-gas",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "22 pages, including 4 main text figures and a supplement with 13 figures",
+  "first_author": "David Atri Schuller",
+  "pdf_url": "http://arxiv.org/pdf/2612.29433",
+  "primary_category": "quant-ph",
+  "published": "2026-12-17",
+  "tags": [
+   "glass-transition"
+  ],
+  "title": "Imaging spin-glass formation one flip at a time",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-17"
  }
 }
