@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>glass-transition — 360d</h1>
-  <span class="paper-count">85 papers</span>
+  <span class="paper-count">84 papers</span>
   <nav class="window-nav"><a href="glass-transition-7d.html">7d</a> <a href="glass-transition-30d.html">30d</a> <a href="glass-transition-90d.html">90d</a> <strong>360d</strong> <a href="glass-transition-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -518,11 +518,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25031.html">Fractal conduction pathways governing ionic transport in a glass</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>J. L. Iguain et al.</td>
 <td><a href="http://arxiv.org/abs/2512.25031">2512.25031</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.16678.html">Tracking shear mode dynamics across the glass transition in a 2D colloidal system</a></div></td>
-<td>Jimin Bai et al.</td>
-<td><a href="http://arxiv.org/abs/2505.16678">2505.16678</a></td>
 </tr>
 </tbody></table>

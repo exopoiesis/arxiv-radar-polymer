@@ -8,15 +8,15 @@
   total: 332
   group: simulation
 - name: benchmarking
-  count: 19
+  count: 18
   total: 250
   group: informatics
 - name: phase-separation
-  count: 17
+  count: 16
   total: 580
   group: morphology
 - name: polymer-morphology
-  count: 15
+  count: 14
   total: 385
   group: morphology
 - name: additive-manufacturing
@@ -43,10 +43,6 @@
   count: 8
   total: 180
   group: applications
-- name: thermal-conductivity
-  count: 7
-  total: 90
-  group: properties
 - name: nanocomposites
   count: 6
   total: 85
@@ -55,6 +51,10 @@
   count: 6
   total: 215
   group: processing
+- name: thermal-conductivity
+  count: 6
+  total: 90
+  group: properties
 - name: membranes
   count: 5
   total: 100
