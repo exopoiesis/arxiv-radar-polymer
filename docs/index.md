@@ -5,15 +5,33 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-20._
+_Updated 2026-12-21._
 
-**3928** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3931** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
+<td>Alexandre Sac-Morane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30377.html">Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting</a></div><div class="paper-tags"><a href="tag/membranes-30d.html">membranes</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Shunsuke Yamazaki et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30377">2612.30377</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30468.html">Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/organic-photovoltaics-30d.html">organic-photovoltaics</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
+<td>Nambury Surendra Babu</td>
+<td><a href="http://arxiv.org/abs/2612.30468">2612.30468</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27670.html">Efficient Fluctuation-Rescaled Acceptance Criterion for Replica-Exchange Path-Integral Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/enhanced-sampling-30d.html">enhanced-sampling</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
@@ -175,23 +193,5 @@ _Updated 2026-12-20._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24716.html">Energy-neutral stabilization of deformation transport for viscoelastic flow</a></div></td>
 <td>Haochen Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24716">2612.24716</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24743.html">Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/composites-30d.html">composites</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a></div></td>
-<td>Sri Maddukuri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24743">2612.24743</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24793.html">Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Xiangyu Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24793">2612.24793</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25386.html">Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
-<td>Ozkan Cigdem et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25386">2612.25386</a></td>
 </tr>
 </tbody></table>

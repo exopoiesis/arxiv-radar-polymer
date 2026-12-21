@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
+<td>Alexandre Sac-Morane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28392.html">A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography</a></div><div class="paper-tags"><a href="dielectric-properties-360d.html">dielectric-properties</a></div></td>
 <td>Luca Mantuanoa et al.</td>
@@ -1262,11 +1268,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21870.html">Nascent biofilms on soft surfaces</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Garima Rani et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21870">2512.21870</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22279.html">Hierarchical Stacking Optimization Using Dirichlet&#x27;s Process (SoDip): Towards Accelerated Design for Graft Polymerization</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="crystallinity-360d.html">crystallinity</a> · <a href="membranes-360d.html">membranes</a> · <a href="polymerization-360d.html">polymerization</a></div></td>
-<td>Amgad Ahmed Ali Ibrahim et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22279">2512.22279</a></td>
 </tr>
 </tbody></table>

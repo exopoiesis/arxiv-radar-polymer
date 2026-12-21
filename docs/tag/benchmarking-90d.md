@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30468.html">Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM</a></div><div class="paper-tags"><a href="organic-photovoltaics-90d.html">organic-photovoltaics</a> · <a href="spectroscopy-90d.html">spectroscopy</a></div></td>
+<td>Nambury Surendra Babu</td>
+<td><a href="http://arxiv.org/abs/2612.30468">2612.30468</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27676.html">Scalable and universal biomolecular inverse folding with ComplexMPNN</a></div></td>
 <td>Yijie Zhang et al.</td>
@@ -302,11 +308,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.27036.html">An open benchmark for machine learning-based polymer property prediction</a></div><div class="paper-tags"><a href="inverse-design-90d.html">inverse-design</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Robert W. Learsch et al.</td>
 <td><a href="http://arxiv.org/abs/2609.27036">2609.27036</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24081.html">Enhanced thermal conductivity of (010) (AlxGa1-x)2O3 epitaxial films utilizing indium-catalyzed molecular beam epitaxy</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a> · <a href="thermal-conductivity-90d.html">thermal-conductivity</a></div></td>
-<td>Shivashree Gowda et al.</td>
-<td><a href="http://arxiv.org/abs/2609.24081">2609.24081</a></td>
 </tr>
 </tbody></table>

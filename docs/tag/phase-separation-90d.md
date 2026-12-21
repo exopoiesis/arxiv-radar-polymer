@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>phase-separation — 90d</h1>
-  <span class="paper-count">58 papers</span>
+  <span class="paper-count">56 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <strong>90d</strong> <a href="phase-separation-360d.html">360d</a> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30377.html">Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting</a></div><div class="paper-tags"><a href="membranes-90d.html">membranes</a></div></td>
+<td>Shunsuke Yamazaki et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30377">2612.30377</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26022.html">Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold</a></div><div class="paper-tags"><a href="flory-huggins-90d.html">flory-huggins</a></div></td>
@@ -344,23 +350,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26983.html">Control of filament network rigidity by the condensation of crowding molecules</a></div></td>
 <td>Jiyong Cheon et al.</td>
 <td><a href="http://arxiv.org/abs/2609.26983">2609.26983</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24081.html">Enhanced thermal conductivity of (010) (AlxGa1-x)2O3 epitaxial films utilizing indium-catalyzed molecular beam epitaxy</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a> · <a href="thermal-conductivity-90d.html">thermal-conductivity</a></div></td>
-<td>Shivashree Gowda et al.</td>
-<td><a href="http://arxiv.org/abs/2609.24081">2609.24081</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24445.html">Charge-4e Superconducting Ground State without Pair Condensation: Exact Quartet Dynamics, Rigorous Order, and a Microscopic Route</a></div></td>
-<td>Jin-Tao Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2609.24445">2609.24445</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25262.html">A Quantum Phase-based Comparator</a></div></td>
-<td>Alessandro Berti et al.</td>
-<td><a href="http://arxiv.org/abs/2609.25262">2609.25262</a></td>
 </tr>
 </tbody></table>

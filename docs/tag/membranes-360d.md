@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30377.html">Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
+<td>Shunsuke Yamazaki et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30377">2612.30377</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15416.html">Advanced analysis of beam-offset frequency-domain thermoreflectance with a line-shaped heater: A contactless tool for studying directional thermal transport</a></div><div class="paper-tags"><a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
 <td>Simon Freund et al.</td>
@@ -332,11 +338,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02519.html">Polymer-Iron Oxide Hybrid Films for Controlling Electrokinetic Properties</a></div><div class="paper-tags"><a href="polymer-degradation-360d.html">polymer-degradation</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
 <td>Austin Dick et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02519">2601.02519</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22279.html">Hierarchical Stacking Optimization Using Dirichlet&#x27;s Process (SoDip): Towards Accelerated Design for Graft Polymerization</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="crystallinity-360d.html">crystallinity</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a> · <a href="polymerization-360d.html">polymerization</a></div></td>
-<td>Amgad Ahmed Ali Ibrahim et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22279">2512.22279</a></td>
 </tr>
 </tbody></table>

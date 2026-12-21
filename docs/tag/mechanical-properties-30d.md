@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mechanical-properties — 30d</h1>
-  <span class="paper-count">45 papers</span>
+  <span class="paper-count">43 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <strong>30d</strong> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="polymer-morphology-30d.html">polymer-morphology</a> · <a href="thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
+<td>Alexandre Sac-Morane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27701.html">Global existence of classical solutions to the compressible viscoelastic system with large initial data of spherical symmetry</a></div></td>
@@ -266,23 +272,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33416.html">Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material</a></div></td>
 <td>Jialiang Tao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33416">2611.33416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27259.html">Decoupling Entropic and Enthalpic Elasticity in Crosslinked Polymer Nanocomposites</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a> · <a href="nanocomposites-30d.html">nanocomposites</a></div></td>
-<td>Chiranjit Majhi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27259">2611.27259</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27292.html">Two-phase visco-elastic FENE-P model: Thermodynamically consistent modeling, sharp interface limit analysis and unconditionally energy stable numerical scheme</a></div></td>
-<td>Yuzhe Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27292">2611.27292</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28322.html">Moment-Based Transient Network Models for Finite-Strain Viscoelasticity</a></div></td>
-<td>Stephen T. Castonguay et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28322">2611.28322</a></td>
 </tr>
 </tbody></table>

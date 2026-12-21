@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a> · <a href="polymer-morphology-90d.html">polymer-morphology</a></div></td>
+<td>Alexandre Sac-Morane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22245.html">Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects</a></div><div class="paper-tags"><a href="polymer-morphology-90d.html">polymer-morphology</a></div></td>
 <td>Pouria Emtenani et al.</td>
@@ -134,11 +140,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03933.html">A Novel Iterative-Fitting Approach for the Thermal Characterization of Thin Fibers</a></div></td>
 <td>William Spirnock et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03933">2610.03933</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24081.html">Enhanced thermal conductivity of (010) (AlxGa1-x)2O3 epitaxial films utilizing indium-catalyzed molecular beam epitaxy</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a> · <a href="phase-separation-90d.html">phase-separation</a></div></td>
-<td>Shivashree Gowda et al.</td>
-<td><a href="http://arxiv.org/abs/2609.24081">2609.24081</a></td>
 </tr>
 </tbody></table>

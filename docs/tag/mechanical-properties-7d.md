@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="polymer-morphology-7d.html">polymer-morphology</a> · <a href="thermal-conductivity-7d.html">thermal-conductivity</a></div></td>
+<td>Alexandre Sac-Morane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27701.html">Global existence of classical solutions to the compressible viscoelastic system with large initial data of spherical symmetry</a></div></td>
 <td>Chun Liu et al.</td>
@@ -92,11 +98,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23391.html">A Spontaneous Cavitation Instability Reveals Rate-Dependent Mechanics of Soft Viscoelastic Solids</a></div></td>
 <td>Junyoung Kim et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23391">2612.23391</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20922.html">Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
-<td>Kunal Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.20922">2612.20922</a></td>
 </tr>
 </tbody></table>

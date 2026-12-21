@@ -3476,5 +3476,84 @@
    "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-17"
+ },
+ "2612.30346": {
+  "abstract": "Tortuosity is a key descriptor of transport in porous media, but its extension to mechanical and coupled hydro-thermo-mechanical properties remains insufficiently explored. This study introduces and evaluates physics-based tortuosity indices for transport, elastic, and thermo-mechanical properties of synthetic porous geomaterials. A database of two-phase microstructures is generated using several morphological algorithms and analysed within a digital rock physics framework. Geometrical tortuosities of the pore and solid phases are computed using a fast marching method, whereas effective permeability, thermal conductivity, elastic stiffness, and thermo-mechanical coupling coefficients are obtained from a greyscale FFT-based homogenization scheme. The results show that pore and solid geometrical tortuosities are mutually constrained by the connectivity of the two phases. Within individual microstructure groups, geometrical tortuosity correlates with physical tortuosity, demonstrating that effective transport and mechanical properties are governed by the organization of the active phase. A strong linear correlation is found between thermal and stiffness-based physical tortuosities, indicating that thermal conductivity may serve as a proxy for mechanical stiffness in microstructurally similar porous rocks. This correlation weakens for highly tortuous solid networks, where local mechanical and thermal fields become increasingly misaligned. The proposed framework therefore provides both a microstructural interpretation of thermo-mechanical property correlations and a basis for assessing their range of validity in porous media characterization.",
+  "authors": [
+   "Alexandre Sac-Morane",
+   "Maria Olarte-Garzon",
+   "Jean-Michel Pereira",
+   "Philipp Braun"
+  ],
+  "categories": [
+   "physics.geo-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "31 pages, 15 figures",
+  "first_author": "Alexandre Sac-Morane",
+  "pdf_url": "http://arxiv.org/pdf/2612.30346",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "mechanical-properties",
+   "polymer-morphology",
+   "thermal-conductivity"
+  ],
+  "title": "Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30377": {
+  "abstract": "We investigate phase separation within fluid lipid membranes subjected to thermal fluctuations in an effort to clarify the impact of osmotic tension and surface crowding. Using polymer-grafted ternary lipid vesicles, our experiments quantitatively demonstrate that membrane tension enhances phase separation into order-disorder coexistence, while membrane crowding counteracts it within the same experimental system. We theoretically show that a minimal model that incorporates an ordering phase transition and membrane fluctuations qualitatively captures the experimentally observed features, pinpointing the role of tension in shifting the order-disorder transition temperature through suppression of membrane fluctuations. Extension of the model to polymer-grafted membranes predicts the crowding-induced suppression of phase separation. The combined experimental and theoretical results provide a simple physical picture for the interplay between membrane tension and polymer grafting in the regulation of phase separation on fluctuating fluid membranes.",
+  "authors": [
+   "Shunsuke Yamazaki",
+   "Naoki Iso",
+   "Kota Fukuishi",
+   "Takahiro Sakaue",
+   "Tsutomu Hamada"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "26 pages, 6 figures",
+  "first_author": "Shunsuke Yamazaki",
+  "pdf_url": "http://arxiv.org/pdf/2612.30377",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-18",
+  "tags": [
+   "membranes",
+   "phase-separation"
+  ],
+  "title": "Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30468": {
+  "abstract": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a donor-acceptor-donor (D-A-D) repeat-unit proxy. Hartree-Fock calculations with the STO-3G basis were used to construct a two-electron/two-orbital (2e,2o) active space containing the HOMO and LUMO. The fermionic Hamiltonian was mapped using the ParityMapper with two-qubit symmetry reduction. Ground-state energies were obtained with a UCCSD-based variational quantum eigensolver (VQE), and low-lying excitation energies with quantum Equation-of-Motion (qEOM). VQE energies agree with exact diagonalization of identical reduced Hamiltonians within 0.000231 mHartree for the D-A-D system. The lowest singlet excitation energy decreases from 4.7262 eV for P3MT to 3.0362 eV for BzOx and 2.9778 eV for T-BzOx-T, corresponding to a red shift from about 262 to 416 nm. The D-A-D system has a larger ground-state dipole moment (3.3770 D), lower ionization potential (4.7655 eV), and lower triplet excitation energy (2.0171 eV) than the isolated donor. Expanding the active space from (2e,2o) to (4e,4o) lowers the D-A-D ground-state energy by about 2.0 mHartree (0.055 eV). A Scharber-model workflow gives an estimated open-circuit voltage of 2.42 V, treated only as a molecular-level methodological estimate. Runtime benchmarking shows that statevector VQE is about three times slower than exact diagonalization at two qubits and about 73 times slower at six qubits; therefore, no quantum advantage is claimed. The study provides a reproducible workflow linking molecular electronic structure, excited-state spectroscopy, and photovoltaic descriptors, while identifying active-space, basis-set, and solid-state limitations for quantitative materials prediction.",
+  "authors": [
+   "Nambury Surendra Babu"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Nambury Surendra Babu",
+  "pdf_url": "http://arxiv.org/pdf/2612.30468",
+  "primary_category": "quant-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "benchmarking",
+   "organic-photovoltaics",
+   "spectroscopy"
+  ],
+  "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-18"
  }
 }
