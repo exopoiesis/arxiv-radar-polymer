@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33627.html">A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a> · <a href="rheology-90d.html">rheology</a></div></td>
+<td>Matteo Milani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33627">2612.33627</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="bayesian-optimization-90d.html">bayesian-optimization</a> · <a href="benchmarking-90d.html">benchmarking</a> · <a href="extrusion-90d.html">extrusion</a></div></td>
+<td>Ahmed Shoyeb Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="inverse-design-90d.html">inverse-design</a> · <a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
 <td>Hagen Holthusen et al.</td>
@@ -146,17 +158,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.29904.html">Extracting hydrogel properties by watching hydrogel particles moving through solid ice</a></div></td>
 <td>Yanxia Feng et al.</td>
 <td><a href="http://arxiv.org/abs/2609.29904">2609.29904</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26681.html">Mesoscale heterogeneity in protein hydrogels induced by dynamic unfolding and post-gelation rearrangements</a></div><div class="paper-tags"><a href="coarse-grained-90d.html">coarse-grained</a></div></td>
-<td>Victoria Byelova et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26681">2609.26681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26943.html">Viscous Dissipation Governs Bubble Morphology and Failure in Soft Matter</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a> · <a href="polymer-morphology-90d.html">polymer-morphology</a> · <a href="soft-matter-90d.html">soft-matter</a></div></td>
-<td>Sushma SP et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26943">2609.26943</a></td>
 </tr>
 </tbody></table>

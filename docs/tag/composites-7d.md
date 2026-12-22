@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>composites — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <a href="composites-360d.html">360d</a> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33350.html">Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State</a></div><div class="paper-tags"><a href="monte-carlo-7d.html">monte-carlo</a> · <a href="phase-separation-7d.html">phase-separation</a></div></td>
+<td>Pengyi Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33350">2612.33350</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32185.html">Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers</a></div></td>
+<td>Neyan Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32185">2612.32185</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24343.html">Periodic homogenization of viscoelasticity with Riesz fractional strain</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
@@ -26,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24743.html">Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="nanocomposites-7d.html">nanocomposites</a></div></td>
 <td>Sri Maddukuri et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24743">2612.24743</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Felipe Hawthorne et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
 </tr>
 </tbody></table>

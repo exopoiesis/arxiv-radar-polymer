@@ -5,15 +5,57 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-21._
+_Updated 2026-12-22._
 
-**3931** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3940** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32801.html">Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Yongmin Kwon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32801">2612.32801</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33350.html">Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Pengyi Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33350">2612.33350</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33446.html">Semi-analytical model for the CII and HD far-IR emission from the galaxies</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>D. N. Kosenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33446">2612.33446</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33627.html">A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
+<td>Matteo Milani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33627">2612.33627</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32048.html">A local principal-frame conformation formulation for preserving large-scale features in cellular-driven elastic turbulence</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Wenhua Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32048">2612.32048</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32185.html">Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
+<td>Neyan Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32185">2612.32185</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="tag/bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/extrusion-30d.html">extrusion</a> · <a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
+<td>Ahmed Shoyeb Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a> · <a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
@@ -31,6 +73,18 @@ _Updated 2026-12-21._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30468.html">Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/organic-photovoltaics-30d.html">organic-photovoltaics</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
 <td>Nambury Surendra Babu</td>
 <td><a href="http://arxiv.org/abs/2612.30468">2612.30468</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30562.html">Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Teresa Mengual Chuliá et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30562">2612.30562</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.31304.html">Matsubara Quantum Instanton Theory</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>J. Amira Geuther et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31304">2612.31304</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>
@@ -139,59 +193,5 @@ _Updated 2026-12-21._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27610.html">From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
 <td>Rongchao Dong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.27610">2612.27610</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.23497.html">Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a></div></td>
-<td>Olivier Couture et al.</td>
-<td><a href="http://arxiv.org/abs/2612.23497">2612.23497</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24044.html">Linear stability analysis of pulsatile viscoelastic channel flow</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Duosi Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24044">2612.24044</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/inverse-design-30d.html">inverse-design</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Hagen Holthusen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24137">2612.24137</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24274.html">Fractional Moderate Deviations for Symmetric Stable Processes with Critical Potentials</a></div></td>
-<td>Yasuhito Nishimori et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24274">2612.24274</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24334.html">KPZ and Edwards-Wilkinson scale fluctuation bounds for a generalized class of lattice growth models</a></div></td>
-<td>Bartosz Kołodziejek et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24334">2612.24334</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24343.html">Periodic homogenization of viscoelasticity with Riesz fractional strain</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Hermann Douanla et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24343">2612.24343</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Appala Naidu Rayavarapu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24359">2612.24359</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24582.html">Statistical mechanics of structure formation from anisotropic components</a></div></td>
-<td>Maximilian C. Hübl et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24582">2612.24582</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24716.html">Energy-neutral stabilization of deformation transport for viscoelastic flow</a></div></td>
-<td>Haochen Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24716">2612.24716</a></td>
 </tr>
 </tbody></table>

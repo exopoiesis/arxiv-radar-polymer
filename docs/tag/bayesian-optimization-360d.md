@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-optimization — 360d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="bayesian-optimization-7d.html">7d</a> <a href="bayesian-optimization-30d.html">30d</a> <a href="bayesian-optimization-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-optimization-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="extrusion-360d.html">extrusion</a> · <a href="hydrogels-360d.html">hydrogels</a></div></td>
+<td>Ahmed Shoyeb Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10267.html">Match the Geometry Before the Surrogate: Extreme Low-Budget Optimization in High Dimensions</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="selfies-360d.html">selfies</a></div></td>

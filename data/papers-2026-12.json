@@ -3555,5 +3555,253 @@
    "Sustainability & Functional Applications"
   ],
   "updated": "2026-12-18"
+ },
+ "2612.30562": {
+  "abstract": "This work demonstrates broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces through the topology-optimized spatial distribution of commercially available high-loss and low-loss thermoplastics. Through a progressive design approach, we demonstrate how additional spatial degrees of freedom enable control over the spectral positions and the radiative and dissipative decay rates of multiple resonant modes, overcoming the limitations of conventional Huygens absorbers. Eigenmode analysis and temporal coupled-mode theory provide physical insight into the mechanisms underlying the enhanced absorption bandwidth. The optimized structures outperform homogeneous slabs of equivalent thickness despite containing less lossy material, while retaining the possibility of out-of-band transmission. The proposed designs are directly fabricated through multi-material fused filament fabrication and experimentally validated, achieving absorption levels around 90\\% or higher over the investigated frequency range from 8.5 to 11.5 GHz. These results establish a design framework for frequency-selective microwave absorbers compatible with scalable additive manufacturing.",
+  "authors": [
+   "Teresa Mengual Chuliá",
+   "Marcos Molina O'Brien",
+   "Luis Manuel Máñez-Espina",
+   "Ana Díaz-Rubio"
+  ],
+  "categories": [
+   "physics.optics",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Teresa Mengual Chuliá",
+  "pdf_url": "http://arxiv.org/pdf/2612.30562",
+  "primary_category": "physics.optics",
+  "published": "2026-12-18",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption",
+  "topics": [
+   "Informatics & Data Infrastructure",
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31304": {
+  "abstract": "By applying Matsubara dynamics to the short-time limit of a quantum flux autocorrelation function, we derive a new `Matsubara quantum instanton' (MQI) approximation to the thermal reaction rate which rigorously includes anharmonicity into instanton theory and reduces to conventional semiclassical instanton theory in the steepest-descent limit. A key step in the derivation is the analytic continuation of the Matsubara phase, which justifies the heuristic `Im $F$' derivation of instanton theory by showing that the rate is dominated by a phase space `tube' of imaginary flux circulating around the instanton, projected from the anharmonic fluctuations that surround it. The MQI rate recovers the ring-polymer transition-state theory (RP-TST) rate at the instanton crossover temperature, and corrects RP-TST at lower temperatures by multiplying it by a simple prefactor. Thus MQI combines the advantages of both RP-TST and standard instanton theory by correctly describing the deep-tunnelling regime as well as including anharmonicity. Numerical tests on symmetric and asymmetric Eckart barriers, as well as for the full-dimensional H + H$_2$ and H + CH$_4$ reactions, show that MQI yields good agreement with exact quantum and benchmark MCTDH results and does not suffer from the problems of the original quantum instanton method for asymmetric barriers.",
+  "authors": [
+   "J. Amira Geuther",
+   "Jeremy O. Richardson",
+   "Stuart C. Althorpe"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "J. Amira Geuther",
+  "pdf_url": "http://arxiv.org/pdf/2612.31304",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "Matsubara Quantum Instanton Theory",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.32048": {
+  "abstract": "Reliable simulation of viscoelastic flows at high Weissenberg numbers remains a central challenge. Although algebraic reformulations preserve symmetric positive definiteness (SPD) and prevent numerical blow-up, their discrete stress feedback is not always physically neutral. In two-dimensional periodically forced Stokes cellular flows of a FENE-P fluid, we show that the widely used Cholesky-log formulation breaks the x-y exchange symmetry of the forcing already in the steady laminar regime and locks the flow onto a persistently y-biased, weakly fluctuating wavy lattice at Wi=10, whereas its upper-triangular counterpart produces the exact mirrored x-biased state. To overcome the high-Wi problem without coordinate-ordered nonlinear factorisations or artificial stress diffusion, we introduce a local principal-frame conformation formulation (PFCF) that evolves the physical conformation tensor directly while aligning bounded convective reconstruction with the local principal stretching directions in a conservative, frame-consistent manner. Freed from coordinate locking, PFCF preserves fourfold laminar symmetry for Wi <5, captures an unbiased transition to chaos at Wi=6 and sustains statistically symmetric, cell-deforming elastic turbulence at Wi =10. Diffusion-free PFCF simulations remain robust up to on an enlarged domain, uncovering an intermittent high-elasticity regime in which elevated elastic energy and a suppressed kinetic-energy baseline are punctuated by energetic bursts and symmetric, bidirectional shear-banding episodes superimposed on an unbiased cellular mean imprint. These results establish that geometric consistency with the tensor eigenstructure beyond algebraic positivity is essential for faithfully capturing polymer-stress feedback and large-scale flow organisation in elastic turbulence.",
+  "authors": [
+   "Wenhua Zhang",
+   "Feng Luo",
+   "Haotian Cheng",
+   "Xue Xia",
+   "Hongna Zhang",
+   "Bo Yu"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "19 figures",
+  "first_author": "Wenhua Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.32048",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-19",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "A local principal-frame conformation formulation for preserving large-scale features in cellular-driven elastic turbulence",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32185": {
+  "abstract": "For flame-retardant polymers, fire performance depends strongly on laboratory-specific experimental conditions. Literature data therefore require calibration before they can support reliable prediction in a target laboratory. We address this challenge by introducing a reusable flame-retardant literature database together with a laboratory-specific calibration framework. We formulate the setting as literature-to-laboratory multi-fidelity learning, in which heterogeneous literature records provide broad supervision, while a limited number of controlled laboratory measurements define the target experimental domain. A staged language-model pipeline reconstructs complete formulation-level records from full-text scientific papers and links them to the corresponding fire-performance measurements. The pipeline extracts 5,417 consolidated formulation records from 535 papers on ethylene-vinyl acetate (EVA) and related polyolefin composites. Preliminary experiments show that models trained directly on the literature achieve competitive zero-shot performance in categorical fire-performance prediction but generalize poorly to quantitative laboratory measurements. To bridge this gap, we combine commensurability-weighted pooling and constrained positive-affine transfer using a Bayesian posterior weight. 38 EVA formulations are prepared under controlled experimental conditions for transfer evaluation. Experiments show that our method achieves lower mean RMSE than both standalone backbones in five of the six endpoint-budget comparisons. The literature and laboratory datasets, extraction pipeline, and calibration code are publicly available at https://github.com/zny315/ny_MLmaterials .",
+  "authors": [
+   "Neyan Zhao",
+   "Dichang Zhang",
+   "Jiaqi Deng",
+   "Bibo Wang",
+   "Yixin Hu"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "This paper has been accepted at ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2027",
+  "first_author": "Neyan Zhao",
+  "pdf_url": "http://arxiv.org/pdf/2612.32185",
+  "primary_category": "cs.AI",
+  "published": "2026-12-19",
+  "tags": [
+   "composites"
+  ],
+  "title": "Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32438": {
+  "abstract": "Filament width governs pore architecture and geometric fidelity in extrusion-bioprinted scaffolds and depends on extrusion pressure, print speed, nozzle diameter, standoff height, and hydrogel concentration. Because each experiment requires ink preparation, printing, and imaging, width models must be built from a few carefully chosen observations. Sequential machine learning, most often Bayesian optimization with a Gaussian process (GP) surrogate, selects each experiment based on prior data. However, its acquisition rules offer limited guidance for prediction: optimization criteria concentrate sampling near favorable responses, uncertainty sampling favors isolated settings, variance reduction can favor well-represented regions, and distance-based rules ignore predictive benefit. Standard GP kernels must also infer process interactions from sparse data. This study introduces the Adaptive Coverage-Aware Process-Informed Gaussian Process (ACAPI-GP). Its covariance supplements a Matérn kernel with additive terms for material delivery, deposition geometry, and hydrogel composition, motivated by ink flow and mass conservation. Using distances induced by this covariance, the acquisition strategy first identifies the least-represented region of the design space and then selects, within that region, the setting expected to most reduce predictive variance. In a retrospective evaluation on 157 alginate-carboxymethyl cellulose measurements over 30 matched partitions, ACAPI-GP reduced mean root mean square error (RMSE) by 11.7% relative to the strongest competing strategy. A factorial comparison showed a larger contribution from coverage-aware acquisition, with a gain from the process-informed covariance. The selected observations also reduced RMSE for eleven benchmark regressors. ACAPI-GP can therefore guide experiment planning in bioprinting and other data-limited smart manufacturing processes.",
+  "authors": [
+   "Ahmed Shoyeb Raihan",
+   "MD Ahasan Habib",
+   "Shah M. Limon",
+   "Imtiaz Ahmed"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Ahmed Shoyeb Raihan",
+  "pdf_url": "http://arxiv.org/pdf/2612.32438",
+  "primary_category": "cs.LG",
+  "published": "2026-12-19",
+  "tags": [
+   "bayesian-optimization",
+   "benchmarking",
+   "extrusion",
+   "hydrogels"
+  ],
+  "title": "Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting",
+  "topics": [
+   "Generative Design & Inverse Design",
+   "Informatics & Data Infrastructure",
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32801": {
+  "abstract": "Design for manufacturability requires manufacturing constraints early in design, but most generative design methods control a shape through a single global latent vector, which couples all regions. This study presents a spatially-localized implicit manifold for manufacturable shape optimization. Latent vectors on a spatial grid are interpolated so that each region of the decoded signed distance field has its own design variables; the grid adds design freedom to a pretrained decoder without retraining, and the optimization changes the regions that require it. Manufacturing rules, which are detected by non-differentiable geometric checks, are converted into interchangeable, differentiable penalty modules that act on the field directly or, through the implicit function theorem, on the extracted mesh, so that manufacturability and structural performance are optimized together by gradient descent. The shape model is learned from jet-engine brackets generated without regard to manufacturing, few of which are machinable as they are. Explicit manufacturing guidance nevertheless steers this prior toward designs that are manufacturable by three-axis machining and keep their assembly interfaces, a form of semantic extrapolation beyond the training data; on 150 brackets, the latent grid raised the fraction of such designs from 50.0% to 62.7%. Because the modules are independent of the shape prior, replacing them extends the framework to additive manufacturing, where the latent grid likewise increased the fraction of feasible designs with a largely reduced geometric support measure. Finite element analysis and a tool-path simulation verified the designs, and a slicer confirmed the reduction of the support volume.",
+  "authors": [
+   "Yongmin Kwon",
+   "Namwoo Kang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Yongmin Kwon",
+  "pdf_url": "http://arxiv.org/pdf/2612.32801",
+  "primary_category": "cs.LG",
+  "published": "2026-12-20",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33350": {
+  "abstract": "We study the stability and thermal melting of checkerboard Larkin-Ovchinnikov (LO2) order in the spin-imbalanced attractive Hubbard model on a square lattice. We extrapolate the Bogoliubov-de Gennes free energies to an infinite momentum basis and construct their lower convex envelope at fixed spin densities. At $U/t=4.5$ and $T/t=0.04$, a broad LO2 region and two smaller LO2 pockets survive phase separation. A separate calculation of the projected $G_0G$ susceptibility shows that both stripe and checkerboard states are stable against pair fluctuations that shift all ordering momenta together. In LO2, a half vortex binds a half dislocation along each modulation axis. The calculated stiffnesses favor joint melting via these composite defects in the central region. In both pockets, full dislocations have the lowest bare unbinding scale, allowing uniform charge-$4e$ superconductivity to survive. At low density the pair dispersion is nearly degenerate along a ring. Its large radial curvature maintains the superfluid stiffness, while its small tangential curvature lowers the dislocation energy. Monte Carlo simulations of a phase model exhibit both routes and a third in which vortices proliferate first, leaving charge-density-wave order.",
+  "authors": [
+   "Pengyi Chen",
+   "Kaichao Zhang",
+   "Junru Wu",
+   "Lin Sun",
+   "Chuping Li",
+   "Yuxuan Wu",
+   "Dingli Yuan",
+   "Zhiqiang Wang",
+   "Qijin Chen"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.str-el"
+  ],
+  "comment": "11 pages, 5 figures, plus 18 pages of Supplemental Material with 3 figures",
+  "first_author": "Pengyi Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.33350",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-20",
+  "tags": [
+   "composites",
+   "monte-carlo",
+   "phase-separation"
+  ],
+  "title": "Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33446": {
+  "abstract": "We present a semi-analytical model for the calculations of the CII and HD far-IR line luminosity from the population of galaxies. Our model is built on the scaling relations that links halo mass with luminosity, radial profiles of metallicity, star-formation rate and other physical properties of the galaxies. A key novelty is the self-consistent treatment using semi-analytical formalism of the cold and warm neutral medium (CNM and WNM) phase separation, thermal balance, chemical abundances via H2/HI and HD/H2 transition, and non-local thermodynamic equilibrium excitation of CII and HD. Using the sampling from halo mass function we generate realistic galaxy populations and predict average CII and HD emission of these galaxies. Our results reproduce observed HI and H_2 column density distributions absorption line statistics from damped Ly alpha systems (DLAs), validating the phase separation prescription. We present predictions for the dependence of CII and HD total luminosity as a function of halo mass, CII luminosity function and power spectrum, including estimates of observational uncertainties for future line intensity mapping (LIM) experiments. Importantly, this work focuses exclusively on CII and HD emission from the diffuse neutral medium, and we do not include contribution from photodissociation regions, which in some star-forming galaxies may dominate the total CII and HD luminosity. Consequently, our derived luminosities, especially for massive, vigorously star-forming galaxies, should be considered as lower limits. However, the contribution of these galaxies can be reduced during the postprocessing of the obtained power spectrum of the LIM experiment by reducing the shot-noise component.",
+  "authors": [
+   "D. N. Kosenko",
+   "S. A. Balashev"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "accepted for publication in MNRAS",
+  "first_author": "D. N. Kosenko",
+  "pdf_url": "http://arxiv.org/pdf/2612.33446",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-20",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Semi-analytical model for the CII and HD far-IR emission from the galaxies",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33627": {
+  "abstract": "We present a deformable pressure sensor, resolved in space and time, based on a soft mechanochromic hydrogel. The sensor consists of three layers: a glass slide, the mechanochromic gel, and a PDMS membrane that encloses the gel. It has an active area of $5\\times5$~cm$^2$, a pressure range of 1--8~kPa, a millimetric lateral resolution, and a temporal bandwidth of at least 100~Hz. A cross-validated calibration combining RGB imaging and hyperspectral microscopy maps the colour to the local compression of the gel and, through a mechanical calibration, to the local pressure within the gel. A simple elastic model rationalises the response of the device and provides design rules for tuning the spatial resolution and the accessible range of applied pressures through the mechanical properties of the two elastic layers. Finally, we demonstrate the versatility of the platform with four examples of possible use: shape recognition from the contact geometry, squeeze flow of a yield-stress fluid, trajectory tracking of a rotating sphere, and simultaneous mapping of contact position, contact area and normal pressure during the sliding of a human finger. These results establish the sensor as a metrological tool at the intersection of rheology, tribology and soft tactile sensing.",
+  "authors": [
+   "Matteo Milani",
+   "Milena Lama",
+   "Natan Janke",
+   "Philippe Bourrianne",
+   "Victoria Waltz",
+   "Odile Aubrun",
+   "Gustavo S. Luengo",
+   "Roberto Santoprete",
+   "Jian Ping Gong",
+   "Anke Lindner"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Matteo Milani",
+  "pdf_url": "http://arxiv.org/pdf/2612.33627",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-20",
+  "tags": [
+   "hydrogels",
+   "mechanical-properties",
+   "rheology"
+  ],
+  "title": "A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements",
+  "topics": [
+   "Informatics & Data Infrastructure",
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-20"
  }
 }

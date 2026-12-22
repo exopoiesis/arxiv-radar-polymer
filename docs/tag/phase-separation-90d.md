@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>phase-separation — 90d</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">57 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <strong>90d</strong> <a href="phase-separation-360d.html">360d</a> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33350.html">Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Pengyi Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33350">2612.33350</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33446.html">Semi-analytical model for the CII and HD far-IR emission from the galaxies</a></div></td>
+<td>D. N. Kosenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33446">2612.33446</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30377.html">Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting</a></div><div class="paper-tags"><a href="membranes-90d.html">membranes</a></div></td>
@@ -344,11 +356,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.18882.html">Phase separating microdomains in highly coarse-grained lipids</a></div><div class="paper-tags"><a href="coarse-grained-90d.html">coarse-grained</a></div></td>
 <td>S. Siva Nasarayya Chari</td>
 <td><a href="http://arxiv.org/abs/2610.18882">2610.18882</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26983.html">Control of filament network rigidity by the condensation of crowding molecules</a></div></td>
-<td>Jiyong Cheon et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26983">2609.26983</a></td>
 </tr>
 </tbody></table>

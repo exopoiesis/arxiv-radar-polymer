@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33627.html">A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements</a></div><div class="paper-tags"><a href="hydrogels-90d.html">hydrogels</a> · <a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
+<td>Matteo Milani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33627">2612.33627</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20922.html">Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
 <td>Kunal Kumar et al.</td>
@@ -176,11 +182,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02026.html">Interpreting effective homogeneous rheologies through a local differential map with application to the Moon</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
 <td>Yeva Gevorgyan</td>
 <td><a href="http://arxiv.org/abs/2610.02026">2610.02026</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26431.html">Linear and nonlinear active microrheology of viscous, viscoelastic, and elastic media: A fluid particle dynamics approach</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>
-<td>Muhammed Muhsin Abdul Azeez et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26431">2609.26431</a></td>
 </tr>
 </tbody></table>

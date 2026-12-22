@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="extrusion-30d.html">extrusion</a> · <a href="hydrogels-30d.html">hydrogels</a></div></td>
+<td>Ahmed Shoyeb Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30468.html">Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM</a></div><div class="paper-tags"><a href="organic-photovoltaics-30d.html">organic-photovoltaics</a> · <a href="spectroscopy-30d.html">spectroscopy</a></div></td>
 <td>Nambury Surendra Babu</td>
 <td><a href="http://arxiv.org/abs/2612.30468">2612.30468</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31304.html">Matsubara Quantum Instanton Theory</a></div></td>
+<td>J. Amira Geuther et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31304">2612.31304</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>
@@ -116,17 +128,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32822.html">DED-Agent: An agentic AI method for autonomous thermal simulation model development and calibration in laser directed energy deposition</a></div><div class="paper-tags"><a href="additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="polymer-morphology-30d.html">polymer-morphology</a></div></td>
 <td>Michael Song et al.</td>
 <td><a href="http://arxiv.org/abs/2611.32822">2611.32822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28961.html">Estimating Extrapolation Factors in Time-Resolved Crystallography</a></div></td>
-<td>Sebastian Bielfeldt et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28961">2611.28961</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29010.html">Parallel Two-Photon Lithography: From Optical Nonlinearities to Energy Limits, Dose Control and Throughput Benchmarks</a></div></td>
-<td>Michalis Stavrou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29010">2611.29010</a></td>
 </tr>
 </tbody></table>

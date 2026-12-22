@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>benchmarking — 360d</h1>
-  <span class="paper-count">171 papers</span>
+  <span class="paper-count">173 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <strong>360d</strong> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="extrusion-360d.html">extrusion</a> · <a href="hydrogels-360d.html">hydrogels</a></div></td>
+<td>Ahmed Shoyeb Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30468.html">Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM</a></div><div class="paper-tags"><a href="organic-photovoltaics-360d.html">organic-photovoltaics</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
 <td>Nambury Surendra Babu</td>
 <td><a href="http://arxiv.org/abs/2612.30468">2612.30468</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31304.html">Matsubara Quantum Instanton Theory</a></div></td>
+<td>J. Amira Geuther et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31304">2612.31304</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>

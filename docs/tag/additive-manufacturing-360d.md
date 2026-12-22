@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">188 papers</span>
+  <span class="paper-count">189 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32801.html">Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization</a></div></td>
+<td>Yongmin Kwon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32801">2612.32801</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30562.html">Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption</a></div></td>
+<td>Teresa Mengual Chuliá et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30562">2612.30562</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28301.html">An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network</a></div></td>
@@ -1136,11 +1148,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23612.html">High-resolution 3D-printed plastic scintillators with tertiary dye</a></div><div class="paper-tags"><a href="polymerization-360d.html">polymerization</a></div></td>
 <td>Chandler Moore et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23612">2512.23612</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22397.html">Integrating Wide and Deep Neural Networks with Squeeze-and-Excitation Blocks for Multi-Target Property Prediction in Additively Manufactured Fiber Reinforced Composites</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
-<td>Behzad Parvaresh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22397">2512.22397</a></td>
 </tr>
 </tbody></table>
