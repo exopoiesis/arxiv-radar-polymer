@@ -5,15 +5,57 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-22._
+_Updated 2026-12-23._
 
-**3940** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3947** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26766.html">gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Shang-Chih Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26766">2612.26766</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34966.html">Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a></div></td>
+<td>Jun-Yang Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34966">2612.34966</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="tag/selfies-30d.html">selfies</a></div></td>
+<td>Emilio Vital Brazil et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35275.html">Architecting water into silicon and silica</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Manfred May et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35275">2612.35275</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35278.html">Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>David Beyer</td>
+<td><a href="http://arxiv.org/abs/2612.35278">2612.35278</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/composites-30d.html">composites</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a></div></td>
+<td>Sri Maddukuri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36004.html">Iris Texture Inpainting and Synthesis for the Design of 3D-printed Artificial Eyes</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Johann Reinhard et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36004">2612.36004</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32801.html">Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
@@ -151,47 +193,5 @@ _Updated 2026-12-22._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29128.html">Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
 <td>A. Bhardwaj et al.</td>
 <td><a href="http://arxiv.org/abs/2612.29128">2612.29128</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29433.html">Imaging spin-glass formation one flip at a time</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a></div></td>
-<td>David Atri Schuller et al.</td>
-<td><a href="http://arxiv.org/abs/2612.29433">2612.29433</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25676.html">Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Sergey Khrapak</td>
-<td><a href="http://arxiv.org/abs/2612.25676">2612.25676</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26022.html">Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold</a></div><div class="paper-tags"><a href="tag/flory-huggins-30d.html">flory-huggins</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Wenhui Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26022">2612.26022</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26407.html">A Fully Discrete Energy-Stable Finite Volume Scheme Based on the DRLM Framework for Incompressible Viscoelastic Flows</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Yingxia Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26407">2612.26407</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26482.html">Accelerating polymer self-consistent field theory iteration with a Fourier neural operator</a></div><div class="paper-tags"><a href="tag/block-copolymer-30d.html">block-copolymer</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Yongjin Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26482">2612.26482</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26649.html">Homogenization and phase separation with fixed wells -- The subcritical case</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Riccardo Cristoferi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26649">2612.26649</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27610.html">From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Rongchao Dong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27610">2612.27610</a></td>
 </tr>
 </tbody></table>

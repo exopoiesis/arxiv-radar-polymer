@@ -3112,6 +3112,32 @@
   ],
   "updated": "2026-12-16"
  },
+ "2612.26766": {
+  "abstract": "We present gncSolids4Foam, a zero-dependency, GPU-native finite volume computational solid mechanics (CSM) and partitioned incompressible fluid-structure interaction (FSI) suite in hand-written CUDA without runtime linkage to OpenFOAM, PETSc, AmgX, or libsolids4FoamModels.so. Spanning seven stages (S0-S6) and 10 isolated translation units (229 compiled --fmad=false kernels: 217 core SASS-ledger plus 12 S6 fluid-extension kernels), it preserves zero diffs across pre-existing streaming assembler (SASS) kernels, attains 0 unit-in-the-last-place (ULP) parity against unpatched solids4foam (OpenFOAM v2606) in serial and 2-/4-GPU runs, and kills 16/16 mandatory mutation gates. Verifications span Kirsch plateHole (crown error 0.480%), Timoshenko hotCylinder (L2 <= 0.182%), 14:1 carbon-fiber-reinforced polymer (CFRP) orthotropy (1.53e-12), 180-deg objectivity (1.15e-9), 47%-strain Neo-Hookean vessel (L2 <= 1.004%), Cook's Membrane (fine GCI 1.596%), Hill J2 plasticity (rp error 0.539%, yield 3.58e-16), Updated Lagrangian Mises plasticity (max|det(bEbar)-1| <= 3.55e-15), damped Uzawa Augmented Lagrangian Hertz contact (0.339% peak, 0.529% L2, 7,012x gap cut), and non-conformal arbitrary mesh interface (AMI) FSI (perpendicularFlap 7-digit 2-GPU parity; 5,500-step HronTurekFsi3 limit cycle at f = 5.373 Hz, uy = +1.79 +/- 29.18 mm, force balance <= 3.54e-13). Across 303 controlled 1M-32.77M-cell 3D benchmarks (54 CPU runs at host load < 2.0; 249 exclusive GPU runs at <= 100 MiB idle VRAM), 1x NVIDIA L40 in -fast algebraic multigrid (AMG) mode accelerates -ref (PCG+DIC) by 46.2x-94.1x (max rel. diff <= 4.64e-6; 84.7x on 1M cooksMembrane3D) and beats 100 AMD EPYC 9684X cores by 1.33x-3.00x (2.27-3.71 GiB VRAM, 98.4%-99.9% residency), scaling with setup caching to 2.49x (4M), 2.78x (16M), and 2.09x (104.3% eff, 2x->4x L40) on 32.77M-cell meshes.",
+  "authors": [
+   "Shang-Chih Lin",
+   "Ray-Bing Chen",
+   "Chih-Yung Wu"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.DC",
+   "cs.MS"
+  ],
+  "comment": "29 pages, 12 figures, 7 tables; Elsevier elsarticle preprint format",
+  "first_author": "Shang-Chih Lin",
+  "pdf_url": "http://arxiv.org/pdf/2612.26766",
+  "primary_category": "cs.CE",
+  "published": "2026-12-16",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-21"
+ },
  "2612.27610": {
   "abstract": "Methane ($\\mathrm{CH}_4$) uptake is a major component of the natural methane cycle, yet remains highly uncertain due to complex biogeochemical controls and heterogeneous data sources. Process-based models provide spatially complete but coarse-grained simulations, which can be biased by simplifying biogeochemical assumptions and spatially averaged inputs. In contrast, square-meter-scale chamber measurements directly observe methane uptake, but are sparse and irregularly distributed worldwide. Machine learning approaches have been adopted to connect these sources by pretraining on simulations and fine-tuning on observations. However, simulation biases and mismatches in spatial resolution, uptake magnitude, and temporal patterns limit the transfer of pretrained simulation-derived knowledge to observation-level prediction. To address these challenges, we propose BRIDGE-CH4, a novel neural process framework for joint simulation-observation training in global methane uptake prediction. BRIDGE-CH4 treats gridded simulations as a global context and chamber observations as sparse off-grid evidence, bridging them through a shared latent grid. Specifically, it initializes the grid from simulations, absorbs chamber observations into the grid through cross-attention, updates temporal states by a neural ODE, propagates chamber-informed information with scalable self-attention, and finally decodes methane uptake predictions on the grid with temperature-constrained latent embedding consistency. Experiments on temporal and spatial extrapolation show that BRIDGE-CH4 outperforms state-of-the-art baselines, reducing temporal RMSE by 10.5% and improving $R^2$ from 0.38 to 0.51.",
   "authors": [
@@ -3803,5 +3829,176 @@
    "Sustainability & Functional Applications"
   ],
   "updated": "2026-12-20"
+ },
+ "2612.34966": {
+  "abstract": "Accurately constructing phase diagrams for multi-component polymer systems is a critical yet computationally challenging task. The primary bottleneck arises from repeated, expensive evaluations of free energies through self-consistent field theory (SCFT), especially when complex ordered phases and multi-phase coexistence are involved. Herein, we present an active learning framework that accelerates phase equilibrium calculations by reducing the number of expensive SCFT evaluations required to locate coexistence compositions. The framework treats a canonical-ensemble SCFT calculation as a black-box thermodynamic oracle that returns both the free energy and effective chemical potentials. These labels are used to construct gradient-enhanced surrogate free-energy surfaces, on which phase-equilibrium solvers predict coexistence points and acquisition strategies select the next compositions to evaluate. This closed-loop learn--solve--query strategy provides a practical route for resolving complex polymer phase diagrams with substantially fewer oracle calls.",
+  "authors": [
+   "Jun-Yang Liu",
+   "Wei-Ling Huang",
+   "Xu-Chen Gan",
+   "Yi-Xin Liu"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "corresponding author: Yi-Xin Liu (lyx@fudan.edu.cn)",
+  "first_author": "Jun-Yang Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.34966",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-21",
+  "tags": [
+   "active-learning"
+  ],
+  "title": "Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning",
+  "topics": [
+   "Generative Design & Inverse Design"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35090": {
+  "abstract": "Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Relying on one representation may lose structural or semantic information captured by other formats and may limit generalization across molecular encodings. To address this, we incorporate multiple textual representations, including SMILES, SELFIES, molecular formula, IUPAC name, InChI, serialized polymer graph (SPG), and electrolyte formulations, in a unified vocabulary to harness the strengths of each format. We introduce STR-Bamba, a large encoder-decoder chemical foundation model based on the Bamba architecture, a hybrid of Transformer and Mamba-2 layers, designed to support multi-representational inputs. The model is pre-trained BERT-style on 588 million samples, a corpus of approximately 29 billion molecular tokens. It serves as a foundation for chemical language research, supporting molecular property prediction, classification, and translation between representations. Studies of the multimodal latent space indicate cross-representation alignment and show how different textual encodings of the same molecule converge toward a unified semantic representation. This shared space may give deeper insight into molecular structure, enhance generalization, and support a broad range of downstream applications. Code for training, fine-tuning, and inference is available at https://github.com/PUC-Behring-AI/materials/tree/main/models/str_bamba and model weights at https://huggingface.co/pbai/materials.str-bamba",
+  "authors": [
+   "Emilio Vital Brazil",
+   "Victor Y. Shirasuna",
+   "Eduardo Soares",
+   "Nathaniel Park",
+   "Dmitry Zubarev",
+   "Vidushi Sharma",
+   "Indra Priyadarsini",
+   "Renato Cerqueira"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "19 pages (10 main + 9 supplementary), 4 figures, 24 tables. Accepted at the AI for Accelerated Materials Design (AI4Mat) Workshop, NeurIPS 2025. Code: https://github.com/PUC-Behring-AI/materials/tree/main/models/str_bamba ; weights: https://huggingface.co/pbai/materials.str-bamba",
+  "first_author": "Emilio Vital Brazil",
+  "pdf_url": "http://arxiv.org/pdf/2612.35090",
+  "primary_category": "cs.AI",
+  "published": "2026-12-21",
+  "tags": [
+   "selfies"
+  ],
+  "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
+  "topics": [
+   "Representation & Foundation Models"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35275": {
+  "abstract": "Biological materials derive a wide range of functions from a few abundant elements, often by integrating water as a working fluid into hierarchical architectures. Engineered materials, by contrast, are usually designed through composition and treat water as a processing medium or an external operating environment. Here we combine scalable additive manufacturing and self-organized porosity to vascularize freeform silicon and silica monoliths through a hydraulically connected hierarchy spanning seven orders of magnitude. Laser-printed networks program centimetre-scale transport, while nanopores generate capillary suction and a large internal interface. This division of labour decouples liquid delivery from interfacial area, overcoming the trade-off imposed by a single pore size. Water traverses three centimetres of a vascularized monolith in nine minutes, versus twelve hours in benchmark nanoporous glass, and rewiring a printed, tree-shaped monolith changes its filling time sixfold. With mesoporous walls, water activates the internal interface about 80 times faster than in the benchmark, about seven times beyond the ideal capillary-bundle limit. Rapid delivery sustains pump-free cooling and drives reversible expansion: the monolith expands three times as far as the benchmark, in minutes rather than hours. Hierarchical vascularization integrates water as a working fluid into rigid inorganic matter. Using the two most abundant elements of Earth's crust and the most abundant liquid on the planet's surface, it establishes architecture, rather than composition, as the design principle for water-driven materials. Carrying heat, ions, protons and dissolved molecules, water could become for such materials what electrons are for electronics: the internal carrier through which architecture acquires function.",
+  "authors": [
+   "Manfred May",
+   "Philipp Timm",
+   "Maria Isabelle Maiwald",
+   "Serhan Acikgöz",
+   "Dirk Herzog",
+   "Jingxuan Zeng",
+   "Imke Greving",
+   "Sami Wirtensohn",
+   "Berit Zeller-Plumhoff",
+   "Andreas Moschallski",
+   "Arne Speerforck",
+   "Ingomar Kelbassa",
+   "Michael Fröba",
+   "Howard A. Stone",
+   "Manuel Brinker",
+   "Patrick Huber"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall",
+   "physics.app-ph",
+   "physics.bio-ph",
+   "physics.flu-dyn"
+  ],
+  "comment": "52 pages: main text with Methods (5 figures), Extended Data (10 figures), Supplementary Information (7 tables)",
+  "first_author": "Manfred May",
+  "pdf_url": "http://arxiv.org/pdf/2612.35275",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "additive-manufacturing",
+   "benchmarking"
+  ],
+  "title": "Architecting water into silicon and silica",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35278": {
+  "abstract": "Weak polyelectrolytes are macromolecules with weakly acidic or basic groups, whose ionization depends on the pH and the local electrostatic environment (charge regulation). Their pH-dependent ionization deviates from the ideal Henderson--Hasselbalch behavior of the corresponding small-molecule acids or bases in dilute solutions. These deviations are commonly attributed to two effects: (1) the Donnan effect, i.e., the pH difference between coexisting phases caused by a Donnan potential, and (2) the polyelectrolyte effect, which collectively denotes all electrostatic effects beyond the Donnan potential. Here, we derive a theory of charge regulation in weak polyelectrolyte solutions that resolves the polyelectrolyte effect into its physical origins. We treat electrostatic fluctuations with the Gibbs--Bogoliubov--Feynman variational principle, thereby extending the renormalized Gaussian fluctuation theory of Wang and co-workers to weak polyelectrolytes. For a bulk solution under dialysis, an Edwards--Singh variational treatment of chain conformation results in tractable self-consistent equations and a transparent expression for the effective p$K_{\\mathrm{a}}$ of each monomer. This expression shows that the polyelectrolyte effect consists of two competing contributions: screened intrachain repulsion, which suppresses ionization, and the interaction of ionized monomers with their ionic atmosphere, which enhances it. In addition to the Donnan potential, which suppresses ionization, the theory also identifies a Born solvation contribution, which arises when the permittivities of coexisting phases differ and can either suppress or enhance ionization. Because the framework developed here is inexpensive to evaluate and readily extended to intrinsically disordered proteins, it opens a route to studying charge regulation and pH-controlled phase separation in synthetic and biological macromolecules.",
+  "authors": [
+   "David Beyer"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "David Beyer",
+  "pdf_url": "http://arxiv.org/pdf/2612.35278",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-21",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35321": {
+  "abstract": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silica, that the loop graft fraction $λ_{\\mathrm{loop}}$, the ratio of loops to total grafts on each particle, drives toughness through the type of load-bearing entanglements rather than the total number. At equal grafted mass, toughness peaks at $λ_{\\mathrm{loop}} = 0.33$ in matrix-free gNP assemblies and falls at 0 and 1. This is because the share of inter-particle threading of non-concatenated loops and linear grafts in the network drives toughness. In composites, the matrix screens inter-particle threading with alternative load-bearing graft-matrix entanglements, and the blended corona still carries a larger share of these bridging entanglements and shows the highest relative viscosity relative to the matrix. This advantage grows with NP content, as interparticle threading and entanglements become prevalent, but weakens from sparse to dense grafting, where added entanglements form inside a particle's corona. These findings affirm graft topology as a route to engineering a mechanically effective interfacial entanglement network in polymer nanocomposites.",
+  "authors": [
+   "Sri Maddukuri",
+   "Pinar Akcora",
+   "Sinan Keten"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 4 figures, 1 table. Supplementary Information included as an appendix. Manuscript under review at ACS Macro Letters",
+  "first_author": "Sri Maddukuri",
+  "pdf_url": "http://arxiv.org/pdf/2612.35321",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-21",
+  "tags": [
+   "coarse-grained",
+   "composites",
+   "mechanical-properties",
+   "molecular-dynamics",
+   "nanocomposites"
+  ],
+  "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.36004": {
+  "abstract": "Millions of people worldwide have lost an eye and need a prosthesis to participate in society. While the manufacturing of these prostheses is traditionally a manual process, automated digital production processes using additive manufacturing have recently emerged. These processes require image data for the design of the prosthesis, in particular to create a perceptually matching iris. These data can be incomplete, particularly due to occlusion of the eye, and may lack information about the iris topography or structure. We present an approach to generate the missing iris color information using convolutional neural networks based on Partial Convolution. Optimizations to the network architecture and loss function reduce the number of parameters from over 25 million to 612 thousand while improving the output quality, as measured by the Learned Perceptual Image Patch Similarity (LPIPS) and Fréchet inception distance (FID). We also show that a similar network architecture with just 470 thousand parameters can be used to plausibly synthesize the iris topography from the color texture, despite a data set of just 429 samples that exhibits intrinsic alignment errors. Our findings enable the creation of digital artificial eyes from partial data, making the process more robust and more comfortable for patients. They also allow ocularists to capture eyes with simpler imaging devices, making the overall process more accessible.",
+  "authors": [
+   "Johann Reinhard",
+   "Arjan Kuijper"
+  ],
+  "categories": [
+   "cs.GR"
+  ],
+  "comment": null,
+  "first_author": "Johann Reinhard",
+  "pdf_url": "http://arxiv.org/pdf/2612.36004",
+  "primary_category": "cs.GR",
+  "published": "2026-12-21",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Iris Texture Inpainting and Synthesis for the Design of 3D-printed Artificial Eyes",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-21"
  }
 }

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-90d.html">coarse-grained</a> · <a href="composites-90d.html">composites</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="nanocomposites-90d.html">nanocomposites</a></div></td>
+<td>Sri Maddukuri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33627.html">A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements</a></div><div class="paper-tags"><a href="hydrogels-90d.html">hydrogels</a> · <a href="rheology-90d.html">rheology</a></div></td>
 <td>Matteo Milani et al.</td>
@@ -776,11 +782,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30520.html">Shear stress during self-assembly encodes stiffness of network-based materials</a></div></td>
 <td>Lens M. Dedroog et al.</td>
 <td><a href="http://arxiv.org/abs/2609.30520">2609.30520</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28734.html">Iterative Learning Control of the Cooling Rate in a Dual-Laser Powder Bed Fusion Process</a></div><div class="paper-tags"><a href="additive-manufacturing-90d.html">additive-manufacturing</a> · <a href="polymer-morphology-90d.html">polymer-morphology</a></div></td>
-<td>Lauren Bogo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28734">2609.28734</a></td>
 </tr>
 </tbody></table>

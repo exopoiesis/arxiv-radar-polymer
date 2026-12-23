@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>hydrogels — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <a href="hydrogels-360d.html">360d</a> <a href="hydrogels-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,17 +26,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32438.html">Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting</a></div><div class="paper-tags"><a href="bayesian-optimization-7d.html">bayesian-optimization</a> · <a href="benchmarking-7d.html">benchmarking</a> · <a href="extrusion-7d.html">extrusion</a></div></td>
 <td>Ahmed Shoyeb Raihan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.32438">2612.32438</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24137.html">Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions</a></div><div class="paper-tags"><a href="inverse-design-7d.html">inverse-design</a> · <a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
-<td>Hagen Holthusen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24137">2612.24137</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25386.html">Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning</a></div></td>
-<td>Ozkan Cigdem et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25386">2612.25386</a></td>
 </tr>
 </tbody></table>

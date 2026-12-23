@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>multiscale-modeling — 360d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="multiscale-modeling-7d.html">7d</a> <a href="multiscale-modeling-30d.html">30d</a> <a href="multiscale-modeling-90d.html">90d</a> <strong>360d</strong> <a href="multiscale-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,17 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.07579.html">Homogenization with Guaranteed Bounds via Primal-Dual Physically Informed Neural Networks</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
 <td>Liya Gaynutdinova et al.</td>
 <td><a href="http://arxiv.org/abs/2509.07579">2509.07579</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22670.html">A survey of interlayer interaction models for graphene and other 2D materials</a></div></td>
-<td>Gourav Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22670">2512.22670</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23754.html">Process Bigraphs and the Architecture of Compositional Systems Biology</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
-<td>Eran Agmon et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23754">2512.23754</a></td>
 </tr>
 </tbody></table>

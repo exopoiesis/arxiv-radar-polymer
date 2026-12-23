@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="composites-360d.html">composites</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="nanocomposites-360d.html">nanocomposites</a></div></td>
+<td>Sri Maddukuri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33627.html">A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements</a></div><div class="paper-tags"><a href="hydrogels-360d.html">hydrogels</a> · <a href="rheology-360d.html">rheology</a></div></td>
 <td>Matteo Milani et al.</td>
@@ -2972,11 +2978,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22921.html">Diffusion wave phenomena and optimal time decay for incompressible viscoelastic flows</a></div></td>
 <td>Shenghan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22921">2512.22921</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22537.html">A front-tracking study of retinal detachment treatment by magnetic drop targeting</a></div><div class="paper-tags"><a href="rheology-360d.html">rheology</a></div></td>
-<td>Mohammad Amin Amini et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22537">2512.22537</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35278.html">Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes</a></div></td>
+<td>David Beyer</td>
+<td><a href="http://arxiv.org/abs/2612.35278">2612.35278</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33350.html">Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
 <td>Pengyi Chen et al.</td>
@@ -44,11 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26649.html">Homogenization and phase separation with fixed wells -- The subcritical case</a></div></td>
 <td>Riccardo Cristoferi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.26649">2612.26649</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Appala Naidu Rayavarapu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24359">2612.24359</a></td>
 </tr>
 </tbody></table>

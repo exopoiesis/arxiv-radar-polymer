@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="nanocomposites-360d.html">nanocomposites</a></div></td>
+<td>Sri Maddukuri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28110.html">Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution</a></div></td>
 <td>Amit Varakhedkar et al.</td>
@@ -1154,11 +1160,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12569.html">Data-driven particle dynamics: Structure-preserving coarse-graining for emergent behavior in non-equilibrium systems</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
 <td>Quercus Hernandez et al.</td>
 <td><a href="http://arxiv.org/abs/2508.12569">2508.12569</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22717.html">A rational length scale for large-eddy simulation of turbulence on anisotropic grids</a></div></td>
-<td>F. Xavier Trias et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22717">2512.22717</a></td>
 </tr>
 </tbody></table>
