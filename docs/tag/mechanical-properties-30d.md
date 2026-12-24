@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mechanical-properties — 30d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">60 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <strong>30d</strong> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,70 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38652.html">An adaptive entropy-weighted sequential quadratic Hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography</a></div></td>
+<td>Madhu Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38652">2612.38652</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38921.html">Fluid-Structure interaction for a fully deformable Viscoelastic Shell: Well-posedness in critical Besov spaces</a></div></td>
+<td>Dominic Breit et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38921">2612.38921</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36138.html">Modified-Exponential &quot;Optimal Waveforms&quot; (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem</a></div></td>
+<td>Zhaofeng Peng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36138">2612.36138</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36865.html">Role of Boundary Conditions in Optimal Transport with Memory</a></div></td>
+<td>Luis Frieder Reinalter et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36865">2612.36865</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="rheology-30d.html">rheology</a></div></td>
+<td>Robert A. Campbell et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37257">2612.37257</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37721.html">Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy</a></div><div class="paper-tags"><a href="hydrogels-30d.html">hydrogels</a></div></td>
+<td>Alejandro O. Chara et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37721">2612.37721</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34615.html">A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a></div></td>
+<td>Gehao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34615">2612.34615</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34813.html">Efficient approximation of fractional integrals via Chebyshev approximation of the kernel with exponential sums</a></div></td>
+<td>Kai Diethelm et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34813">2612.34813</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-30d.html">coarse-grained</a> · <a href="composites-30d.html">composites</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="nanocomposites-30d.html">nanocomposites</a></div></td>
 <td>Sri Maddukuri et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35920.html">Algebraic flux correction and jump stabilization on the nonconforming Rannacher-Turek element: a conforming reconstruction for a bounded field and for the smoothness sensor</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a></div></td>
+<td>Abderrahim Ouazzi</td>
+<td><a href="http://arxiv.org/abs/2612.35920">2612.35920</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33238.html">Hierarchical crustal relaxation and seismic hazard after large earthquakes</a></div></td>
+<td>Davide Zaccagnino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33238">2612.33238</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>
@@ -32,6 +92,24 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32048.html">A local principal-frame conformation formulation for preserving large-scale features in cellular-driven elastic turbulence</a></div></td>
 <td>Wenhua Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.32048">2612.32048</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32155.html">Global existence of spherically symmetric classical solutions to the 3D compressible viscoelastic equations with large initial data in an exterior domain</a></div></td>
+<td>Yifeng Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32155">2612.32155</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32167.html">Asymptotic stability of stationary solutions for 3D compressible viscoelastic flows under spherically symmetric perturbations</a></div></td>
+<td>Yifeng Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32167">2612.32167</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32588.html">Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization</a></div></td>
+<td>Bibekananda Datta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32588">2612.32588</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-18</td>
@@ -122,6 +200,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20922.html">Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels</a></div><div class="paper-tags"><a href="rheology-30d.html">rheology</a></div></td>
 <td>Kunal Kumar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20922">2612.20922</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31263.html">Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a> · <a href="inverse-design-30d.html">inverse-design</a></div></td>
+<td>Pengyuan Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31263">2612.31263</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>

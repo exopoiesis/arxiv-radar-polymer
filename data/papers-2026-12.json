@@ -3503,6 +3503,32 @@
   ],
   "updated": "2026-12-17"
  },
+ "2612.29744": {
+  "abstract": "We develop a semiclassical phase-space framework for computing quantum corrections to coarse-grained spectral quantities and stationary-ensemble observables in quantum systems. Using the Wigner-Weyl formalism, we derive systematic expansions in powers of $\\hbar^2$ of the Wigner functions for density operators of the form $\\hat{\\varrho} \\propto w(\\hat{H})$ and the corresponding expectation values of observables. In one dimension, we show how this formalism allows us to connect quantum eigenstates to classical microcanonical ensembles and go beyond the Bohr-Sommerfeld quantization. In two dimensions additional non-perturbative corrections in $\\hbar$ appear through periodic-orbit oscillations, which limits the applicability of the $\\hbar$-expansion to stationary ensembles involving many eigenstates. These non-perturbative corrections become suppressed again in higher-dimensional or many-particle systems. Finally, we apply the method to many-particle anharmonic chains, including the $β$-Fermi-Pasta-Ulam-Tsingou and the Bose-Hubbard models, obtaining nontrivial $\\mathcal{O}(\\hbar^2)$ corrections to mode energies, configurational distributions, and equal-time correlations. Our results show that the Wigner-Weyl formalism provides an efficient route to computing quantum corrections to equilibrium properties in models where traditional analytical or numerical approaches do not work well.",
+  "authors": [
+   "Zhengli Wu",
+   "Tan X. Nguyen",
+   "Pieter W. Claeys",
+   "Anatoli Polkovnikov"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Zhengli Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.29744",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-17",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Semiclassical $\\hbar$-Expansion of Stationary States in the Wigner-Weyl Formalism",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-17"
+ },
  "2612.30346": {
   "abstract": "Tortuosity is a key descriptor of transport in porous media, but its extension to mechanical and coupled hydro-thermo-mechanical properties remains insufficiently explored. This study introduces and evaluates physics-based tortuosity indices for transport, elastic, and thermo-mechanical properties of synthetic porous geomaterials. A database of two-phase microstructures is generated using several morphological algorithms and analysed within a digital rock physics framework. Geometrical tortuosities of the pore and solid phases are computed using a fast marching method, whereas effective permeability, thermal conductivity, elastic stiffness, and thermo-mechanical coupling coefficients are obtained from a greyscale FFT-based homogenization scheme. The results show that pore and solid geometrical tortuosities are mutually constrained by the connectivity of the two phases. Within individual microstructure groups, geometrical tortuosity correlates with physical tortuosity, demonstrating that effective transport and mechanical properties are governed by the organization of the active phase. A strong linear correlation is found between thermal and stiffness-based physical tortuosities, indicating that thermal conductivity may serve as a proxy for mechanical stiffness in microstructurally similar porous rocks. This correlation weakens for highly tortuous solid networks, where local mechanical and thermal fields become increasingly misaligned. The proposed framework therefore provides both a microstructural interpretation of thermo-mechanical property correlations and a basis for assessing their range of validity in porous media characterization.",
   "authors": [
@@ -3528,6 +3554,32 @@
   "title": "Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits",
   "topics": [
    "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30348": {
+  "abstract": "Eigen's error threshold limits information replication when the copying error rate is too high. Here we show that sequence information can also be lost when the error rate becomes too low, owing to product inhibition. Explicit polymerization kinetics can reopen this error-rate window through innate proofreading, allowing sequence information to be maintained for longer templates. Our results suggest that weak molecular recognition, despite its associated high copying error rates, may have been advantageous for early template replicators.",
+  "authors": [
+   "Yoshiya J. Matsubara",
+   "Nobuto Takeuchi",
+   "Kunihiko Kaneko"
+  ],
+  "categories": [
+   "physics.bio-ph",
+   "cond-mat.stat-mech",
+   "q-bio.PE"
+  ],
+  "comment": "16 pages, 8 figures",
+  "first_author": "Yoshiya J. Matsubara",
+  "pdf_url": "http://arxiv.org/pdf/2612.30348",
+  "primary_category": "physics.bio-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "polymerization"
+  ],
+  "title": "Error Catastrophe with Increasing Copying Fidelity",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-18"
  },
@@ -3582,6 +3634,29 @@
   ],
   "updated": "2026-12-18"
  },
+ "2612.30485": {
+  "abstract": "We study the noisy voter model with a time-dependent imitation probability $q(t)$, which controls the competition between social copying and spontaneous opinion changes. We show that when $q(t)$ varies in time, even in the fully connected case, the system exhibits a rich set of transient probability-distribution shapes. In quenches across $q_c$, the distribution necessarily passes through characteristic multimodal morphologies, which we classify by the number and structure of their extrema. Under periodic driving, the dynamics converges to a periodic state whose sequence of transient shapes depends on the driving parameters. We also investigate memory effects using a three-step Kovacs protocol. On a complete graph, matching the variance to its stationary value prevents any subsequent evolution of this observable, whereas matching the fourth central moment produces a pronounced Kovacs hump. Monte Carlo simulations on Erdös--Rényi and scale-free networks reveal a similar fourth-moment response, together with a weaker memory effect in the variance. This reveals hidden memory in an otherwise simple Markovian model. Our results provide a unified description of dynamical phenomena in time-dependent noisy voter dynamics.",
+  "authors": [
+   "Miguel Aguilar-Janita",
+   "Nagi Khalil"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "34 pages, 9 figures",
+  "first_author": "Miguel Aguilar-Janita",
+  "pdf_url": "http://arxiv.org/pdf/2612.30485",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-18",
+  "tags": [
+   "monte-carlo"
+  ],
+  "title": "Transient phases and memory effects in the noisy voter model with time-dependent rates",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-18"
+ },
  "2612.30562": {
   "abstract": "This work demonstrates broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces through the topology-optimized spatial distribution of commercially available high-loss and low-loss thermoplastics. Through a progressive design approach, we demonstrate how additional spatial degrees of freedom enable control over the spectral positions and the radiative and dissipative decay rates of multiple resonant modes, overcoming the limitations of conventional Huygens absorbers. Eigenmode analysis and temporal coupled-mode theory provide physical insight into the mechanisms underlying the enhanced absorption bandwidth. The optimized structures outperform homogeneous slabs of equivalent thickness despite containing less lossy material, while retaining the possibility of out-of-band transmission. The proposed designs are directly fabricated through multi-material fused filament fabrication and experimentally validated, achieving absorption levels around 90\\% or higher over the investigated frequency range from 8.5 to 11.5 GHz. These results establish a design framework for frequency-selective microwave absorbers compatible with scalable additive manufacturing.",
   "authors": [
@@ -3609,6 +3684,110 @@
   ],
   "updated": "2026-12-18"
  },
+ "2612.30862": {
+  "abstract": "We study how spatial coarse graining affects the dynamics and thermodynamics of an overdamped Brownian particle. For a tilted multi-well potential, we show that coarse graining by direct counting of transitions accurately reproduces the dynamics of the well probabilities. When the barriers are low or the observation interval is short, however, it yields incorrect results for thermodynamic properties. We trace this failure to rapid \\emph{recrossings} of the boundaries between states, whose number grows without bound as the observation interval is reduced. They add nearly equal numbers of forward and backward transitions and thereby hide the irreversibility of the process. We introduce a Poisson filter that records a boundary crossing only after the particle has stayed within a new state for a random filter time, thus removing most recrossing events. Unlike direct counting, the Poisson filter is robust to the choice of the observation interval. We calibrate the mean filter time so that the coarse-grained heat matches the continuous heat at long times. We go on to show that the optimal filter time is set by two time scales of the system: the relaxation time within a well and the mean escape time, combined through an exponent that depends on the potential tilt and the system size, but only weakly on the barrier height. Without further adjustment, the calibrated filter then reproduces the well probabilities and, qualitatively, the change of sign of the medium entropy, which direct counting misses.",
+  "authors": [
+   "Diego Rengifo",
+   "Jan Meibohm",
+   "Sabine H. L. Klapp"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Diego Rengifo",
+  "pdf_url": "http://arxiv.org/pdf/2612.30862",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-18",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "How coarse graining hides irreversibility, and how to recover it",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31014": {
+  "abstract": "Hyperuniform materials represent an exotic state of matter that can combine short-range disorder with a hidden long-range order, suppressing density fluctuations as in perfect crystals. While this duality yields exceptional physical properties, it poses a significant challenge for convolutional neural networks (CNNs). This work demonstrates that the reliance of CNNs on local receptive fields creates an inductive bias that renders them ill-equipped to detect global correlations that do not manifest as local structural changes. By tasking a vanilla CNN to distinguish truly- from nearly-hyperuniform particle dispersions, it is shown that accuracy degrades to chance level as local differences vanish. This collapse reveals a critical blind spot of spatial convolution: instead of guessing, the network bases its decisions on features unrelated to hyperuniformity, a form of shortcut learning. To overcome this limitation, a lightweight Fourier-based network is implemented that explicitly captures long-range behavior and consequently maintains near-ceiling accuracy even when structural differences are reduced to single-pixel variations. These findings highlight the necessity of prioritizing spectral representation over model complexity for the reliable classification of materials with hidden global order. They provide a direct link between learned AI weights and physical laws, and they offer a benchmark for explainable AI (XAI) in microstructured materials and beyond.",
+  "authors": [
+   "Patrick Falk",
+   "Christoph Räth",
+   "Markus Lange",
+   "Arne Raulf",
+   "Michael Andreas Klatt"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "27 pages, 8 figures",
+  "first_author": "Patrick Falk",
+  "pdf_url": "http://arxiv.org/pdf/2612.31014",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31210": {
+  "abstract": "Weakly interacting particles in the overdamped limit can form clusters of particles even when the interaction potential is everywhere repulsive. In two dimensions, it is well known that these clusters have a hexagonal symmetry. Here, we examine the structure formed by clusters in three dimensions. Our results are based on simulations using a regularized Dean-Kawasaki equation with a soft-core GEM-3 potential. We show that in three dimensions well below the critical diffusion coefficient, the clusters form an amorphous glassy structure. We then investigate the behavior of the system near the critical diffusion coefficient. Our simulations show hysteresis associated with a subcritical bifurcation as was seen in two dimensions. We observe a variety of structures, ranging from disordered configurations to polycrystals and single crystals. We use several structural order parameters from soft matter physics, computational condensed matter physics and atomistic materials science to categorize the different structures. We also show that noise induces nucleation above the deterministic stability limit. Finally, we develop a coarse-grained model for the evolution of cluster positions and masses that reproduces the full Dean-Kawasaki dynamics in most of the cases studied.",
+  "authors": [
+   "Ana Djurdjevac",
+   "John Bell"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "math.PR"
+  ],
+  "comment": "32 pages, 14 figures",
+  "first_author": "Ana Djurdjevac",
+  "pdf_url": "http://arxiv.org/pdf/2612.31210",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-09",
+  "tags": [
+   "coarse-grained",
+   "soft-matter"
+  ],
+  "title": "Pattern formation for weakly interacting particles in three dimensions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.31263": {
+  "abstract": "Broadband low-frequency acoustic absorption is a fundamental challenge in underwater acoustic coating design due to the long wavelengths involved. While prior work has optimized the geometry of resonant inclusions, joint optimization of matrix viscoelastic behavior and inclusion geometry remains largely unexplored. We propose an inverse design framework that couples fractional Zener constitutive parameters with void geometry in polyurethane matrix composites. A finite element model, accelerated by a deep neural network surrogate was combined with a genetic algorithm to identify a hypothetical viscoelastic property target together with its optimal geometric parameters for maximizing absorption from 100 Hz to 10 kHz. SHapley Additive exPlanations interpretability analysis showed fractional Zener parameters exert greater influence on performance than geometry, underscoring the primacy of viscoelastic tailoring. The optimized design achieved near-unity broadband absorption, with low-frequency absorption governed by backing-induced Fabry-Perot resonance and higher frequencies dominated by inclusion-driven scattering and local resonance.",
+  "authors": [
+   "Pengyuan Ding",
+   "Hansani Weeratunge",
+   "Elnaz Hajizadeh"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Pengyuan Ding",
+  "pdf_url": "http://arxiv.org/pdf/2612.31263",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-12",
+  "tags": [
+   "composites",
+   "inverse-design",
+   "mechanical-properties"
+  ],
+  "title": "Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-12"
+ },
  "2612.31304": {
   "abstract": "By applying Matsubara dynamics to the short-time limit of a quantum flux autocorrelation function, we derive a new `Matsubara quantum instanton' (MQI) approximation to the thermal reaction rate which rigorously includes anharmonicity into instanton theory and reduces to conventional semiclassical instanton theory in the steepest-descent limit. A key step in the derivation is the analytic continuation of the Matsubara phase, which justifies the heuristic `Im $F$' derivation of instanton theory by showing that the rate is dominated by a phase space `tube' of imaginary flux circulating around the instanton, projected from the anharmonic fluctuations that surround it. The MQI rate recovers the ring-polymer transition-state theory (RP-TST) rate at the instanton crossover temperature, and corrects RP-TST at lower temperatures by multiplying it by a simple prefactor. Thus MQI combines the advantages of both RP-TST and standard instanton theory by correctly describing the deep-tunnelling regime as well as including anharmonicity. Numerical tests on symmetric and asymmetric Eckart barriers, as well as for the full-dimensional H + H$_2$ and H + CH$_4$ reactions, show that MQI yields good agreement with exact quantum and benchmark MCTDH results and does not suffer from the problems of the original quantum instanton method for asymmetric barriers.",
   "authors": [
@@ -3630,6 +3809,30 @@
   "title": "Matsubara Quantum Instanton Theory",
   "topics": [
    "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31762": {
+  "abstract": "Controlling microgel network topology during synthesis remains challenging. Existing coarse-grained models either impose predefined network connectivity or depend on the initial configuration. We introduce a selective end-terminal cross-linking protocol to synthesise microgels within spherical confinement using flexible bead--spring chains with two distinct reactive ends of functionality $f=4$. This selective bonding prevents primary loops while preserving disordered network connectivity. Gelation exhibits three reproducible kinetic regimes: lag, growth and saturation. The gelation time follows scaling relations with chain length, polymer density and solvent concentration. Chain dynamics exhibit ballistic, subdiffusive and confinement-saturated regimes. The resulting microgels are spherical, with scattering profiles consistent with the fuzzy-sphere model. A solid-sphere reference recovers the Porod law, $S(q)\\sim q^{-4}$. The protocol provides direct access to network topology, enabling systematic investigations of how microscopic connectivity governs macroscopic material properties.",
+  "authors": [
+   "Subhadip Biswas",
+   "Buddhapriya Chakrabarti"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "12 pages, 19 figures (Special Topic: Festschrift in honor of M. Muthukumar: Theoretical and experimental contributions in Polymer Physics)",
+  "first_author": "Subhadip Biswas",
+  "pdf_url": "http://arxiv.org/pdf/2612.31762",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-18",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "\\textit{In silico} synthesis of microgels in spherical confinement: gelation kinetics and structure",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-18"
  },
@@ -3656,7 +3859,56 @@
   ],
   "title": "A local principal-frame conformation formulation for preserving large-scale features in cellular-driven elastic turbulence",
   "topics": [
-   "Informatics & Data Infrastructure"
+   "Informatics & Data Infrastructure",
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32155": {
+  "abstract": "In this paper, we study the 3D compressible viscoelastic equations in an exterior domain. For large, spherically symmetric initial data satisfying certain structural condition, with the initial density bounded above and away from zero, we prove the global existence and uniqueness of a spherically symmetric classical solution. We derive the spherically symmetric formulation of the system and reveal the intrinsic structural identities underlying the radial and tangential deformations. Exploiting these structures, we prove that both the density and the deformation components remain strictly positive and bounded on any finite time interval.",
+  "authors": [
+   "Yifeng Huang",
+   "Qingqing Liu",
+   "Changjiang Zhu"
+  ],
+  "categories": [
+   "math.AP"
+  ],
+  "comment": null,
+  "first_author": "Yifeng Huang",
+  "pdf_url": "http://arxiv.org/pdf/2612.32155",
+  "primary_category": "math.AP",
+  "published": "2026-12-19",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Global existence of spherically symmetric classical solutions to the 3D compressible viscoelastic equations with large initial data in an exterior domain",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32167": {
+  "abstract": "We consider 3D compressible viscoelastic flows in the exterior of a ball and   study the stability of stationary solutions under spherically symmetric perturbations. The pressure $P$   is given by the ideal polytropic gas law $P(ρ)=aρ^γ$, with $γ>1$. Under   structural constraints relating the density and the deformation, we construct a unique positive   spherically symmetric stationary solution for the prescribed far-field state and any given tangential   deformation $G>0$ at the boundary, and establish spatial decay estimates for this stationary   solution. For every $a>0$, we prove that solutions exist globally under small initial perturbations   and converge to the stationary solution as time tends to infinity. The proof imposes no smallness   condition on $|G-1|$ and thus allows stationary solutions of arbitrarily large amplitude.",
+  "authors": [
+   "Yifeng Huang",
+   "Qingqing Liu",
+   "Changjiang Zhu"
+  ],
+  "categories": [
+   "math.AP"
+  ],
+  "comment": null,
+  "first_author": "Yifeng Huang",
+  "pdf_url": "http://arxiv.org/pdf/2612.32167",
+  "primary_category": "math.AP",
+  "published": "2026-12-19",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Asymptotic stability of stationary solutions for 3D compressible viscoelastic flows under spherically symmetric perturbations",
+  "topics": [
+   "Property Prediction & QSPR"
   ],
   "updated": "2026-12-19"
  },
@@ -3683,6 +3935,31 @@
   "title": "Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers",
   "topics": [
    "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32244": {
+  "abstract": "In multi-agent autonomous research, multiple agents interact through a shared record of verified results, yet their collective behavior has received little theoretical study. We adopt a statistical physics approach to modeling collective AutoResearch as a many-body stochastic growth process on a knowledge hypergraph and deriving its coarse-grained dynamics. Our coarse-graining procedure first models individual reasoning trajectories through a phase-type distribution of action duration and outcome, then identifies collective variables on the hypergraph and derives their coupled dynamical equations. When internal phase occupancies relax fast, these equations reduce to a master equation on the shared record, corresponding physically to a growing catalytic reaction network. From this theory, we derive scaling laws relating knowledge growth and completion time to single-agent behavior in a group of $N$ agents. We establish conditions for linear speedup, predict the group size at which competition emerges, and show that a short-time success probability proportional to $t^n$ yields a growth rate scaling as $N^{1/n}$ in the crowding limit. When agents continually pose new questions, we identify the threshold below which the question pool remains bounded. We conduct experiments with up to 256 language-model agents and validate the predictions of our theory for collective behavior, with parameters calibrated solely on single-agent data.",
+  "authors": [
+   "Hanchun Wang"
+  ],
+  "categories": [
+   "physics.soc-ph",
+   "cond-mat.stat-mech",
+   "cs.LG",
+   "cs.MA"
+  ],
+  "comment": null,
+  "first_author": "Hanchun Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.32244",
+  "primary_category": "physics.soc-ph",
+  "published": "2026-12-19",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-19"
  },
@@ -3716,6 +3993,31 @@
   ],
   "updated": "2026-12-19"
  },
+ "2612.32588": {
+  "abstract": "Uniaxial compression of elastomers between frictional surfaces is known to alter the stress state, amplify the axial stress response, and introduce additional dissipation. These effects can easily lead to erroneous identification of hyperelastic and viscoelastic parameters if homogeneous deformation is assumed. In this work, we formulate a reduced-order finite deformation boundary value problem for the inhomogeneous deformation of an axisymmetric elastomeric cylinder using a Ritz-type variational method, and we solve it with a global stick-slip-based numerical procedure. We investigate the stress amplification and dissipation characteristics of a Neo-Hookean cylinder under 50\\% compressive strain using the proposed model and finite element analyses. By quantifying the error between the two approaches, we determine a practical regime of validity for the reduced-order model, expressed as the maximum compressive strain as a function of cylinder aspect ratio and friction coefficient. Finally, we demonstrate the application of the proposed model to inverse identification of hyperelastic and nonlinear viscoelastic parameters from stress relaxation experiments on nitrile butadiene rubber.",
+  "authors": [
+   "Bibekananda Datta",
+   "Sushan Nakarmi",
+   "Jeffery A. Leiding",
+   "Nitin P. Daphalapurkar"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "34 pages, 13 main text figures, and 3 appendix figures",
+  "first_author": "Bibekananda Datta",
+  "pdf_url": "http://arxiv.org/pdf/2612.32588",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-19",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-19"
+ },
  "2612.32801": {
   "abstract": "Design for manufacturability requires manufacturing constraints early in design, but most generative design methods control a shape through a single global latent vector, which couples all regions. This study presents a spatially-localized implicit manifold for manufacturable shape optimization. Latent vectors on a spatial grid are interpolated so that each region of the decoded signed distance field has its own design variables; the grid adds design freedom to a pretrained decoder without retraining, and the optimization changes the regions that require it. Manufacturing rules, which are detected by non-differentiable geometric checks, are converted into interchangeable, differentiable penalty modules that act on the field directly or, through the implicit function theorem, on the extracted mesh, so that manufacturability and structural performance are optimized together by gradient descent. The shape model is learned from jet-engine brackets generated without regard to manufacturing, few of which are machinable as they are. Explicit manufacturing guidance nevertheless steers this prior toward designs that are manufacturable by three-axis machining and keep their assembly interfaces, a form of semantic extrapolation beyond the training data; on 150 brackets, the latent grid raised the fraction of such designs from 50.0% to 62.7%. Because the modules are independent of the shape prior, replacing them extends the framework to additive manufacturing, where the latent grid likewise increased the fraction of feasible designs with a largely reduced geometric support measure. Finite element analysis and a tool-path simulation verified the designs, and a slicer confirmed the reduction of the support volume.",
   "authors": [
@@ -3737,6 +4039,30 @@
   "title": "Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization",
   "topics": [
    "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33238": {
+  "abstract": "After an earthquake, faults and surrounding crustal volumes continue to redistribute stress. Whether this postseismic process is governed by a dominant relaxation timescale or by the progressive activation of interacting structures over a broad range of scales remains debated. To address this question, we analyze postseismic displacement time series from Global Navigation Satellite System (GNSS) stations associated with major earthquakes worldwide, spanning up to three decades, and test exponential, stretched-exponential, and power-law displacements. Models with broad relaxation spectra clearly outperform the exponential model in most cases, including at long times. The power-law and stretched-exponential models often remain difficult to distinguish, although the latter is better theoretically motivated and slightly outperforms the former in longer, higher-quality records. More importantly, we detect a progressive migration of crustal relaxation away from the main fault towards nearby volumes, which suggests hierarchical activation of fault systems. We also derive an empirical scaling law for postseismic displacement as a function of time after the mainshock, its magnitude, and epicentral distance. During the first year, horizontal motion increases approximately sixfold per unit magnitude and decreases nearly inversely with distance. Because postseismic deformation persists well beyond the timescales predicted by exponential models, stress redistribution may continue long after the viscoelastic fault stabilization. Neglecting this long-standing relaxation can bias estimates of tectonic loading for several decades and lead to an underestimation of seismic hazard.",
+  "authors": [
+   "Davide Zaccagnino",
+   "Michele Matteo Cosimo Carafa",
+   "Carlo Doglioni"
+  ],
+  "categories": [
+   "physics.geo-ph"
+  ],
+  "comment": "44 pages, 33 figures",
+  "first_author": "Davide Zaccagnino",
+  "pdf_url": "http://arxiv.org/pdf/2612.33238",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-20",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Hierarchical crustal relaxation and seismic hazard after large earthquakes",
+  "topics": [
+   "Property Prediction & QSPR"
   ],
   "updated": "2026-12-20"
  },
@@ -3769,7 +4095,29 @@
   ],
   "title": "Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State",
   "topics": [
-   "Microstructure, Morphology & Characterization"
+   "Microstructure, Morphology & Characterization",
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33379": {
+  "abstract": "Motivated by its likely role in elasto-inertial turbulence, we consider the large-Weissenberg-number ($W$) asymptotics of the Tollmien--Schlichting (TS) instability in channel flow for an Oldroyd-B fluid. The neutral curve is well known to dip slightly from the classical Newtonian threshold Reynolds number of $Re_c=5772.22$ before increasing above that when $W\\lesssim 10$. Here we show that the threshold $Re_c(W;β)$ continues to increase such that $Re_c\\sim 292.44(1-β)W$ with the neutral eigenfunction having phase speed $c \\rightarrow 0.1654\\, U_\\mathrm{max}$ and streamwise wavenumber $k \\sim 2.3451/\\big(h\\sqrt{\\log W}\\big)$ as $W \\rightarrow \\infty$ with the solvent-to-total-viscosity ratio, $β$, held fixed, $h$ being the channel half-height and $U_\\mathrm{max}$ the centreline (maximum) laminar speed. The unexpectedly delicate wavenumber scaling can only be convincingly identified by pushing numerical calculations up to $W=O(10^{45})$ before attempting the matched asymptotic expansions required. Interestingly, the classical critical layer at $U=c$ that organises the TS eigenfunction for $W=0$ first coexists with, but then is replaced by, a pair of elasto-inertial critical layers (EICLs) arranged either side of the classical critical layer as $W$ increases. These EICLs are where the disturbance travels with elastic waves along the base streamlines tensioned by the polymer stress. At leading order and away from critical layers, inertia balances the polymer stress in the TS instability, whereas in the centre mode instability solvent viscosity also enters this balance.",
+  "authors": [
+   "Li Guanhan",
+   "Rich R. Kerswell"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Li Guanhan",
+  "pdf_url": "http://arxiv.org/pdf/2612.33379",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-20",
+  "tags": [],
+  "title": "Asymptotics of the Tollmien-Schlichting instability in viscoelastic channel flow",
+  "topics": [
+   "Property Prediction & QSPR"
   ],
   "updated": "2026-12-20"
  },
@@ -3793,6 +4141,29 @@
   "title": "Semi-analytical model for the CII and HD far-IR emission from the galaxies",
   "topics": [
    "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33452": {
+  "abstract": "Predicting the probability distribution of contact forces in quasi-static granular packings from first principles is a fundamental theoretical challenge in soft matter. In this work, we extract the Kramers-Moyal drift and diffusion coefficients directly from discrete element method (DEM) simulations of a frictionless granular packing under quasi-static isotropic compression. By evaluating these coefficients at discrete timescales, we construct an effective Fokker-Planck equation which describes stochastic evolution of contact normal forces in the packing. The stationary Fokker-Planck solution reproduces the measured force distribution without any fitting parameters, even though the force increments are strongly non-Gaussian at timescales below the contact vibration period. This approach provides a natural explanation for the non-vanishing probability density at zero force, which emerges directly from the finite value of the diffusion coefficient at the boundary. These results demonstrate that the force statistics of a granular packing can be modeled as a stochastic process, providing a novel perspective on the statistical mechanics of these systems.",
+  "authors": [
+   "Hollis Williams",
+   "Sergio Andres Galindo-Torres"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Hollis Williams",
+  "pdf_url": "http://arxiv.org/pdf/2612.33452",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-20",
+  "tags": [
+   "soft-matter"
+  ],
+  "title": "Emergent equilibrium in the force statistics of quasi-static granular packings",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-20"
  },
@@ -3829,6 +4200,130 @@
    "Sustainability & Functional Applications"
   ],
   "updated": "2026-12-20"
+ },
+ "2612.33671": {
+  "abstract": "Understanding how molecular-level interactions give rise to macroscopic properties remains an open and challenging problem for the rational design of concentrated electrolytes and ionic liquids. Here, we propose a general Cluster Effective Medium (CEM) theory to predict the coarse-grained bulk electrolyte properties from the statistical mechanics of short-range ion-ion and ion-solvent associations. Having captured short-range correlations in the cluster distributions, we apply classical effective-medium theories to predict bulk properties from the estimated volume fraction and independent property contribution of each type of cluster. Even for very complex local environments, when given the limiting values for dilute and super-concentrated solutions CEM theory can predict the composition-dependence of diverse macroscopic properties, such as the ionic diffusivities, dielectric permittivity, electrical conductivity, and thermal conductivity. The theoretical predictions are in quantitative agreement with the dielectric permittivity and diffusivity of LiTFSI water-in-salt electrolytes over the full range of concentrations.",
+  "authors": [
+   "Daniel M. Markiewitz",
+   "Dhyllan A. Skiba",
+   "Betar M. Gallant",
+   "Martin Z. Bazant"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.soft",
+   "physics.atm-clus"
+  ],
+  "comment": null,
+  "first_author": "Daniel M. Markiewitz",
+  "pdf_url": "http://arxiv.org/pdf/2612.33671",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-20",
+  "tags": [
+   "coarse-grained",
+   "thermal-conductivity"
+  ],
+  "title": "Cluster Effective Medium Theory for Concentrated Electrolytes: From Molecular Associations to Macroscopic Properties",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling",
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.34574": {
+  "abstract": "We introduce openMOSCED, an open-source Python package that predicts limiting activity coefficients of neutral molecules and ionic liquids (ILs) from the SMILES of solute and solvent with a group-contribution version of MOSCED. Solubility-parameter models such as MOSCED have so far treated every IL as a pseudo-component with its own parameters, which cannot be transferred to other combinations of the same ions. Here, we describe an IL as the sum of its ions. Based on 88,975 experimental limiting activity coefficients of 909 molecular compounds and 329 ILs, published with this paper, we parameterize a sequence of models simultaneously for ILs and molecular compounds, including all universal constants: ion parameters combined by a mixing rule, group contribution for cations and anions, and group contribution for the molecular compounds. With the molecular-solvent data weighted four times, the ion-parameter model describes the systems of the original MOSCED at least as well as the original parameters (mean absolute error in $\\lnγ^\\infty$ of 0.126 vs 0.134). Averaging the acidity and basicity of an IL with ion fractions and all other parameters with volume fractions lowers the fit error of the ion-parameter model from 0.164 to 0.155 without additional parameters. Ion parameters fit the IL data almost as well as pseudo-components (0.155 vs 0.135), cation group contribution predicts unseen ILs with an error of 0.348, and the fully group-contribution model with 831 parameters predicts unseen molecules in ILs with an error of 0.302, compared with 1.246 for a solvent-mean reference. For neutral systems outside the training set of GC-MOSCED, our models have about half of its error (0.263 vs 0.510). ILs with unseen anions remain the most difficult case.",
+  "authors": [
+   "Simon Müller",
+   "Edgar Ivan Sanchez Medina",
+   "Priscilla Debanhi Ensley Solis"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.soft"
+  ],
+  "comment": "26 pages, 7 figures, 4 tables. Supporting Information (PDF) and the experimental data set (CSV) are provided as ancillary files",
+  "first_author": "Simon Müller",
+  "pdf_url": "http://arxiv.org/pdf/2612.34574",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "openMOSCED: A Predictive Open-Source Group-Contribution Model for Neutral Molecules and Ionic Liquids",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34615": {
+  "abstract": "With spatially varying relaxation times precluding decoupled time-domain asymptotic analysis and right-half-plane frequency evaluation incurring prohibitive computational cost, multiscale simulation of nonlocal-in-time, two-way coupled thermo-viscoelastic problems in composite materials is challenging. This study proposes a high-order multiscale method accelerated by two-level proper orthogonal decomposition (POD-HOMS), whose main contributions lie in a well-posed, frequency-decoupled HOMS formulation, rigorous asymptotic and fully discrete error analyses, and an error-certified parallel reduced-order solver. Specifically, Laplace transformation eliminates fractional hereditary convolutions, while inversion along hyperbolic contours entering the left half-plane achieves rapid quadrature convergence with uniform well-posedness. On these contours, multiscale asymptotic expansion yields a parallelizable HOMS model preserving local momentum and heat balance, accompanied by an explicit-rate global error estimate for the time-domain HOMS solution. Furthermore, a parallel two-level algorithm over multi-window graded contours accelerates multi-frequency solves by pairing exact-affine POD for unit cell problems with adaptive block POD for the homogenized system under a unified fully discrete error bound. Three-dimensional numerical experiments including a real-world composite cold-plate confirm that the POD-HOMS method substantially reduces runtime and peak memory with high microscale accuracy beyond full-resolution direct numerical simulation (DNS) limits, offering an efficient, error-controlled tool for large-scale thermo-viscoelastic composite simulations.",
+  "authors": [
+   "Gehao Wang",
+   "Hao Dong"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Gehao Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.34615",
+  "primary_category": "math.NA",
+  "published": "2026-12-21",
+  "tags": [
+   "composites",
+   "mechanical-properties"
+  ],
+  "title": "A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34792": {
+  "abstract": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields. Here we introduce a fully thermodynamically consistent continuum model of two catalytically active species (enzymes) that interconvert a substrate and a product, with all transport fluxes following from an ideal mixing free energy and a symmetric Onsager matrix, and all reactions obeying local detailed balance with respect to a chemostatted fuel. The only source of activity is the chemical potential difference $Δμ$ that drives catalysis. We show that, upon eliminating the substrate and product, the model reduces at long wavelengths to a nonreciprocal two-field theory whose instability criterion coincides with known minimal models of chemically interacting particles in an appropriate limit, and whose nonreciprocal coupling is proportional to $\\tanh(Δμ/2)$. Because the theory is fully thermodynamically consistent, we can compute the total entropy production, resolved in space and into transport and reaction contributions. We find that the drift bifurcation from static to travelling states, which is a critical exceptional point, systematically lowers the total dissipation. At the same bifurcation, the informational entropy production of the coarse-grained enzyme fields rises from zero but remains a negligible fraction of the total entropy production. The reduction in entropy production is of chemical origin: chase-and-run motion separates the two enzymes and slows the catalytic cycle that powers the system. Our work thus shows that irreversibility measured on the active fields and the true thermodynamic cost of activity can respond in opposite directions to the emergence of collective motion.",
+  "authors": [
+   "Uddhav Venkatesh",
+   "Jaime Agudo-Canalejo"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Uddhav Venkatesh",
+  "pdf_url": "http://arxiv.org/pdf/2612.34792",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-21",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34813": {
+  "abstract": "This study investigates the approximation of the kernel of the Riemann-Liouville fractional integral operator using a direct approach based on sums of exponentials that is highly accurate in the Chebyshev norm. The results are compared to estabished methods and show a significant reduction in the number of summands in the exponential sum. We present several applications of this approximation, including a Finite Element analysis of viscoelastic materials under dynamic loading.",
+  "authors": [
+   "Kai Diethelm",
+   "Afshin Farhadi",
+   "Fred A. Fuchs"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Kai Diethelm",
+  "pdf_url": "http://arxiv.org/pdf/2612.34813",
+  "primary_category": "math.NA",
+  "published": "2026-12-21",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Efficient approximation of fractional integrals via Chebyshev approximation of the kernel with exponential sums",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-21"
  },
  "2612.34966": {
   "abstract": "Accurately constructing phase diagrams for multi-component polymer systems is a critical yet computationally challenging task. The primary bottleneck arises from repeated, expensive evaluations of free energies through self-consistent field theory (SCFT), especially when complex ordered phases and multi-phase coexistence are involved. Herein, we present an active learning framework that accelerates phase equilibrium calculations by reducing the number of expensive SCFT evaluations required to locate coexistence compositions. The framework treats a canonical-ensemble SCFT calculation as a black-box thermodynamic oracle that returns both the free energy and effective chemical potentials. These labels are used to construct gradient-enhanced surrogate free-energy surfaces, on which phase-equilibrium solvers predict coexistence points and acquisition strategies select the next compositions to evaluate. This closed-loop learn--solve--query strategy provides a practical route for resolving complex polymer phase diagrams with substantially fewer oracle calls.",
@@ -3945,7 +4440,8 @@
   ],
   "title": "Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes",
   "topics": [
-   "Microstructure, Morphology & Characterization"
+   "Microstructure, Morphology & Characterization",
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-21"
  },
@@ -3978,6 +4474,52 @@
   ],
   "updated": "2026-12-21"
  },
+ "2612.35522": {
+  "abstract": "Can a periodic change of volume, as in wet--dry cycles on the early Earth, serve as a thermodynamic resource that sustains self-replicating polymers beyond what any equilibrium allows? Our minimal model is a closed, isothermal mixture in which a polymer (the template) binds three monomers (the food) and the loaded complex divides into two templates. Every step is reversible, so a cycle-averaged template number (free plus loaded) above the largest equilibrium value in the volume range requires work from the cycle. We find such an excess. It arises because division of a loaded complex is unimolecular, whereas fusion of two templates, the only step that removes a template, is bimolecular and is slowed by expansion: material assembled during compression divides into more templates during expansion. For the sinusoidal cycle studied here, the excess reaches $9.5\\%$ when the driving period is comparable to the chemical relaxation times. A second-order calculation shows that this enhancement persists for arbitrarily small oscillations about the optimal static volume at suitable frequencies. The mechanism can also sustain templates whose formation from food is uphill in standard free energy. In the periodic steady state of the four-reaction network, the net flux of every reaction averages to zero over a cycle and all supplied work is dissipated, while the cycle-averaged template abundance stays above its largest equilibrium value at constant volume.",
+  "authors": [
+   "Andrew Shiller",
+   "Vincent Du",
+   "Zhiyue Lu"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "physics.bio-ph"
+  ],
+  "comment": null,
+  "first_author": "Andrew Shiller",
+  "pdf_url": "http://arxiv.org/pdf/2612.35522",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "Volume oscillations sustain more replicating templates than any equilibrium in a reversible autocatalytic network",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35920": {
+  "abstract": "We study algebraic flux correction (AFC) and jump stabilization (JMP) on the nonconforming Rannacher-Turek element $\\tilde Q_1$, the stress element of our viscoelastic flow solver. Its smoothness sensor stalls, even for the exact interpolant, except on uniform square meshes, the only test meshes on which the jump matrix annihilates all quadratics; and since its basis functions take negative values, AFC bounds the edge means but not the field, which overshoots by about 10 % at unresolved layers on every level. We repair both with the conforming reconstruction R1, whose vertex values are convex combinations of the edge means: R1 inherits their bounds and lets the sensor tend to zero at smooth extrema. We assess AFC + R1 and a hybrid scheme (HYB), AFC with the jump-stabilized matrix as target, whose bounds the sensor relaxes toward the global ones at smooth extrema. We prove that, at a converged solution and under a connectivity condition, HYB with monolithic convex limiting keeps the edge means and R1 within the bounds of the data without a source, and one bound for a load vector of one sign. In scalar tests and on the DFG benchmark, AFC + R1 loses accuracy at smooth extrema, whereas HYB keeps the accuracy of JMP on fine meshes and does not blow up in time under a reaction of the wrong sign, though it grows slowly on the coarsest mesh. Where bounds are required, we recommend HYB; for the log-conformation stress, positive definite by construction, component-wise JMP remains the natural choice.",
+  "authors": [
+   "Abderrahim Ouazzi"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": "50 pages, 12 figures",
+  "first_author": "Abderrahim Ouazzi",
+  "pdf_url": "http://arxiv.org/pdf/2612.35920",
+  "primary_category": "math.NA",
+  "published": "2026-12-21",
+  "tags": [
+   "benchmarking",
+   "mechanical-properties"
+  ],
+  "title": "Algebraic flux correction and jump stabilization on the nonconforming Rannacher-Turek element: a conforming reconstruction for a bounded field and for the smoothness sensor",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-21"
+ },
  "2612.36004": {
   "abstract": "Millions of people worldwide have lost an eye and need a prosthesis to participate in society. While the manufacturing of these prostheses is traditionally a manual process, automated digital production processes using additive manufacturing have recently emerged. These processes require image data for the design of the prosthesis, in particular to create a perceptually matching iris. These data can be incomplete, particularly due to occlusion of the eye, and may lack information about the iris topography or structure. We present an approach to generate the missing iris color information using convolutional neural networks based on Partial Convolution. Optimizations to the network architecture and loss function reduce the number of parameters from over 25 million to 612 thousand while improving the output quality, as measured by the Learned Perceptual Image Patch Similarity (LPIPS) and Fréchet inception distance (FID). We also show that a similar network architecture with just 470 thousand parameters can be used to plausibly synthesize the iris topography from the color texture, despite a data set of just 429 samples that exhibits intrinsic alignment errors. Our findings enable the creation of digital artificial eyes from partial data, making the process more robust and more comfortable for patients. They also allow ocularists to capture eyes with simpler imaging devices, making the overall process more accessible.",
   "authors": [
@@ -4000,5 +4542,543 @@
    "Processing, Manufacturing & Composites"
   ],
   "updated": "2026-12-21"
+ },
+ "2612.36138": {
+  "abstract": "We introduce a new large-amplitude shear rheometry technique to mimic a true steady planar extensional flow in time by modifying the waveform known as Exponential Shear. This new class of strain history, termed Modified-Exponential \"Optimal Waveforms\" (MEOWs), is designed to match the stress evolution of viscoelastic materials in time to steady planar extension, eliminating the need for \"effective rates\" of the material response as posed recently as corrections to project the transient and steady-state responses of exponential shear onto steady planar extension. Using our new closure approach, the transient extensional viscosity in response to this waveform collapses simply to the total principal stress divided by the (prescribed) constant Hencky strain rate for all viscoelastic materials: $η^+ = Δσ_p / \\dot{\\varepsilon}$. While this approach of matching the principal stress difference $\\left(Δσ_{p}\\right)$ via constitutive closure to construct the waveform requires some \\textit{a priori} knowledge of the material, the experimental benefit is significant: MEOWs achieve a much less aggressive waveform than exponential shear, which expands the range of accessible Hencky strain rates and amplitudes (approximately $\\varepsilon_f = 25$ for MEOWs at $Wi = 2/3$ vs. approximately $\\varepsilon_f =6$ in exponential shear for $Wi = 2/3$ for a sample fluid with relaxation time $τ=0.71$ s). This opens a dramatically larger operational space where we have the capability to more precisely control coil-stretch dynamics in time, achieve finite extensibility, and hold polymer chains open for longer durations than in exponential shear across a range of extensional rates and materials. Finally, we demonstrate how sequences of alternating characterization (chirps) and large-amplitude actuation (MEOWs) drive polymeric liquids through path-dependent microstructural states.",
+  "authors": [
+   "Zhaofeng Peng",
+   "Clara Middleton",
+   "Sai Srivatsa Kumar Ganugapati",
+   "Sara Watson",
+   "Todd Emrick",
+   "Laurel Kroo"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "nlin.AO",
+   "physics.flu-dyn"
+  ],
+  "comment": "Zhaofeng Peng and Clara Middleton contributed equally to this work",
+  "first_author": "Zhaofeng Peng",
+  "pdf_url": "http://arxiv.org/pdf/2612.36138",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-22",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Modified-Exponential \"Optimal Waveforms\" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36338": {
+  "abstract": "We study the weak-noise large deviations of the stochastic heat equation $\\partial_tZ=\\frac12\\nabla^2Z+β_\\varepsilonξ_\\varepsilon Z$ in its marginal dimension $d=2$, with space-time white noise $ξ_\\varepsilon$ mollified on scale $\\varepsilon$; equivalently, of the 2d directed polymer and KPZ equation. We consider $H=\\log\\int f(x)Z(T,x)dx$ for a fixed test function $f$. In the subcritical regime $β_\\varepsilon^2=β_0^2/\\log\\varepsilon^{-1}$, $β_0^2<2π$, we argue diagrammatically that, once ultraviolet bubble chains are resummed, the leading cumulants of $e^H$ are tree diagrams, so that $P(H)\\sim\\exp[-(1-β_0^2/2π) Φ_0(H)/β_\\varepsilon^2]$ as $\\varepsilon\\to0$. The tree rate function $Φ_0$ is given by an imaginary-time 2d nonlinear Schrödinger system, equivalently an optimal-control problem; it also governs the weak-disorder limit $θ\\to-\\infty$ of the Critical 2d Stochastic Heat Flow, at speed $|θ|/4π$. For flat initial data we prove that $Φ_0(H)=c_{\\rm gd}H+O(\\log H)$ as $H\\to+\\infty$, with $c_{\\rm gd}=5.8504\\ldots$ the mass of the Townes soliton. This yields a power-law upper tail for $Z$; $c_{\\rm gd}$ is also the threshold for large bound states of the attractive 2d Bose gas. For the lower tail, a collapsing optimal fluctuation gives $Φ_0(H)\\leq(\\frac{4π}{3}+o(1))|H|^3/(\\log|H|)^2$, which we conjecture to be sharp. Exact symmetries and numerics show that the optimal upper-tail history is a Townes profile with a time-dependent scale, and suggest no $\\log H$ term. Physically, the subcritical regime and the weak-disorder limit are two windows of a single renormalization-group flow. We use this picture to discuss typical fluctuations, cumulants and the crossover to strong coupling, with implications for coarse-grained KPZ heights, the Critical 2d KPZ Process, vortex lines and exciton-polariton condensates.",
+  "authors": [
+   "Pierre Le Doussal"
+  ],
+  "categories": [
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.PR",
+   "nlin.SI"
+  ],
+  "comment": "68 pages, 13 figures",
+  "first_author": "Pierre Le Doussal",
+  "pdf_url": "http://arxiv.org/pdf/2612.36338",
+  "primary_category": "cond-mat.dis-nn",
+  "published": "2026-12-22",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Weak noise large deviations of the 2d stochastic heat equation",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36865": {
+  "abstract": "Optimal finite-time driving strategies are known to depend strongly on the constraints imposed on the system. Here, we investigate experimentally and theoretically how relaxing positional constraints affects the work required to transport a colloidal particle through a viscoelastic fluid. We compare two protocols of equal duration. With fixed endpoints, the mean particle trajectory starts at A and ends at B. With free endpoints, it is only required to pass through A and subsequently B. While both formulations yield identical optimal protocols in a purely viscous liquid, they lead to qualitatively different trajectories in a viscoelastic fluid. Above a threshold duration, the optimal strategy with free endpoints involves reversals of the particle motion, allowing energy stored in slowly relaxing degrees of freedom to be recovered. Despite the longer path, the required mean work is substantially reduced compared with protocols with fixed endpoints. The relative work reduction is most pronounced for protocol durations comparable to the relaxation time of the fluid. More generally, our results suggest that in systems with memory, motion before and after a prescribed transfer can be exploited to reduce the total work without extending the protocol duration",
+  "authors": [
+   "Luis Frieder Reinalter",
+   "Stefania Scheurer",
+   "Clemens Bechinger"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Luis Frieder Reinalter",
+  "pdf_url": "http://arxiv.org/pdf/2612.36865",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-22",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Role of Boundary Conditions in Optimal Transport with Memory",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37084": {
+  "abstract": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention. We develop a joint statistical-mechanical model with three coarse-grained input states and use a renormalization-group approach to study how AI safety contamination evolves over successive generations of distillation and under what conditions it can be resisted. We first extend the reliability-safety trade-off we discovered in our previous work to the case of two policies that disagree on some inputs. The resulting inequality bounds the trade-off in terms of the common and policy-specific hazard discrimination capacities. We then consider a process in which each student learns from both its predecessor and a fixed external teacher. For inputs that the two policies classify differently, we derive a renormalization-group-like flow that describes the evolution and steady states of the student's safety. This flow reveals distinct phases. We find that reliability and safety can both improve on inputs the policies classify in the same way, even as safety declines on those they classify differently. When the external teacher's reliability and safety are both high, we obtain the safety threshold that the student must exceed in generation $0$ to resist contamination over successive generations. We also derive a testable square-root scaling law near the phase boundary. If the student's safety on inputs the two policies classify differently is low in generation $0$, distilling from a teacher with moderate reliability and safety can also improve it.",
+  "authors": [
+   "Miao-Miao Yi",
+   "C. P. Sun"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Miao-Miao Yi",
+  "pdf_url": "http://arxiv.org/pdf/2612.37084",
+  "primary_category": "cs.AI",
+  "published": "2026-12-22",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37217": {
+  "abstract": "We study a coupled bulk-surface Cahn-Hilliard system modeling phase separation of a solute-solvent mixture in a bulk domain that is in contact with a membrane surface, on which solutes may bind and unbind through an active exchange mechanism. The model features degenerate mobilities in both the bulk and on the membrane, singular (logarithmic) free energies, and a nonlinear source term coupling the bulk and surface chemical potentials. We introduce a suitable notion of weak solution and prove global-in-time existence of such solutions for initial data with finite energy. The main challenge is to extract enough regularity from the dissipation of the free energy to ensure the well-definedness of the boundary terms. This is then combined with an approximation procedure to arrive at the desired existence result.",
+  "authors": [
+   "S. Fagioli",
+   "M. Kamath Katapady",
+   "S. Liese",
+   "J. -F. Pietschmann",
+   "T. Yu",
+   "X. Zhao"
+  ],
+  "categories": [
+   "math.AP"
+  ],
+  "comment": null,
+  "first_author": "S. Fagioli",
+  "pdf_url": "http://arxiv.org/pdf/2612.37217",
+  "primary_category": "math.AP",
+  "published": "2026-12-22",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Analysis of a coupled bulk-surface Cahn-Hilliard model for active wetting",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37257": {
+  "abstract": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material. In particulate gels, however, attractive inclusions can either stiffen or soften the network, and the network features that decide between the two remain unresolved. Here, we combine particle-resolved network analysis with rheology of bimodal depletion gels at a fixed total particle volume fraction of 0.20 and a small-to-large diameter ratio of approximately 1:2. Comparing the full contact network with the small-particle subgraph left behind when large particles are removed, we follow how edge-betweenness centrality (EBC) redistributes between the two. Large particles act as topological shortcuts and carry the highest EBC bonds. The difference lies in what is left without them. At low inclusion content, near the observed modulus maximum, the shortcuts are local: the small-particle matrix stays connected, high EBC bonds re-emerge within a few contacts of the removed inclusions, and connected pairs need only a few additional contacts. At equal small and large particle volume fractions, the shortcuts are global, the remaining matrix fragments, and paths between the surviving pairs grow by tens of contacts. Across all mixed compositions, the cycle structure of the small-particle matrix alone, quantified by its first Betti number, follows the measured elastic modulus. In other words, inclusions reinforce a gel when the matrix they bridge has redundant paths of its own. While static graph connectivity is not itself a measure of load sharing, these results provide a network-based framework for inclusion-driven strengthening in amorphous particulate materials.",
+  "authors": [
+   "Robert A. Campbell",
+   "Ziye Zhuang",
+   "Ali Mohraz",
+   "Safa Jamali"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Robert A. Campbell",
+  "pdf_url": "http://arxiv.org/pdf/2612.37257",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-22",
+  "tags": [
+   "mechanical-properties",
+   "rheology"
+  ],
+  "title": "A network-based framework for inclusion-driven mechanical strengthening in particulate gels",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37530": {
+  "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy ($μ$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a $μ$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
+  "authors": [
+   "Ethan T. Xiong",
+   "Nishan Sapkota",
+   "James Tordiff",
+   "Timothy A. Sipkens",
+   "Steven N. Rogak"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "16 pages plus supplemental information, 8 figures",
+  "first_author": "Ethan T. Xiong",
+  "pdf_url": "http://arxiv.org/pdf/2612.37530",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "polymer-morphology",
+   "tem"
+  ],
+  "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37614": {
+  "abstract": "Thin-film solid-state metal dealloying (SSMD) produces nanostructures through selective diffusion, but the processing conditions that govern their formation remain difficult to identify experimentally. Here, a multimodal workflow was developed in which autonomous experiments with in-situ grazing-incidence small- and wide-angle X-ray scattering explored a time-temperature space, and the selected conditions triggered X-ray absorption near-edge structure spectroscopy and electron microscopy. In Sc/V-Mn/Sc, oxidation-driven phase separation formed V-rich nanoscale domains without Mn-Sc interdiffusion. In Cr/Cu-Ni/Cr, dealloying proceeded mainly through Ni diffusion into the Cr layers, forming an interconnected Ni(Cr) nanostructure. Autonomous mapping of Cr/Cu-Ni/Cr identified a morphological transition above 700 °C and further growth after 2000 seconds. Autonomous decision-making jointly driven by three X-ray signals across two synchrotron beamlines was also demonstrated. This approach enables efficient exploration of irreversible materials transformations and provides informative data for machine-learning-guided materials design.",
+  "authors": [
+   "Cheng-Chu Chung",
+   "Ruipeng Li",
+   "Siyu Wu",
+   "Honghu Zhang",
+   "Phillip M. Maffettone",
+   "Marcus M. Noack",
+   "Carly Zincone",
+   "Kim Kisslinger",
+   "Sheng Zhang",
+   "Fernando Camino",
+   "Ming Lu",
+   "Nikhil Tiwale",
+   "Bruce Ravel",
+   "Kevin G. Yager",
+   "Yu-chen Karen Chen-Wiegart"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "57 pages, 8 figures",
+  "first_author": "Cheng-Chu Chung",
+  "pdf_url": "http://arxiv.org/pdf/2612.37614",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-22",
+  "tags": [
+   "phase-separation",
+   "spectroscopy"
+  ],
+  "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37703": {
+  "abstract": "We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are determined by jointly fitting its harmonic mean-square radius of gyration and end-to-end variance over the range of physical frequencies of the system of interest. The construction retains the open-chain normal-mode transformation and the standard estimators of the Trotter open path integral, preserving the symmetry of the open chain polymer spring matrix exactly. The resulting harmonic fitting errors decrease substantially faster with bead number than those obtained using Trotter frequencies over the range examined. We test the method on a one-dimensional quartic oscillator and on proton momentum distributions in hexagonal ice at $271\\,\\mathrm{K}$. For the quartic oscillator, 8 Eco beads give agreement with a diagonalisation benchmark comparable to that obtained with 32 Trotter beads. For hexagonal ice, the 16-bead Eco distribution closely follows the converged 64-bead Trotter momentum distribution. Using a machine-learned interatomic potential, we apply the method to water confined in MOF-801 and to the ferroelectric material potassium dihydrogen phosphate (KDP). These applications find little impact of water crowding on the radial proton momentum distribution in MOF-801 and no evidence of a secondary maximum in the momentum profile along the hydrogen bond in KDP.",
+  "authors": [
+   "Hengtai Zheng",
+   "David Manolopoulos",
+   "Michele Ceriotti"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Hengtai Zheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.37703",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "Economised open path integrals for nuclear momentum distributions",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37721": {
+  "abstract": "We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six attending gynecologists and two fellows specializing in complex benign gynecology examined the model externally and hysteroscopically and completed a 15-item questionnaire using a 5-point Likert scale. We measured the dimensions and tensile properties of four models for comparison with published data on human uterine tissue. A majority of surgeons agreed or strongly agreed on 14 of 15 items, with unanimous agreement on 12. All eight agreed that the model realistically reproduced uterine anatomy, the hysteroscopic appearance of the cavity, tissue texture, tissue response to instruments, and fibroid consistency. Tissue color received the lowest agreement (4/8). All eight considered the model useful for surgical training and device evaluation. Median model dimensions (ranges) were 6.68 cm (6.21-6.87) in length, 10.41 cm (9.57-11.44) in width, 2.83 cm (2.50-3.25) in anteroposterior diameter, and 1.60 cm (1.52-1.69) in wall thickness. The models were wider than reported human uteri. At high strain, median Young's modulus was 346 kPa for the fibroid and 210 kPa for the uterine wall, yielding a stiffness ratio of 1.65. Despite differences in width and mechanical properties compared with human uteri, expert assessments support the model's potential use for hysteroscopic myomectomy training and device evaluation.",
+  "authors": [
+   "Alejandro O. Chara",
+   "Sara E. Purdue",
+   "Elizabeth R. Lucas",
+   "Robert J. Webster",
+   "Lara F. Harvey"
+  ],
+  "categories": [
+   "cs.RO",
+   "physics.med-ph"
+  ],
+  "comment": "14 pages, 6 figures, 1 table",
+  "first_author": "Alejandro O. Chara",
+  "pdf_url": "http://arxiv.org/pdf/2612.37721",
+  "primary_category": "cs.RO",
+  "published": "2026-12-22",
+  "tags": [
+   "hydrogels",
+   "mechanical-properties"
+  ],
+  "title": "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37921": {
+  "abstract": "Thermal insulation materials play an important role in reducing global energy consumption, yet further improving their insulating performance while maintaining structural integrity remains challenging. Here, we report hybrid clay-polymer aerogels prepared by directional freeze-casting of nematic dispersions containing synthetic hectorite nanosheets and intercalated polymers. Structural characterisation across multiple length scales revealed a hierarchical architecture in which anisotropic lamellar pore networks coexist with nanoscale layered hectorite-polymer assemblies. Despite this pronounced structural anisotropy, the aerogels exhibit only moderate thermal anisotropy and achieve thermal conductivities as low as 18+/-2 mWm-1K-1 at porosities exceeding 98%. This exceptional insulation performance is associated with ultrathin pore walls, predominantly below 20 nm, and finely structured pore networks, which collectively impede heat transport through the solid and gas phases in both directions parallel and perpendicular to the freezing direction. The integration of polymer-intercalated hectorite nanosheets into aerogel frameworks opens a promising avenue for developing highly porous materials with ultralow and nearly isotropic thermal conductivity.",
+  "authors": [
+   "Sudeshna Sahoo",
+   "Ingmar Pietsch",
+   "Johannes Reinisch",
+   "Veronika Schon",
+   "Alexander Kichigin",
+   "Rajkumar Kolan",
+   "Daniel Augsburger",
+   "George Sarau",
+   "Silke Christiansen",
+   "Erdmann Spiecker",
+   "Benjamin Apeleo Zubiri",
+   "Ulrich Mansfeld",
+   "Qimeng Song",
+   "Sabine Rosenfeldt",
+   "Josef Breu",
+   "Markus Retsch"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Sudeshna Sahoo",
+  "pdf_url": "http://arxiv.org/pdf/2612.37921",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-22",
+  "tags": [
+   "thermal-conductivity"
+  ],
+  "title": "Thermally Insulating Clay-Polymer Hybrid Aerogel with Hierarchical Structural Anisotropy",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37931": {
+  "abstract": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics. We address the architectural origin of this trade-off and reconsider how model capacity is allocated within equivariant architectures. Our analysis identifies atom-wise transformations as a particularly effective target for scaling, leading us to develop the tensor-attention stack (TAS) as a general mechanism for efficiently increasing the representational capacity of equivariant architectures. Across four representative state-of-the-art MLFFs, TAS substantially shifts the accuracy--cost frontier, enabling 2--10 times faster force evaluations than conventional message-width scaling at equal or better accuracy. These gains extend beyond the molecular environments encountered during training and translate into improved predictions of vibrational frequencies and intermolecular interaction energies. Models incorporating TAS further reproduce emergent condensed-phase properties and enable nanosecond-scale simulations of water transport in an aquaporin membrane system.",
+  "authors": [
+   "Joshua Futterer",
+   "Johannes Maeß",
+   "J. Thorben Frank",
+   "Klaus-Robert Müller",
+   "Wolfgang Wenzel",
+   "Stefan Chmiela"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "45 pages, 4 main figures, 10 supplementary figures and 17 supplementary tables, including Supporting Information",
+  "first_author": "Joshua Futterer",
+  "pdf_url": "http://arxiv.org/pdf/2612.37931",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "mlff",
+   "molecular-dynamics"
+  ],
+  "title": "Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38269": {
+  "abstract": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions. Using simulations of a reactive Cahn--Hilliard--Navier--Stokes model, we investigate how these dynamics emerge and are energetically organized across inertial regimes. In three dimensions, we find chemically sustained turbulence with higher flow speeds and distinct droplet morphologies compared with two dimensions, while increasing inertia reorganizes interfacial flow topology. Energy budgets identify capillary work as the energetic bridge linking chemical reactions to fluid motion. Most of the energy is dissipated by diffusivity, and little is transferred to the flow, yet their scale-by-scale organization changes qualitatively: capillary work balances viscous dissipation at weak inertia, whereas stronger inertia induces bidirectional capillary energy exchange and predominantly forward advective transfer accompanied by a weak inverse-cascade branch. The spectral overlap of energy exchange, redistribution, and dissipation distinguishes these flows from classic Kolmogorov turbulence, revealing how reaction--interface--hydrodynamics coupling sustains active turbulence.",
+  "authors": [
+   "Yuxuan Lai",
+   "David Zwicker",
+   "Jiaxing Yuan"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Yuxuan Lai",
+  "pdf_url": "http://arxiv.org/pdf/2612.38269",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-23",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Chemically sustained turbulence in active emulsions",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38328": {
+  "abstract": "In power-domain non-orthogonal multiple access (NOMA), successive interference cancellation (SIC) relies on identifying the stronger user, yet in cell-free massive multiple-input multiple-output (MIMO) networks the statistic used for this decision is built from pilot-contaminated channel estimates. This paper develops a contamination-conditional stochastic-geometry framework for the uplink of a user-centric cell-free massive MIMO network in which two co-located users share a serving cluster. Conditioned on the co-pilot interference seen by each user, the composite estimated-channel gains are approximated by Gamma distributions whose parameters depend on the contamination level. Based on this model, we derive a semi-closed-form approximation of the probability that the SIC order is inverted and show that it decreases with the access point (AP) density toward a nonzero floor determined by the co-pilot users. On the same link state, we obtain the coverage probability of both users under order-adaptive and order-oblivious SIC, and the meta distribution of the signal-to-interference-plus-noise ratio (SINR). Monte Carlo simulations validate the analysis which show that order-adaptive SIC raises the coverage of the weak user by up to 8.8 percentage points and the effective pair throughput by up to 10.8\\%, while preserving the coverage of the strong user.",
+  "authors": [
+   "Quoc Bao Bo",
+   "Duc Tan Tran",
+   "Trong Minh Hoang",
+   "Sinh Cong Lam"
+  ],
+  "categories": [
+   "cs.IT"
+  ],
+  "comment": null,
+  "first_author": "Quoc Bao Bo",
+  "pdf_url": "http://arxiv.org/pdf/2612.38328",
+  "primary_category": "cs.IT",
+  "published": "2026-12-23",
+  "tags": [
+   "composites",
+   "monte-carlo"
+  ],
+  "title": "Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38616": {
+  "abstract": "We study the large deviations of the local time $R$ -- the empirical time average of the density \\(ρ(x,t)\\) at a fixed spatial point -- in one-dimensional diffusive lattice gases. In the long-time limit, we employ the macroscopic fluctuation theory (MFT), which reduces the problem to that of finding the optimal (most likely) coarse-grained realization of the process conditioned on a specified value of $R$. We show that two relations previously obtained for the symmetric simple exclusion process \\cite{MeersonSmithSSEP} -- a virial relation and a time-reversal relation for the optimal histories -- hold universally for the annealed local-time problem with arbitrary diffusivity \\(D(ρ)\\) and mobility \\(σ(ρ)\\). Remarkably, although the local time samples the entire optimal history at the observation point, the virial relation reduces the calculation of the action to the terminal value of the density at this point.   We specialize these general results to the Kipnis--Marchioro--Presutti (KMP) model and calculate the exact large-deviation function that describes the long-time distribution of $R$ by the inverse scattering method (ISM), assuming mirror symmetry of the optimal path. We show that the singular local-time source in the MFT equations becomes an integrable point defect. Full-line numerical calculations initialized from asymmetric seeds return the mirror-symmetric solution over local times spanning more than three decades, providing strong support for this assumption.",
+  "authors": [
+   "Baruch Meerson",
+   "Naftali R. Smith"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.PR",
+   "nlin.SI"
+  ],
+  "comment": "42 pages, 3 figures",
+  "first_author": "Baruch Meerson",
+  "pdf_url": "http://arxiv.org/pdf/2612.38616",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-23",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38622": {
+  "abstract": "We investigate the three-dimensional secondary instability of finite-amplitude travelling waves in a gravity-driven Oldroyd-B film. An eight-equation integral boundary-layer model is developed by retaining the film thickness, the streamwise and spanwise flow rates, and five depth-integrated polymeric stresses. The model reproduces the primary instability of the uniform film in the long-wave regime and is then used to compute periodic $γ_2$ travelling waves. Their stability is examined using Bloch--Floquet disturbances characterized by a spanwise wavenumber and a streamwise Floquet parameter. The results show that the stabilizing--destabilizing duality of elasticity found in two-dimensional primary instability persists in the three-dimensional secondary instability of finite-amplitude waves. Increasing the Weissenberg number can either promote or suppress disturbance growth, depending on the base-wave and spanwise scales, and can produce non-monotonic and re-entrant unstable regions. More importantly, elasticity and the spanwise wavenumber affect not only the growth-rate magnitude and unstable bandwidth but also the competition among synchronous, subharmonic and higher-period modes. Nonlinear simulations initialized with the dominant eigenfunctions connect this spectral reorganization to distinct aligned, staggered and higher-period surface patterns. The higher-period mode additionally exhibits a spanwise phase drift, producing an obliquely propagating three-dimensional structure in the laboratory frame. Thus, elasticity reorganizes the secondary-instability spectrum rather than simply amplifying or attenuating a fixed instability mechanism.",
+  "authors": [
+   "Weiyang Jiang",
+   "Demetrios T. Papageorgiou",
+   "Zijing Ding"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Weiyang Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38622",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Elasticity-driven mode selection in three-dimensional instabilities of falling viscoelastic films",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38652": {
+  "abstract": "We develop an adaptive entropy-weighted sequential quadratic Hamiltonian (AE-SQH) method for initial-pressure reconstruction in photoacoustic tomography governed by a nonlinear viscoelastic wave equation. The acoustic model incorporates Westervelt-type quadratic pressure nonlinearity and hereditary attenuation through an exponential relaxation kernel. A recursive memory discretization and its consistent discrete adjoint facilitate PDE-constrained optimization. The reconstruction functional combines amplitude and sparsity penalties with adaptive spatial regularization and normalized weighted entropy, yielding a coupled augmented Hamiltonian formulation. We establish uniform regularizer bounds, sufficient decrease, and stationarity under fixed or summably varying weight profiles. For periodic weight updates, we derive an exact blockwise energy balance and establish self-consistent frozen-weight stationarity and a quantitative residual bound under a relative entropy-drift condition and controlled inner residuals. Numerical experiments employ independently generated fine-grid measurements and physically calibrated acoustic coefficients in the weakly nonlinear regime. Comparisons with lossless time reversal and standard SQH demonstrate improved structural similarity, reduced reconstruction error, and suppression of oscillatory artifacts across clean and noisy measurement conditions. Additional experiments characterize reconstruction performance under limited detector coverage and acoustic coefficient uncertainties. The mathematical analysis and numerical results establish AE-SQH as an effective framework for initial-pressure recovery, combining nonlinear viscoelastic modeling, adaptive regularization, and Hamiltonian-based optimization to achieve accurate and structurally faithful photoacoustic reconstructions in attenuating media.",
+  "authors": [
+   "Madhu Gupta",
+   "Anwesa Dey",
+   "Prapti Tala",
+   "M. Farooq Wahab",
+   "Souvik Roy"
+  ],
+  "categories": [
+   "math.NA",
+   "cs.MS",
+   "math.AP",
+   "math.OC"
+  ],
+  "comment": null,
+  "first_author": "Madhu Gupta",
+  "pdf_url": "http://arxiv.org/pdf/2612.38652",
+  "primary_category": "math.NA",
+  "published": "2026-12-23",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "An adaptive entropy-weighted sequential quadratic Hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38921": {
+  "abstract": "We develop a functional framework in $L^p$-based (Besov) spaces for the interaction between a three-dimensional incompressible viscous fluid and a viscoelastic shell forming the entire boundary of the fluid domain. The system couples the Navier-Stokes equations in a moving domain with a structurally damped fourth-order shell equation driven by the normal fluid traction. We establish resolvent estimates for an extended linearized Stokes-shell operator in Sobolev and Besov scales, first in the half-space and then in bounded Lipschitz domains whose local boundary parametrizations belong to suitable Besov multiplier classes. This work improves substantially previous results for the linear $L^p$-theory. It relies on sharp trace and localization estimates on rough domains, together with a precise identification of the interpolation scales associated with the coupled bulk-surface operator.   Combined with the Da Prato-Grisvard theory, these estimates yield endpoint $L^1$-in-time maximal regularity for the complete linear fluid-shell system, including nonhomogeneous divergence and boundary data. We then prove global well-posedness for sufficiently small initial data in scaling-critical Besov spaces. Our analysis allows reference geometries of class $B^{2/p+2+a}_{p,1}$, $0<a<1$, with initial boundary deformations in $B^{2/p+1}_{p,1}$, $2<p<min(6,\\frac{2}{1-a})$, and shows that this regularity is preserved by the evolution. Since $B^{2/p+1}_{p,1}$ is strictly rougher than $C^{1,1}$ and embeds critically into $C^{1}$, and $B^{2/p+2+a}_{p,1}$ is strictly rougher than $C^{3,a}$ and embeds critically in $C^{2,a}$, our results substantially lower the initial and reference geometry regularities required in the literature.   The resulting theory provides a critical, non-Hilbertian framework for fluid-structure interactions on fully deformable domains with low-regularity boundaries.",
+  "authors": [
+   "Dominic Breit",
+   "Anatole Gaudin"
+  ],
+  "categories": [
+   "math.AP"
+  ],
+  "comment": "132 pages",
+  "first_author": "Dominic Breit",
+  "pdf_url": "http://arxiv.org/pdf/2612.38921",
+  "primary_category": "math.AP",
+  "published": "2026-12-23",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Fluid-Structure interaction for a fully deformable Viscoelastic Shell: Well-posedness in critical Besov spaces",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39118": {
+  "abstract": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation. But how these changes are related to each other remains unclear. Here, we simulate differentiating stem cells using a chromatin polymer model with switching transcription factors that drive bridging-induced phase separation (BIPS). We find that, as cells differentiate, transcriptional clusters (or factories) form and reorganise, creating a three-dimensional network of contacts between transcriptional units. As this network forms, silenced genes are rarely reactivated and cells progressively lose plasticity, a process we call transcriptional fossilisation. Thus, this network provides a physical basis for transcriptional memory, and suggests that disrupting transcriptional clusters could restore plasticity.",
+  "authors": [
+   "Nishwal Gora",
+   "Zahra K. Valei",
+   "Davide Marenduzzo"
+  ],
+  "categories": [
+   "physics.bio-ph",
+   "q-bio.MN"
+  ],
+  "comment": "15 pages, 6 figures",
+  "first_author": "Nishwal Gora",
+  "pdf_url": "http://arxiv.org/pdf/2612.39118",
+  "primary_category": "physics.bio-ph",
+  "published": "2026-12-23",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39216": {
+  "abstract": "When strong electron-phonon coupling binds some of the electrons into bipolarons, the remaining electrons may form a Fermi surface enclosing fewer states than the electron density. We ask what structure such a state requires and which structure the Holstein model selects. A spin-resolved version of Oshikawa's flux-insertion argument shows that the momentum not carried by the small Fermi sea must be carried by additional low-energy structure: symmetry breaking, topological order, or extra gapless excitations. Solving the static-phonon (Born-Oppenheimer) problem of the two-dimensional Holstein model at low density, we find that the lowest state among those tested is phase separation between a Fermi liquid and an insulating bipolaron crystal or dense droplet, with Luttinger's count satisfied in each phase. For one phonon dispersion, the coexistence boundaries follow in closed form and, through a particle-hole identity, coincide with those of a recently proposed mixed state. At phonon frequency $ω_0=0.1t$ and in the upper part of the coexistence window, defect motion in the bipolaron crystal is more than five orders of magnitude slower than the competing energy differences, so we predict the same outcome there.",
+  "authors": [
+   "Matheus de Sousa"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.supr-con"
+  ],
+  "comment": "11 pages, 4 figures, 2 tables",
+  "first_author": "Matheus de Sousa",
+  "pdf_url": "http://arxiv.org/pdf/2612.39216",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-23",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Luttinger's theorem and bipolaron phase separation in the adiabatic Holstein model",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-23"
  }
 }

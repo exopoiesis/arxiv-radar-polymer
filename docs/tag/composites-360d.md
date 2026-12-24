@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>composites — 360d</h1>
-  <span class="paper-count">158 papers</span>
+  <span class="paper-count">161 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <strong>360d</strong> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38328.html">Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Quoc Bao Bo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38328">2612.38328</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34615.html">A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
+<td>Gehao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34615">2612.34615</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="nanocomposites-360d.html">nanocomposites</a></div></td>
@@ -56,6 +68,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20374.html">Geometrical and Topological Properties of Disordered Ultradense Stealthy Hyperuniform Disk Packings</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
 <td>Allen H. Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20374">2612.20374</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31263.html">Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption</a></div><div class="paper-tags"><a href="inverse-design-360d.html">inverse-design</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
+<td>Pengyuan Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31263">2612.31263</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>

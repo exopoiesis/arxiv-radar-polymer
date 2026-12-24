@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>coarse-grained — 30d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <strong>30d</strong> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,16 +16,70 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38616.html">Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability</a></div></td>
+<td>Baruch Meerson et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38616">2612.38616</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36338.html">Weak noise large deviations of the 2d stochastic heat equation</a></div></td>
+<td>Pierre Le Doussal</td>
+<td><a href="http://arxiv.org/abs/2612.36338">2612.36338</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37084.html">Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation</a></div></td>
+<td>Miao-Miao Yi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37084">2612.37084</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34792.html">Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter</a></div></td>
+<td>Uddhav Venkatesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34792">2612.34792</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="composites-30d.html">composites</a> · <a href="mechanical-properties-30d.html">mechanical-properties</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="nanocomposites-30d.html">nanocomposites</a></div></td>
 <td>Sri Maddukuri et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33671.html">Cluster Effective Medium Theory for Concentrated Electrolytes: From Molecular Associations to Macroscopic Properties</a></div><div class="paper-tags"><a href="thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
+<td>Daniel M. Markiewitz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33671">2612.33671</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32244.html">Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch</a></div></td>
+<td>Hanchun Wang</td>
+<td><a href="http://arxiv.org/abs/2612.32244">2612.32244</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30862.html">How coarse graining hides irreversibility, and how to recover it</a></div></td>
+<td>Diego Rengifo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30862">2612.30862</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31762.html">\textit{In silico} synthesis of microgels in spherical confinement: gelation kinetics and structure</a></div></td>
+<td>Subhadip Biswas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31762">2612.31762</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28110.html">Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution</a></div></td>
 <td>Amit Varakhedkar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28110">2612.28110</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29744.html">Semiclassical $\hbar$-Expansion of Stationary States in the Wigner-Weyl Formalism</a></div></td>
+<td>Zhengli Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29744">2612.29744</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -88,6 +142,12 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.14700">2612.14700</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31210.html">Pattern formation for weakly interacting particles in three dimensions</a></div><div class="paper-tags"><a href="soft-matter-30d.html">soft-matter</a></div></td>
+<td>Ana Djurdjevac et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31210">2612.31210</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Yury A. Budkov et al.</td>
@@ -146,17 +206,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33988.html">Exploring Physical Mechanisms Underlying the Emergence of Collective Order</a></div></td>
 <td>Yitong Cai et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33988">2611.33988</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30058.html">Solids activated by multi-body nonreciprocity</a></div></td>
-<td>Brady Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30058">2611.30058</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30910.html">Statistical mechanics of noisy collisions in active matter: Dyson-Landau theory</a></div></td>
-<td>Horst-Holger Boltz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30910">2611.30910</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>inverse-design — all</h1>
-  <span class="paper-count">49 papers</span>
+  <span class="paper-count">50 papers</span>
   <nav class="window-nav"><a href="inverse-design-7d.html">7d</a> <a href="inverse-design-30d.html">30d</a> <a href="inverse-design-90d.html">90d</a> <a href="inverse-design-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,6 +26,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23253.html">Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a></div></td>
 <td>Arman Moussavi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23253">2612.23253</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31263.html">Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
+<td>Pengyuan Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31263">2612.31263</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-13</td>

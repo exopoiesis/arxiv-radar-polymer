@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>monte-carlo — 90d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <strong>90d</strong> <a href="monte-carlo-360d.html">360d</a> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38328.html">Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a></div></td>
+<td>Quoc Bao Bo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38328">2612.38328</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33350.html">Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a> · <a href="phase-separation-90d.html">phase-separation</a></div></td>
 <td>Pengyi Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33350">2612.33350</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30485.html">Transient phases and memory effects in the noisy voter model with time-dependent rates</a></div></td>
+<td>Miguel Aguilar-Janita et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30485">2612.30485</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>
@@ -182,11 +194,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03893.html">Efficient Quantum Monte Carlo through Cluster Expansions</a></div></td>
 <td>Jorge Sánchez-Segovia et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03893">2610.03893</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30162.html">From dimensional reduction to tetramerization in mixed ferro-antiferro breathing pyrochlores</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a></div></td>
-<td>Sourin Chatterjee et al.</td>
-<td><a href="http://arxiv.org/abs/2609.30162">2609.30162</a></td>
 </tr>
 </tbody></table>
