@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a></div></td>
+<td>Durdimurod Durdiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38328.html">Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Quoc Bao Bo et al.</td>
@@ -116,11 +122,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34310.html">Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a> · <a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Kanhaiya Lal Chaurasiya et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34310">2611.34310</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33381.html">Magnetically Guided Sequential Multi-Filler Alignment Enables Anisotropic Heat Pathways in Stretchable Composites for Soft Electronics</a></div><div class="paper-tags"><a href="thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Altynay Kaidarova et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33381">2611.33381</a></td>
 </tr>
 </tbody></table>

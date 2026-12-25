@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41062.html">Transport closures for charged porous materials</a></div><div class="paper-tags"><a href="inverse-design-360d.html">inverse-design</a></div></td>
+<td>Ankur Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41062">2612.41062</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37530.html">CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images</a></div><div class="paper-tags"><a href="tem-360d.html">tem</a></div></td>
 <td>Ethan T. Xiong et al.</td>
@@ -1262,11 +1268,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04232.html">Exploring Metal Additive Manufacturing in Martian Atmospheric Environments</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
 <td>Zane Mebruer et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04232">2601.04232</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18465.html">Microscale selective laser sintering of Cu nanoparticles with a short-wavelength nanosecond laser</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
-<td>Youwen Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18465">2512.18465</a></td>
 </tr>
 </tbody></table>

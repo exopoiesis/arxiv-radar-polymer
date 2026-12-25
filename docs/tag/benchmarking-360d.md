@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>benchmarking — 360d</h1>
-  <span class="paper-count">177 papers</span>
+  <span class="paper-count">178 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <strong>360d</strong> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a></div></td>
+<td>Durdimurod Durdiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39576.html">PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning</a></div></td>
+<td>Haoran Qin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39576">2612.39576</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37703.html">Economised open path integrals for nuclear momentum distributions</a></div></td>
@@ -1070,11 +1082,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.10726.html">Learning Repetition-Invariant Representations for Polymer Informatics</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
 <td>Yihan Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2505.10726">2505.10726</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12569.html">Data-driven particle dynamics: Structure-preserving coarse-graining for emergent behavior in non-equilibrium systems</a></div><div class="paper-tags"><a href="coarse-grained-360d.html">coarse-grained</a></div></td>
-<td>Quercus Hernandez et al.</td>
-<td><a href="http://arxiv.org/abs/2508.12569">2508.12569</a></td>
 </tr>
 </tbody></table>

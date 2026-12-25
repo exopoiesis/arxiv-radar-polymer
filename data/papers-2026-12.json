@@ -5080,5 +5080,107 @@
    "Microstructure, Morphology & Characterization"
   ],
   "updated": "2026-12-23"
+ },
+ "2612.39576": {
+  "abstract": "While tactile feedback is critical for contact-rich manipulation, scaling tactile robot learning remains bottlenecked by hardware costs, fabrication complexity, and sensor-to-sensor domain gaps that hinder data reuse. We present PrintTac, a low-cost (under USD 35), DIY-reproducible tactile fingertip designed for consistent, scalable multimodal data collection. By coupling an off-the-shelf magnetometer board with a monolithic 3D-printed compliant mechanism, PrintTac replaces cast elastomers with a reproducible flexure, eliminating elastomer mixing, casting, and curing. It can be assembled in five minutes without per-device recalibration and features a modular, quickly replaceable contact tip. Permanent magnets on the rigid contact plate undergo shared 6-DoF rigid-body motion, captured as magnetic-field measurements by three-axis magnetometers. Force-estimation benchmarks show that models trained on a single sensor transfer directly to independently fabricated instances with minimal error. We further integrate PrintTac into an untethered UMI data-collection system that synchronizes tactile signals, visual streams, and ARKit poses onboard a smartphone over Wi-Fi, eliminating the need for a host PC. Real-robot experiments on insertion, grasping, and surface-interaction tasks show that PrintTac-conditioned policies consistently outperform vision-only baselines trained on the same demonstrations. Videos, code, and a hardware guide are available at https://peppasaur.github.io/PrintTac/.",
+  "authors": [
+   "Haoran Qin",
+   "Yunzhi Wu",
+   "Minghui Lin",
+   "Shu Wang",
+   "Anpei Chen"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": "8 pages, 8 figures, 1 table. Project page at https://peppasaur.github.io/PrintTac/",
+  "first_author": "Haoran Qin",
+  "pdf_url": "http://arxiv.org/pdf/2612.39576",
+  "primary_category": "cs.RO",
+  "published": "2026-12-23",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.41050": {
+  "abstract": "This paper investigates a radio-over-fiber (RoF)-based realization of generalized pinching-antenna systems (RoF-GPA) to enable implementation of pinching antennas in high-frequency bands such as the D-band (110--170 GHz). In particular, pinching antennas can create or reconfigure line-of-sight (LoS) links, which is especially beneficial in these high-frequency bands, where LoS propagation often dominates. Nevertheless, conventional dielectric-based pinching-antenna systems can suffer from severe attenuation when passively conveying high-frequency signals along waveguides, making it challenging to exploit the abundant bandwidth in these bands. To address this challenge, RoF-GPAs utilize polymer microwave fibers (PMFs) to carry high-frequency signals over long distances, along which sequentially connected radio units (RUs) and booster units (BUs) can amplify and forward signals. Building on this hardware, large-scale reconfigurability is achieved by selecting an RU to radiate signals at a desired position. For the single-PMF scenario, a closed-form RU-selection policy is derived for the single-user case, while time-division multiple access (TDMA) is adopted for the multi-user case, where optimal RU selection is followed by water-filling power allocation. For the multi-PMF scenario, Dinkelbach's method combined with maximum-ratio transmission (MRT) is leveraged to maximize the spectral efficiency (SE) for the single-user case. When multiple users are served, a weighted minimum mean-square error (WMMSE)-based optimization framework is developed to maximize sum SE, while a zero-forcing (ZF)-based method is also devised to lower computational complexity. Our results show that i) RoF-GPA can outperform fixed-antenna baselines at high frequencies; ii) the nearest RU is not necessarily optimal; and iii) WMMSE and ZF improve sum SE at different computational costs.",
+  "authors": [
+   "Hao Jiang",
+   "Chongjun Ouyang",
+   "Yuanwei Liu",
+   "Zhiguo Ding"
+  ],
+  "categories": [
+   "eess.SP"
+  ],
+  "comment": "13 pages, 11 figures",
+  "first_author": "Hao Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.41050",
+  "primary_category": "eess.SP",
+  "published": "2026-12-24",
+  "tags": [],
+  "title": "Generalized Pinching-Antenna Systems: A Radio-over-Fiber (RoF)-Inspired Framework",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.41062": {
+  "abstract": "Charged porous materials are central to electrochemical energy storage, membrane separations, subsurface transport, and biological tissues, among other systems. In these media, three-dimensional pore geometry and connectivity span multiple length scales alongside nonlinear coupling among fluid, ionic, and electrostatic transport. As a result, connecting nano- and microstructure to macroscopic properties via explicit Onsager closures has remained elusive. Here, we address this challenge by combining large-scale GPU finite-element simulations with asymptotic and dimensional analysis. We perform over 850 three-dimensional continuum simulations spanning 48 periodic architectures (random packings, bicontinuous gyroids, and hierarchical networks) alongside blind tests on four real X-ray tomograms (rocks, beads, and a battery cathode). Across this entire library, transport organizes into five regimes governed by two dimensionless length ratios and the Dukhin number. We provide semi-analytical closure expressions that predict the full Onsager matrix across several orders of magnitude; while the two-lengthscale separation is validated computationally, the closures also reproduce sandstone and nanoporous-membrane trends from the literature. We demonstrate how these closures can be used for electrode inverse design, subsurface rock characterization, and plant xylem transport, opening new avenues for engineering charged porous media.",
+  "authors": [
+   "Ankur Gupta",
+   "Karthik R. Narasimhan"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.flu-dyn",
+   "physics.geo-ph"
+  ],
+  "comment": "16 pages, 3 figures; Supplementary Information (20 pages) included as ancillary file si.pdf",
+  "first_author": "Ankur Gupta",
+  "pdf_url": "http://arxiv.org/pdf/2612.41062",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-24",
+  "tags": [
+   "inverse-design",
+   "polymer-morphology"
+  ],
+  "title": "Transport closures for charged porous materials",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.41076": {
+  "abstract": "Many real materials such as porous rocks, polymers, biological tissues, and layered composites do not conduct heat instantly as classical Fourier theory predicts. Instead, their temperature evolution depends on past history and is modeled by partial di erential equations (PDEs) with Caputo, mobile/immobile, tempered, or general convolution-type time derivatives. In experimental science and engineering, we frequently face the inverse problem: we know the form of the heat equation and record temperature or ux at a sensor, and we want to recover an unknown time-dependent reaction rate q(t) or an internal heat source f(t). While the mathematical theory of these inverse problems is rich and active, researchers have lacked a lightweight, general-purpose software library to solve them without writing custom code for every kernel and boundary condition. In this paper, we present invheat (v0.1.2), a pure-Python (NumPy/SciPy) package for direct and inverse 1D classical and nonlocal-in-time heat equations focused on time dependent coe cients and sources. The package handles ve memory-kernel families, arbi trary linear boundary conditions (Dirichlet, Neumann, Robin), and seven time-series sensor observation types (interior point, weighted spatial integral, boundary temperatures, bound ary uxes, and custom linear functionals). Exact gradients of the Tikhonov-regularized mis t functional are computed in just two O(Nx) tridiagonal PDE sweeps one forward in time and one backward discrete adjoint sweep avoiding slow nite-di erence sensitiv ity loops. We verify invheat against exact analytical benchmarks across multiple kernels, noisy measurements, and simultaneous two-sensor recovery of (q(t),f(t)). Source code, tu torials, and interactive notebooks are freely available at https://github.com/durdiev15/ inverse_pde_solver.",
+  "authors": [
+   "Durdimurod Durdiev",
+   "Halim Turdiev",
+   "Dilshod Durdiev"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Durdimurod Durdiev",
+  "pdf_url": "http://arxiv.org/pdf/2612.41076",
+  "primary_category": "math.NA",
+  "published": "2026-12-24",
+  "tags": [
+   "benchmarking",
+   "composites"
+  ],
+  "title": "invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-24"
  }
 }

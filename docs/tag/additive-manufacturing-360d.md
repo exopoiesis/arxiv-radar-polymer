@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">191 papers</span>
+  <span class="paper-count">189 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1148,17 +1148,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00073.html">Non-Contact and Non-Destructive Detection of Structural Defects in Bioprinted Constructs Using Video-Based Vibration Analysis</a></div><div class="paper-tags"><a href="extrusion-360d.html">extrusion</a> · <a href="hydrogels-360d.html">hydrogels</a></div></td>
 <td>Md Anisur Rahman et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00073">2601.00073</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18465.html">Microscale selective laser sintering of Cu nanoparticles with a short-wavelength nanosecond laser</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
-<td>Youwen Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18465">2512.18465</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23612.html">High-resolution 3D-printed plastic scintillators with tertiary dye</a></div><div class="paper-tags"><a href="polymerization-360d.html">polymerization</a></div></td>
-<td>Chandler Moore et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23612">2512.23612</a></td>
 </tr>
 </tbody></table>

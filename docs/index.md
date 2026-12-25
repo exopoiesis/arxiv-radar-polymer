@@ -5,15 +5,33 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-24._
+_Updated 2026-12-25._
 
-**3989** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3993** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41050.html">Generalized Pinching-Antenna Systems: A Radio-over-Fiber (RoF)-Inspired Framework</a></div></td>
+<td>Hao Jiang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41050">2612.41050</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41062.html">Transport closures for charged porous materials</a></div><div class="paper-tags"><a href="tag/inverse-design-30d.html">inverse-design</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Ankur Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41062">2612.41062</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/composites-30d.html">composites</a></div></td>
+<td>Durdimurod Durdiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38269.html">Chemically sustained turbulence in active emulsions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
@@ -61,6 +79,12 @@ _Updated 2026-12-24._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39216.html">Luttinger&#x27;s theorem and bipolaron phase separation in the adiabatic Holstein model</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
 <td>Matheus de Sousa</td>
 <td><a href="http://arxiv.org/abs/2612.39216">2612.39216</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39576.html">PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Haoran Qin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39576">2612.39576</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -169,29 +193,5 @@ _Updated 2026-12-24._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34966.html">Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a></div></td>
 <td>Jun-Yang Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.34966">2612.34966</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="tag/selfies-30d.html">selfies</a></div></td>
-<td>Emilio Vital Brazil et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35275.html">Architecting water into silicon and silica</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Manfred May et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35275">2612.35275</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35278.html">Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>David Beyer</td>
-<td><a href="http://arxiv.org/abs/2612.35278">2612.35278</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/composites-30d.html">composites</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/nanocomposites-30d.html">nanocomposites</a></div></td>
-<td>Sri Maddukuri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
 </tr>
 </tbody></table>

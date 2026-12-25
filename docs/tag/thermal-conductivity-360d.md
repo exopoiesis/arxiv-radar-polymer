@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>thermal-conductivity — 360d</h1>
-  <span class="paper-count">53 papers</span>
+  <span class="paper-count">52 papers</span>
   <nav class="window-nav"><a href="thermal-conductivity-7d.html">7d</a> <a href="thermal-conductivity-30d.html">30d</a> <a href="thermal-conductivity-90d.html">90d</a> <strong>360d</strong> <a href="thermal-conductivity-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -326,11 +326,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02715.html">Uncooled low-noise thin-film optomechanical resonator for thermal sensing on lithium niobate</a></div><div class="paper-tags"><a href="membranes-360d.html">membranes</a></div></td>
 <td>Yue Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02715">2601.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18465.html">Microscale selective laser sintering of Cu nanoparticles with a short-wavelength nanosecond laser</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Youwen Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18465">2512.18465</a></td>
 </tr>
 </tbody></table>
