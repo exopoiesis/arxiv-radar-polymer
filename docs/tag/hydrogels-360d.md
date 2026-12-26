@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>hydrogels — 360d</h1>
-  <span class="paper-count">92 papers</span>
+  <span class="paper-count">91 papers</span>
   <nav class="window-nav"><a href="hydrogels-7d.html">7d</a> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <strong>360d</strong> <a href="hydrogels-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -560,11 +560,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00073.html">Non-Contact and Non-Destructive Detection of Structural Defects in Bioprinted Constructs Using Video-Based Vibration Analysis</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="extrusion-360d.html">extrusion</a></div></td>
 <td>Md Anisur Rahman et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00073">2601.00073</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.18002.html">Deformation and organization of droplet-encapsulated soft beads</a></div><div class="paper-tags"><a href="rheology-360d.html">rheology</a></div></td>
-<td>Shunsuke Saita et al.</td>
-<td><a href="http://arxiv.org/abs/2511.18002">2511.18002</a></td>
 </tr>
 </tbody></table>

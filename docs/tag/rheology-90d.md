@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>rheology — 90d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="rheology-7d.html">7d</a> <a href="rheology-30d.html">30d</a> <strong>90d</strong> <a href="rheology-360d.html">360d</a> <a href="rheology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39700.html">Polydispersity sets the yield threshold as activity carries it from glass to jamming</a></div><div class="paper-tags"><a href="glass-transition-90d.html">glass-transition</a></div></td>
+<td>Amir Shee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39700">2612.39700</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="mechanical-properties-90d.html">mechanical-properties</a></div></td>

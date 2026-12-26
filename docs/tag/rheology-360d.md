@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39700.html">Polydispersity sets the yield threshold as activity carries it from glass to jamming</a></div><div class="paper-tags"><a href="glass-transition-360d.html">glass-transition</a></div></td>
+<td>Amir Shee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39700">2612.39700</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="mechanical-properties-360d.html">mechanical-properties</a></div></td>
 <td>Robert A. Campbell et al.</td>
@@ -722,11 +728,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02127.html">Beyond the Static Kuhn Length: Conformational Substructures and Relaxation Dynamics in Flexible Chains</a></div></td>
 <td>José A. Martins</td>
 <td><a href="http://arxiv.org/abs/2601.02127">2601.02127</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.18002.html">Deformation and organization of droplet-encapsulated soft beads</a></div><div class="paper-tags"><a href="hydrogels-360d.html">hydrogels</a></div></td>
-<td>Shunsuke Saita et al.</td>
-<td><a href="http://arxiv.org/abs/2511.18002">2511.18002</a></td>
 </tr>
 </tbody></table>

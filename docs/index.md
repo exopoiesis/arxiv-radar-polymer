@@ -5,15 +5,27 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-25._
+_Updated 2026-12-26._
 
-**3993** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**4000** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40153.html">Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Satoru Hayami et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40153">2612.40153</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40800.html">The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Ivano Colombaro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40800">2612.40800</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41050.html">Generalized Pinching-Antenna Systems: A Radio-over-Fiber (RoF)-Inspired Framework</a></div></td>
@@ -82,9 +94,39 @@ _Updated 2026-12-25._
 </tr>
 <tr class="paper">
 <td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39460.html">When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>João F. C. Mota et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39460">2612.39460</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39561.html">Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Muhittin Mungan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39561">2612.39561</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39576.html">PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
 <td>Haoran Qin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39576">2612.39576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39700.html">Polydispersity sets the yield threshold as activity carries it from glass to jamming</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
+<td>Amir Shee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39700">2612.39700</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39888.html">Mansfield&#x27;s Backbiting Method is Ergodic on Lattice Boxes</a></div></td>
+<td>Jason Cantarella et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39888">2612.39888</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39986.html">Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
+<td>Jann van der Meer</td>
+<td><a href="http://arxiv.org/abs/2612.39986">2612.39986</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -151,47 +193,5 @@ _Updated 2026-12-25._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37921.html">Thermally Insulating Clay-Polymer Hybrid Aerogel with Hierarchical Structural Anisotropy</a></div><div class="paper-tags"><a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
 <td>Sudeshna Sahoo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37921">2612.37921</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37931.html">Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields</a></div><div class="paper-tags"><a href="tag/mlff-30d.html">mlff</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Joshua Futterer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37931">2612.37931</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26766.html">gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Shang-Chih Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26766">2612.26766</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34574.html">openMOSCED: A Predictive Open-Source Group-Contribution Model for Neutral Molecules and Ionic Liquids</a></div></td>
-<td>Simon Müller et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34574">2612.34574</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34615.html">A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Gehao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34615">2612.34615</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34792.html">Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Uddhav Venkatesh et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34792">2612.34792</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34813.html">Efficient approximation of fractional integrals via Chebyshev approximation of the kernel with exponential sums</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Kai Diethelm et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34813">2612.34813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34966.html">Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a></div></td>
-<td>Jun-Yang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34966">2612.34966</a></td>
 </tr>
 </tbody></table>

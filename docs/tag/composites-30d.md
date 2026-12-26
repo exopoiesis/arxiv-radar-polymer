@@ -17,6 +17,12 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40153.html">Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Satoru Hayami et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40153">2612.40153</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a></div></td>
 <td>Durdimurod Durdiev et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
@@ -116,11 +122,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01854.html">Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Fernando A. Assis et al.</td>
 <td><a href="http://arxiv.org/abs/2612.01854">2612.01854</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34310.html">Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements</a></div><div class="paper-tags"><a href="benchmarking-30d.html">benchmarking</a> · <a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Kanhaiya Lal Chaurasiya et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34310">2611.34310</a></td>
 </tr>
 </tbody></table>

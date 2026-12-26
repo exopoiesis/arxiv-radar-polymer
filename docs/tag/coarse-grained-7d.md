@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>coarse-grained — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38616.html">Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability</a></div></td>
 <td>Baruch Meerson et al.</td>
 <td><a href="http://arxiv.org/abs/2612.38616">2612.38616</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39986.html">Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions</a></div></td>
+<td>Jann van der Meer</td>
+<td><a href="http://arxiv.org/abs/2612.39986">2612.39986</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -56,17 +62,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32244.html">Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch</a></div></td>
 <td>Hanchun Wang</td>
 <td><a href="http://arxiv.org/abs/2612.32244">2612.32244</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30862.html">How coarse graining hides irreversibility, and how to recover it</a></div></td>
-<td>Diego Rengifo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30862">2612.30862</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31762.html">\textit{In silico} synthesis of microgels in spherical confinement: gelation kinetics and structure</a></div></td>
-<td>Subhadip Biswas et al.</td>
-<td><a href="http://arxiv.org/abs/2612.31762">2612.31762</a></td>
 </tr>
 </tbody></table>

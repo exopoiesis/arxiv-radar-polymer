@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39700.html">Polydispersity sets the yield threshold as activity carries it from glass to jamming</a></div><div class="paper-tags"><a href="glass-transition-30d.html">glass-transition</a></div></td>
+<td>Amir Shee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39700">2612.39700</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Robert A. Campbell et al.</td>
@@ -56,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36270.html">Shear-Banding Driven by Dynamic Associations in Soft Particle Glasses</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Maddalena Mattiello et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36270">2611.36270</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34194.html">Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology</a></div><div class="paper-tags"><a href="mechanical-properties-30d.html">mechanical-properties</a> · <a href="polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Koduvayur A. Ramya et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34194">2611.34194</a></td>
 </tr>
 </tbody></table>

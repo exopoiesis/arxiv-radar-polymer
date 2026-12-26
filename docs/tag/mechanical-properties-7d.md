@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40800.html">The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws</a></div></td>
+<td>Ivano Colombaro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40800">2612.40800</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38652.html">An adaptive entropy-weighted sequential quadratic Hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography</a></div></td>
@@ -26,6 +32,12 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38921.html">Fluid-Structure interaction for a fully deformable Viscoelastic Shell: Well-posedness in critical Besov spaces</a></div></td>
 <td>Dominic Breit et al.</td>
 <td><a href="http://arxiv.org/abs/2612.38921">2612.38921</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39460.html">When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures</a></div></td>
+<td>João F. C. Mota et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39460">2612.39460</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -110,11 +122,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32588.html">Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization</a></div></td>
 <td>Bibekananda Datta et al.</td>
 <td><a href="http://arxiv.org/abs/2612.32588">2612.32588</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="polymer-morphology-7d.html">polymer-morphology</a> · <a href="thermal-conductivity-7d.html">thermal-conductivity</a></div></td>
-<td>Alexandre Sac-Morane et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
 </tr>
 </tbody></table>

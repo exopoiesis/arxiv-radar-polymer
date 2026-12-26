@@ -5081,6 +5081,57 @@
   ],
   "updated": "2026-12-23"
  },
+ "2612.39460": {
+  "abstract": "Scientific cameras are designed for good images, yet they are increasingly used to measure physical parameters, e.g., the viscosity of a liquid or thermal diffusivity. For a linear sensor and a stationary Gaussian scene with a parameter that leaves a local trace in it, we compute in closed form the amount of Fisher information retained by $K$ image-optimal measurements. When the parameter varies little across scenes, the fraction of the information they retain is below $K/N$, where $N$ is the number of image pixels: these measurements keep the spatial frequencies where the scene varies most, whereas the parameter's information lies mostly where the scene varies least. A micromirror camera counts each photon at most once, with equal weight, so each value it digitizes (a read-out) loses what distinguishes the photons it sums, which is how differently their arrival rates respond to the parameter. We show that the best codes are binary masks that select pixels and times by this response, and that splitting an exposure's pixels among codes never adds information on a single parameter. In a simulated shaken liquid of which only the relaxation time is unknown, such codes, if designed at its true value, retain 46% of the information on it with 6 read-outs, against 0.06% for 6 video frames and at most 12% for image-optimal codes. Codes that integrate the weak form of candidate laws tell viscous from viscoelastic liquids in 97% of trials with 120 read-outs, against 55% and 53% for fixed and random codes.",
+  "authors": [
+   "João F. C. Mota",
+   "Shubham Saxena",
+   "Filipe Vilela"
+  ],
+  "categories": [
+   "eess.SP",
+   "cs.IT",
+   "eess.IV"
+  ],
+  "comment": "13 pages, 3 figures, 2 tables",
+  "first_author": "João F. C. Mota",
+  "pdf_url": "http://arxiv.org/pdf/2612.39460",
+  "primary_category": "eess.SP",
+  "published": "2026-12-23",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39561": {
+  "abstract": "We study stress relaxation in an elastoplastic model of an amorphous solid under mechanical deformations by shear strain. We find that under a change of the strain loading, the stress response can exhibit non-monotonic behavior, familiar from the Kovacs effect for the volume relaxation of polymer melts under variation of temperature. We formulate a mean-field version of our elastoplastic plastic model that reproduces key features of the stress relaxation and carry out a detailed theoretical analysis. The change of the control variable of the Kovacs protocol from temperature to mechanical deformation introduces a subtle dynamics between the triggering of plastic events by thermal avalanches and the alteration of local loading conditions that accompany them. These findings implicate the tensorial aspect of the loading as a key ingredient of the relaxation process. Our analysis of the mean-field model demonstrates how the stress relaxation and alteration of loading conditions change the microstructure of the material, thereby encoding a memory of the deformation history. We show how the microstructure in turn shapes the stress response, thereby making it possible to infer some structural properties from the bulk response. The co-evolution of local loading conditions and plastic activity bears features that are characteristic of the notion of directed aging, introduced recently.",
+  "authors": [
+   "Muhittin Mungan",
+   "Damien Vandembroucq"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "44 pages, 17 figures, this is the theoretical counterpart of a concurrent companion paper containing experimental results",
+  "first_author": "Muhittin Mungan",
+  "pdf_url": "http://arxiv.org/pdf/2612.39561",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-23",
+  "tags": [
+   "polymer-morphology"
+  ],
+  "title": "Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
  "2612.39576": {
   "abstract": "While tactile feedback is critical for contact-rich manipulation, scaling tactile robot learning remains bottlenecked by hardware costs, fabrication complexity, and sensor-to-sensor domain gaps that hinder data reuse. We present PrintTac, a low-cost (under USD 35), DIY-reproducible tactile fingertip designed for consistent, scalable multimodal data collection. By coupling an off-the-shelf magnetometer board with a monolithic 3D-printed compliant mechanism, PrintTac replaces cast elastomers with a reproducible flexure, eliminating elastomer mixing, casting, and curing. It can be assembled in five minutes without per-device recalibration and features a modular, quickly replaceable contact tip. Permanent magnets on the rigid contact plate undergo shared 6-DoF rigid-body motion, captured as magnetic-field measurements by three-axis magnetometers. Force-estimation benchmarks show that models trained on a single sensor transfer directly to independently fabricated instances with minimal error. We further integrate PrintTac into an untethered UMI data-collection system that synchronizes tactile signals, visual streams, and ARKit poses onboard a smartphone over Wi-Fi, eliminating the need for a host PC. Real-robot experiments on insertion, grasping, and surface-interaction tasks show that PrintTac-conditioned policies consistently outperform vision-only baselines trained on the same demonstrations. Videos, code, and a hardware guide are available at https://peppasaur.github.io/PrintTac/.",
   "authors": [
@@ -5106,6 +5157,124 @@
    "Informatics & Data Infrastructure"
   ],
   "updated": "2026-12-23"
+ },
+ "2612.39700": {
+  "abstract": "Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide range of self-propulsion strength, we show that the size distribution enters predominantly through the athermal jamming density, which is set by a single variable combining width and skewness. Measured from this density, the yield stresses and onsets of all mixtures nearly collapse at each activity. Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\\mathrm{Pe}_c \\approx 4$. We explain the universal yield stresses and onsets, as well as the crossover $\\mathrm{Pe}_c$, with a microscopic cage-energy theory balancing free-volume caging and compressed-contact elasticity against thermal and active fluctuations.",
+  "authors": [
+   "Amir Shee",
+   "Haicen Yue"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "15 pages, 8 figures",
+  "first_author": "Amir Shee",
+  "pdf_url": "http://arxiv.org/pdf/2612.39700",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-23",
+  "tags": [
+   "glass-transition",
+   "rheology"
+  ],
+  "title": "Polydispersity sets the yield threshold as activity carries it from glass to jamming",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39888": {
+  "abstract": "Hamiltonian paths and cycles on lattice regions are a classical model for dense polymer melts. In this paper, we provide a theoretical underpinning for algorithms which sample these configurations by proving that Mansfield's backbiting moves are ergodic on Hamiltonian paths in $a \\times b \\times c$ boxes in the cubic lattice as long as two of the dimensions are at least six and the third is even. This answers an old mathematical question and provides a new ergodicity proof for a physically relevant model. The proof combines a surprisingly easy inductive step requiring only a few pages of mathematics with a surprisingly hard base case requiring a lengthy computer-assisted proof. Our result justifies the use of backbiting samplers for confined self-avoiding chains and rings.",
+  "authors": [
+   "Jason Cantarella",
+   "Seth Nelson"
+  ],
+  "categories": [
+   "math.CO",
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "18 pages, 6 figures. Replication bundle and Lean proof of key lemma at https://doi.org/10.5281/zenodo.25578418",
+  "first_author": "Jason Cantarella",
+  "pdf_url": "http://arxiv.org/pdf/2612.39888",
+  "primary_category": "math.CO",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Mansfield's Backbiting Method is Ergodic on Lattice Boxes",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39986": {
+  "abstract": "Quantifying dissipation from partially observed trajectories via lower bounds on total entropy production is a central problem in stochastic thermodynamics and thermodynamic inference. For partially observed Markov networks, two distinct estimates arise from the thermodynamic uncertainty relation (TUR) and the observed time asymmetry in the sequence of transitions and waiting times. To determine which estimator performs better, we first formulate a tightened TUR for partially observed networks by optimizing over hidden currents. The resulting coarse-grained (or contracted) pseudo-entropy-production bound admits an electrical-network interpretation, quantifies the limits of inferring entropy production from visible currents, and vanishes when the observed currents stall. Second, we show that the observed-transition estimator is at least as strong as the TUR to leading order near equilibrium, corroborating why counterexamples lie far from equilibrium. Conversely, we construct an analytical example showing that far from equilibrium this ordering can be reversed by an arbitrarily large factor. In this example, the TUR outperforms the observed-transition estimator substantially, but recovers only a small fraction of the total dissipation. This finding also demonstrates that relative comparisons between estimators need not reflect their absolute performance.",
+  "authors": [
+   "Jann van der Meer"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "12 pages main text, 30 pages total including appendices",
+  "first_author": "Jann van der Meer",
+  "pdf_url": "http://arxiv.org/pdf/2612.39986",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-23",
+  "tags": [
+   "coarse-grained"
+  ],
+  "title": "Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.40153": {
+  "abstract": "We demonstrate that shear elasticity can probe hidden quadrupolar fluctuations in a two-sublattice $XY$-spin antiferromagnet without lowering the structural point-group symmetry. Antiferromagnetic order couples transverse staggered fluctuations to a uniform composite response with electric-quadrupole symmetry. Monte Carlo simulations show that this response grows with decreasing easy-axis anisotropy while the primary order remains robust. A magnetic field enhances or suppresses the response when applied parallel or perpendicular to the ordered moments, respectively. We establish a quantitative relation between the transverse staggered magnetic susceptibility and shear-elastic softening, providing a route to detecting hidden quadrupolar fluctuations without independent quadrupolar order.",
+  "authors": [
+   "Satoru Hayami",
+   "Rikuto Oiwa"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": "5 pages, 3 figures",
+  "first_author": "Satoru Hayami",
+  "pdf_url": "http://arxiv.org/pdf/2612.40153",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-24",
+  "tags": [
+   "composites",
+   "monte-carlo"
+  ],
+  "title": "Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.40800": {
+  "abstract": "Classical Bessel media provide exact passive memory laws for radial diffusion and viscoelastic damping, yet their rigid structure locks high-frequency square-root responses to fixed low-frequency exponents. We demonstrate that these media represent a symmetric trajectory within a broader two-parameter 'confluent Kelvin atlas', derived from the exact connection between modified Bessel functions and Tricomi's confluent hypergeometric function. Off-trajectory Tricomi ratios deform the Kelvin dissipation profile, decoupling the low-frequency memory exponent while preserving the universal high-frequency square-root onset. We derive the asymptotic structure of this deformation, clarify generalized loss factor sign conventions, and provide numerical illustrations of generalized Kelvin profiles and atlas geometry. Finally, we distinguish the Bessel passivity certificate from the broader off-trajectory Stieltjes problem, outlining a route toward full two-edge Gauss-hypergeometric generalizations.",
+  "authors": [
+   "Ivano Colombaro",
+   "Marc Tudela-Pi"
+  ],
+  "categories": [
+   "math-ph"
+  ],
+  "comment": "12 pages, 1 figure",
+  "first_author": "Ivano Colombaro",
+  "pdf_url": "http://arxiv.org/pdf/2612.40800",
+  "primary_category": "math-ph",
+  "published": "2026-12-24",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws",
+  "topics": [
+   "Property Prediction & QSPR"
+  ],
+  "updated": "2026-12-24"
  },
  "2612.41050": {
   "abstract": "This paper investigates a radio-over-fiber (RoF)-based realization of generalized pinching-antenna systems (RoF-GPA) to enable implementation of pinching antennas in high-frequency bands such as the D-band (110--170 GHz). In particular, pinching antennas can create or reconfigure line-of-sight (LoS) links, which is especially beneficial in these high-frequency bands, where LoS propagation often dominates. Nevertheless, conventional dielectric-based pinching-antenna systems can suffer from severe attenuation when passively conveying high-frequency signals along waveguides, making it challenging to exploit the abundant bandwidth in these bands. To address this challenge, RoF-GPAs utilize polymer microwave fibers (PMFs) to carry high-frequency signals over long distances, along which sequentially connected radio units (RUs) and booster units (BUs) can amplify and forward signals. Building on this hardware, large-scale reconfigurability is achieved by selecting an RU to radiate signals at a desired position. For the single-PMF scenario, a closed-form RU-selection policy is derived for the single-user case, while time-division multiple access (TDMA) is adopted for the multi-user case, where optimal RU selection is followed by water-filling power allocation. For the multi-PMF scenario, Dinkelbach's method combined with maximum-ratio transmission (MRT) is leveraged to maximize the spectral efficiency (SE) for the single-user case. When multiple users are served, a weighted minimum mean-square error (WMMSE)-based optimization framework is developed to maximize sum SE, while a zero-forcing (ZF)-based method is also devised to lower computational complexity. Our results show that i) RoF-GPA can outperform fixed-antenna baselines at high frequencies; ii) the nearest RU is not necessarily optimal; and iii) WMMSE and ZF improve sum SE at different computational costs.",

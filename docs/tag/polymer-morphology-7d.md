@@ -22,15 +22,15 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.41062">2612.41062</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39561.html">Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect</a></div></td>
+<td>Muhittin Mungan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39561">2612.39561</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37530.html">CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images</a></div><div class="paper-tags"><a href="tem-7d.html">tem</a></div></td>
 <td>Ethan T. Xiong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37530">2612.37530</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30346.html">Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a> · <a href="thermal-conductivity-7d.html">thermal-conductivity</a></div></td>
-<td>Alexandre Sac-Morane et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30346">2612.30346</a></td>
 </tr>
 </tbody></table>

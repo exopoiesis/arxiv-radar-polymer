@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>coarse-grained — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">29 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <strong>30d</strong> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <a href="coarse-grained-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38616.html">Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability</a></div></td>
 <td>Baruch Meerson et al.</td>
 <td><a href="http://arxiv.org/abs/2612.38616">2612.38616</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39986.html">Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions</a></div></td>
+<td>Jann van der Meer</td>
+<td><a href="http://arxiv.org/abs/2612.39986">2612.39986</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -182,29 +188,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02813.html">Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown</a></div></td>
 <td>Pratik Khandagale et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02813">2612.02813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33569.html">Noise-induced Extinction in Hierarchical Food Webs</a></div></td>
-<td>Varun Nevash et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33569">2611.33569</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33740.html">Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit</a></div></td>
-<td>Xiangting Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33740">2611.33740</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33807.html">Controlling truncation errors in loop tensor network renormalization</a></div></td>
-<td>Rikuto Fushio et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33807">2611.33807</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33988.html">Exploring Physical Mechanisms Underlying the Emergence of Collective Order</a></div></td>
-<td>Yitong Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33988">2611.33988</a></td>
 </tr>
 </tbody></table>
