@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>extrusion — 360d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><a href="extrusion-7d.html">7d</a> <a href="extrusion-30d.html">30d</a> <a href="extrusion-90d.html">90d</a> <strong>360d</strong> <a href="extrusion-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,17 +98,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.24970.html">Trichome entanglement enhances damage tolerance in microstructured biocomposites</a></div><div class="paper-tags"><a href="composites-360d.html">composites</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
 <td>Israel Kellersztein et al.</td>
 <td><a href="http://arxiv.org/abs/2510.24970">2510.24970</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24905.html">One-Shot Camera-Based Extrusion Optimization for High Speed Fused Filament Fabrication</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a></div></td>
-<td>Yufan Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24905">2512.24905</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00073.html">Non-Contact and Non-Destructive Detection of Structural Defects in Bioprinted Constructs Using Video-Based Vibration Analysis</a></div><div class="paper-tags"><a href="additive-manufacturing-360d.html">additive-manufacturing</a> · <a href="hydrogels-360d.html">hydrogels</a></div></td>
-<td>Md Anisur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00073">2601.00073</a></td>
 </tr>
 </tbody></table>

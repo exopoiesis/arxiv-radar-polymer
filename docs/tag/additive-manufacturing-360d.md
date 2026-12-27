@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">189 papers</span>
+  <span class="paper-count">187 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1136,17 +1136,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00384.html">Engineering Attack Vectors and Detecting Anomalies in Additive Manufacturing</a></div></td>
 <td>Md Mahbub Hasan et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00384">2601.00384</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24905.html">One-Shot Camera-Based Extrusion Optimization for High Speed Fused Filament Fabrication</a></div><div class="paper-tags"><a href="extrusion-360d.html">extrusion</a></div></td>
-<td>Yufan Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24905">2512.24905</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00073.html">Non-Contact and Non-Destructive Detection of Structural Defects in Bioprinted Constructs Using Video-Based Vibration Analysis</a></div><div class="paper-tags"><a href="extrusion-360d.html">extrusion</a> · <a href="hydrogels-360d.html">hydrogels</a></div></td>
-<td>Md Anisur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00073">2601.00073</a></td>
 </tr>
 </tbody></table>
