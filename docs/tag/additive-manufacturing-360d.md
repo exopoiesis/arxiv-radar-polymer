@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">187 papers</span>
+  <span class="paper-count">186 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1130,11 +1130,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.09803.html">Enhancement of plastic deformation in ultrasound-assisted cold spray of tungsten: a molecular dynamics study</a></div></td>
 <td>Md Tusher Ahmed et al.</td>
 <td><a href="http://arxiv.org/abs/2510.09803">2510.09803</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00384.html">Engineering Attack Vectors and Detecting Anomalies in Additive Manufacturing</a></div></td>
-<td>Md Mahbub Hasan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00384">2601.00384</a></td>
 </tr>
 </tbody></table>

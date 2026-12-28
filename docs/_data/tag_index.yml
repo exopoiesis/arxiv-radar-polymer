@@ -36,11 +36,11 @@
   total: 213
   group: simulation
 - name: glass-transition
-  count: 9
+  count: 8
   total: 162
   group: properties
 - name: hydrogels
-  count: 9
+  count: 8
   total: 183
   group: applications
 - name: thermal-conductivity
@@ -71,18 +71,14 @@
   count: 4
   total: 65
   group: sustainability
-- name: polymerization
-  count: 4
-  total: 56
-  group: synthesis
-- name: gnn
-  count: 3
-  total: 39
-  group: representation
 - name: mlff
   count: 3
   total: 57
   group: simulation
+- name: polymerization
+  count: 3
+  total: 56
+  group: synthesis
 - name: soft-matter
   count: 3
   total: 86
@@ -95,6 +91,10 @@
   count: 2
   total: 24
   group: properties
+- name: gnn
+  count: 2
+  total: 39
+  group: representation
 - name: tem
   count: 2
   total: 29

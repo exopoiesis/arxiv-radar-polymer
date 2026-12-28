@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>composites — 360d</h1>
-  <span class="paper-count">163 papers</span>
+  <span class="paper-count">162 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <strong>360d</strong> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -986,11 +986,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.16740.html">EFT meets CFT: Multiloop renormalization of higher-dimensional operators in general $φ^4$ theories</a></div></td>
 <td>Johan Henriksson et al.</td>
 <td><a href="http://arxiv.org/abs/2511.16740">2511.16740</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.07579.html">Homogenization with Guaranteed Bounds via Primal-Dual Physically Informed Neural Networks</a></div><div class="paper-tags"><a href="multiscale-modeling-360d.html">multiscale-modeling</a></div></td>
-<td>Liya Gaynutdinova et al.</td>
-<td><a href="http://arxiv.org/abs/2509.07579">2509.07579</a></td>
 </tr>
 </tbody></table>
