@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>phase-separation — 90d</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">65 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <strong>90d</strong> <a href="phase-separation-360d.html">360d</a> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div></td>
+<td>Ryuta Ito et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42656">2612.42656</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="composites-90d.html">composites</a></div></td>
+<td>Mrityunjay Kothari</td>
+<td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38269.html">Chemically sustained turbulence in active emulsions</a></div></td>

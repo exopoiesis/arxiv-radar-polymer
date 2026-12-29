@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42726.html">Drift-Wave Turbulence in Strongly Coupled Dusty Plasma</a></div></td>
+<td>Sandesh Darjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42726">2612.42726</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42187.html">Global well-posedness and optimal decay rates for the three-dimensional compressible viscoelastic two-fluid system</a></div></td>
+<td>Yong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42187">2612.42187</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40800.html">The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws</a></div></td>
@@ -62,29 +74,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37721.html">Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy</a></div><div class="paper-tags"><a href="hydrogels-7d.html">hydrogels</a></div></td>
 <td>Alejandro O. Chara et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37721">2612.37721</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34615.html">A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a></div></td>
-<td>Gehao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34615">2612.34615</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34813.html">Efficient approximation of fractional integrals via Chebyshev approximation of the kernel with exponential sums</a></div></td>
-<td>Kai Diethelm et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34813">2612.34813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a> · <a href="composites-7d.html">composites</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="nanocomposites-7d.html">nanocomposites</a></div></td>
-<td>Sri Maddukuri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35920.html">Algebraic flux correction and jump stabilization on the nonconforming Rannacher-Turek element: a conforming reconstruction for a bounded field and for the smoothness sensor</a></div><div class="paper-tags"><a href="benchmarking-7d.html">benchmarking</a></div></td>
-<td>Abderrahim Ouazzi</td>
-<td><a href="http://arxiv.org/abs/2612.35920">2612.35920</a></td>
 </tr>
 </tbody></table>

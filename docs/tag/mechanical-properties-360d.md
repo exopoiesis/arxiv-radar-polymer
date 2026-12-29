@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42726.html">Drift-Wave Turbulence in Strongly Coupled Dusty Plasma</a></div></td>
+<td>Sandesh Darjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42726">2612.42726</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42187.html">Global well-posedness and optimal decay rates for the three-dimensional compressible viscoelastic two-fluid system</a></div></td>
+<td>Yong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42187">2612.42187</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40800.html">The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws</a></div></td>
 <td>Ivano Colombaro et al.</td>
@@ -3038,17 +3050,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02142.html">Spectral Analysis of Weighted Weyl Fractional Operators: Aging, Infinite Memory, and the Amnesia Effect</a></div></td>
 <td>Gustavo Dorrego</td>
 <td><a href="http://arxiv.org/abs/2601.02142">2601.02142</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.08291.html">Anomalous diffusion in coupled viscoelastic media: A fractional Langevin equation approach</a></div></td>
-<td>Chan Lim et al.</td>
-<td><a href="http://arxiv.org/abs/2507.08291">2507.08291</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00934.html">A new partial differential nonlinear system containing quasivariational and parabolic variational inequalities and its application</a></div></td>
-<td>Wei Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00934">2601.00934</a></td>
 </tr>
 </tbody></table>

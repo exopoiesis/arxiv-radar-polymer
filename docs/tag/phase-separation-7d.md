@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>phase-separation — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <a href="phase-separation-360d.html">360d</a> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div></td>
+<td>Ryuta Ito et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42656">2612.42656</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a></div></td>
+<td>Mrityunjay Kothari</td>
+<td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38269.html">Chemically sustained turbulence in active emulsions</a></div></td>
@@ -44,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37614.html">Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying</a></div><div class="paper-tags"><a href="spectroscopy-7d.html">spectroscopy</a></div></td>
 <td>Cheng-Chu Chung et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37614">2612.37614</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35278.html">Beyond Mean-Field Charge Regulation in Weak Polyelectrolytes</a></div></td>
-<td>David Beyer</td>
-<td><a href="http://arxiv.org/abs/2612.35278">2612.35278</a></td>
 </tr>
 </tbody></table>

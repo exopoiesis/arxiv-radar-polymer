@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>benchmarking — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <a href="benchmarking-360d.html">360d</a> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,23 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37703.html">Economised open path integrals for nuclear momentum distributions</a></div></td>
 <td>Hengtai Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37703">2612.37703</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26766.html">gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite</a></div></td>
-<td>Shang-Chih Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26766">2612.26766</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35275.html">Architecting water into silicon and silica</a></div><div class="paper-tags"><a href="additive-manufacturing-7d.html">additive-manufacturing</a></div></td>
-<td>Manfred May et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35275">2612.35275</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35920.html">Algebraic flux correction and jump stabilization on the nonconforming Rannacher-Turek element: a conforming reconstruction for a bounded field and for the smoothness sensor</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
-<td>Abderrahim Ouazzi</td>
-<td><a href="http://arxiv.org/abs/2612.35920">2612.35920</a></td>
 </tr>
 </tbody></table>

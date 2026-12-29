@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="phase-separation-7d.html">phase-separation</a></div></td>
+<td>Mrityunjay Kothari</td>
+<td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40153.html">Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking</a></div><div class="paper-tags"><a href="monte-carlo-7d.html">monte-carlo</a></div></td>
 <td>Satoru Hayami et al.</td>
@@ -28,21 +34,15 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41212.html">Reactivation of Forbidden Patterns in Parrondian Chaotic Maps</a></div></td>
+<td>Marcelo S. Souza et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41212">2612.41212</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38328.html">Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks</a></div><div class="paper-tags"><a href="monte-carlo-7d.html">monte-carlo</a></div></td>
 <td>Quoc Bao Bo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.38328">2612.38328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34615.html">A POD-Accelerated High-Order Multiscale Method and Error Analysis for Nonlocal-in-Time Thermo-Viscoelastic Coupled Problems of Composite Materials</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
-<td>Gehao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34615">2612.34615</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35321.html">Loop-linear graft blend improves the mechanical properties of polymer nanocomposites</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a> · <a href="mechanical-properties-7d.html">mechanical-properties</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="nanocomposites-7d.html">nanocomposites</a></div></td>
-<td>Sri Maddukuri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35321">2612.35321</a></td>
 </tr>
 </tbody></table>

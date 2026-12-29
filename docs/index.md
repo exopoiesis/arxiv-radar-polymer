@@ -5,15 +5,51 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-28._
+_Updated 2026-12-29._
 
-**4000** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**4007** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Ryuta Ito et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42656">2612.42656</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42726.html">Drift-Wave Turbulence in Strongly Coupled Dusty Plasma</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Sandesh Darjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42726">2612.42726</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41692.html">Experimental Validation of Detecting a 1% Change in Permittivity Enabled by Effective-Permittivity Model and Volumetric Slotted 1-D Photonic Crystal Resonator</a></div><div class="paper-tags"><a href="tag/dielectric-properties-30d.html">dielectric-properties</a></div></td>
+<td>Ali Alhaj Abbas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41692">2612.41692</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42187.html">Global well-posedness and optimal decay rates for the three-dimensional compressible viscoelastic two-fluid system</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Yong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42187">2612.42187</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Mrityunjay Kothari</td>
+<td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42427.html">Transmission Lens for Ultrasound Focusing in Water</a></div></td>
+<td>Mariia Krasikova et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42427">2612.42427</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40153.html">Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
@@ -43,6 +79,12 @@ _Updated 2026-12-28._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/composites-30d.html">composites</a></div></td>
 <td>Durdimurod Durdiev et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41212.html">Reactivation of Forbidden Patterns in Parrondian Chaotic Maps</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
+<td>Marcelo S. Souza et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41212">2612.41212</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-23</td>
@@ -151,47 +193,5 @@ _Updated 2026-12-28._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37084.html">Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
 <td>Miao-Miao Yi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37084">2612.37084</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37217.html">Analysis of a coupled bulk-surface Cahn-Hilliard model for active wetting</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>S. Fagioli et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37217">2612.37217</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
-<td>Robert A. Campbell et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37257">2612.37257</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37530.html">CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a> · <a href="tag/tem-30d.html">tem</a></div></td>
-<td>Ethan T. Xiong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37530">2612.37530</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37614.html">Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a> · <a href="tag/spectroscopy-30d.html">spectroscopy</a></div></td>
-<td>Cheng-Chu Chung et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37614">2612.37614</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37703.html">Economised open path integrals for nuclear momentum distributions</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Hengtai Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37703">2612.37703</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37721.html">Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Alejandro O. Chara et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37721">2612.37721</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37921.html">Thermally Insulating Clay-Polymer Hybrid Aerogel with Hierarchical Structural Anisotropy</a></div><div class="paper-tags"><a href="tag/thermal-conductivity-30d.html">thermal-conductivity</a></div></td>
-<td>Sudeshna Sahoo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37921">2612.37921</a></td>
 </tr>
 </tbody></table>
