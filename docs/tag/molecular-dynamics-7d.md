@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37931.html">Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields</a></div><div class="paper-tags"><a href="mlff-7d.html">mlff</a></div></td>
-<td>Joshua Futterer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37931">2612.37931</a></td>
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46449.html">Active Learning of Macromolecular Free-Energy Landscapes</a></div><div class="paper-tags"><a href="coarse-grained-7d.html">coarse-grained</a></div></td>
+<td>Pietro Faccioli</td>
+<td><a href="http://arxiv.org/abs/2612.46449">2612.46449</a></td>
 </tr>
 </tbody></table>

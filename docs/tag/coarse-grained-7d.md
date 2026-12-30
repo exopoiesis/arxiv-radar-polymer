@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46201.html">Universal coarse-grained models with equivariant tensor embeddings</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a> · <a href="soft-matter-7d.html">soft-matter</a></div></td>
+<td>Jingwoong Chae et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46201">2612.46201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46449.html">Active Learning of Macromolecular Free-Energy Landscapes</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Pietro Faccioli</td>
+<td><a href="http://arxiv.org/abs/2612.46449">2612.46449</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38616.html">Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability</a></div></td>
 <td>Baruch Meerson et al.</td>
@@ -26,17 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39986.html">Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions</a></div></td>
 <td>Jann van der Meer</td>
 <td><a href="http://arxiv.org/abs/2612.39986">2612.39986</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36338.html">Weak noise large deviations of the 2d stochastic heat equation</a></div></td>
-<td>Pierre Le Doussal</td>
-<td><a href="http://arxiv.org/abs/2612.36338">2612.36338</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37084.html">Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation</a></div></td>
-<td>Miao-Miao Yi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37084">2612.37084</a></td>
 </tr>
 </tbody></table>

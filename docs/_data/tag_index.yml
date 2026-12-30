@@ -4,8 +4,8 @@
   total: 955
   group: properties
 - name: coarse-grained
-  count: 29
-  total: 344
+  count: 31
+  total: 346
   group: simulation
 - name: benchmarking
   count: 21
@@ -19,14 +19,14 @@
   count: 20
   total: 297
   group: processing
+- name: molecular-dynamics
+  count: 15
+  total: 281
+  group: simulation
 - name: additive-manufacturing
   count: 14
   total: 381
   group: processing
-- name: molecular-dynamics
-  count: 14
-  total: 280
-  group: simulation
 - name: polymer-morphology
   count: 13
   total: 389
@@ -35,14 +35,14 @@
   count: 11
   total: 213
   group: simulation
+- name: hydrogels
+  count: 10
+  total: 185
+  group: applications
 - name: glass-transition
   count: 8
   total: 162
   group: properties
-- name: hydrogels
-  count: 8
-  total: 183
-  group: applications
 - name: thermal-conductivity
   count: 8
   total: 93
@@ -63,18 +63,26 @@
   count: 5
   total: 86
   group: processing
+- name: polymer-degradation
+  count: 5
+  total: 66
+  group: sustainability
 - name: inverse-design
   count: 4
   total: 51
   group: design
-- name: polymer-degradation
+- name: soft-matter
   count: 4
-  total: 65
-  group: sustainability
+  total: 87
+  group: simulation
 - name: dielectric-properties
   count: 3
   total: 25
   group: properties
+- name: gnn
+  count: 3
+  total: 40
+  group: representation
 - name: mlff
   count: 3
   total: 57
@@ -83,17 +91,17 @@
   count: 3
   total: 56
   group: synthesis
-- name: soft-matter
-  count: 3
-  total: 86
-  group: simulation
+- name: diffusion-model
+  count: 2
+  total: 49
+  group: design
 - name: flory-huggins
   count: 2
   total: 24
   group: properties
-- name: gnn
+- name: selfies
   count: 2
-  total: 39
+  total: 36
   group: representation
 - name: tem
   count: 2
@@ -119,10 +127,6 @@
   count: 1
   total: 28
   group: morphology
-- name: diffusion-model
-  count: 1
-  total: 48
-  group: design
 - name: enhanced-sampling
   count: 1
   total: 20
@@ -135,10 +139,6 @@
   count: 1
   total: 37
   group: applications
-- name: selfies
-  count: 1
-  total: 35
-  group: representation
 - name: automated-synthesis
   count: 0
   total: 3

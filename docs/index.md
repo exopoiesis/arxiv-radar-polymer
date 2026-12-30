@@ -5,15 +5,57 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-29._
+_Updated 2026-12-30._
 
-**4007** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**4014** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46138.html">A Tensorial Data-Driven Approach for Damage-Induced Anisotropy</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/polymer-degradation-30d.html">polymer-degradation</a></div></td>
+<td>Amirhossein Amiri-Hezaveh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46138">2612.46138</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46201.html">Universal coarse-grained models with equivariant tensor embeddings</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/soft-matter-30d.html">soft-matter</a></div></td>
+<td>Jingwoong Chae et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46201">2612.46201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46449.html">Active Learning of Macromolecular Free-Energy Landscapes</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Pietro Faccioli</td>
+<td><a href="http://arxiv.org/abs/2612.46449">2612.46449</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.44589.html">Energy landscape and structural transitions of confined hydrogel particles</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
+<td>A. Huerta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44589">2612.44589</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45304.html">Stochastic Copolymerization with Finite Memory and Block Reactions</a></div></td>
+<td>Jingyi Ma et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45304">2612.45304</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45437.html">From Big Bounce to Loitering Bounce: A Phase Diagram for Polymerized Geometry and Matter</a></div></td>
+<td>Bao-Fei Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45437">2612.45437</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45519.html">ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="tag/diffusion-model-30d.html">diffusion-model</a> · <a href="tag/selfies-30d.html">selfies</a></div></td>
+<td>Abdeljalil Zoubir et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45519">2612.45519</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
@@ -151,47 +193,5 @@ _Updated 2026-12-29._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39576.html">PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
 <td>Haoran Qin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39576">2612.39576</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39700.html">Polydispersity sets the yield threshold as activity carries it from glass to jamming</a></div><div class="paper-tags"><a href="tag/glass-transition-30d.html">glass-transition</a> · <a href="tag/rheology-30d.html">rheology</a></div></td>
-<td>Amir Shee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39700">2612.39700</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39888.html">Mansfield&#x27;s Backbiting Method is Ergodic on Lattice Boxes</a></div></td>
-<td>Jason Cantarella et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39888">2612.39888</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39986.html">Estimating entropy production in Markov networks: Thermodynamic uncertainty relation versus observed transitions</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Jann van der Meer</td>
-<td><a href="http://arxiv.org/abs/2612.39986">2612.39986</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36138.html">Modified-Exponential &quot;Optimal Waveforms&quot; (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Zhaofeng Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36138">2612.36138</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36338.html">Weak noise large deviations of the 2d stochastic heat equation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Pierre Le Doussal</td>
-<td><a href="http://arxiv.org/abs/2612.36338">2612.36338</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36865.html">Role of Boundary Conditions in Optimal Transport with Memory</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Luis Frieder Reinalter et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36865">2612.36865</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37084.html">Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Miao-Miao Yi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37084">2612.37084</a></td>
 </tr>
 </tbody></table>

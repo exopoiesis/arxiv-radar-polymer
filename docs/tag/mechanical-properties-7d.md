@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mechanical-properties — 7d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,29 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39460.html">When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures</a></div></td>
 <td>João F. C. Mota et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39460">2612.39460</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36138.html">Modified-Exponential &quot;Optimal Waveforms&quot; (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem</a></div></td>
-<td>Zhaofeng Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36138">2612.36138</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36865.html">Role of Boundary Conditions in Optimal Transport with Memory</a></div></td>
-<td>Luis Frieder Reinalter et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36865">2612.36865</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37257.html">A network-based framework for inclusion-driven mechanical strengthening in particulate gels</a></div><div class="paper-tags"><a href="rheology-7d.html">rheology</a></div></td>
-<td>Robert A. Campbell et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37257">2612.37257</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37721.html">Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy</a></div><div class="paper-tags"><a href="hydrogels-7d.html">hydrogels</a></div></td>
-<td>Alejandro O. Chara et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37721">2612.37721</a></td>
 </tr>
 </tbody></table>

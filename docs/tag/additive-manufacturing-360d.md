@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>additive-manufacturing — 360d</h1>
-  <span class="paper-count">185 papers</span>
+  <span class="paper-count">183 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <strong>360d</strong> <a href="additive-manufacturing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1112,17 +1112,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.02567.html">Agentic Additive Manufacturing Alloy Evaluation</a></div></td>
 <td>Peter Pak et al.</td>
 <td><a href="http://arxiv.org/abs/2510.02567">2510.02567</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01168.html">High-Pressure Reinforced Vessel, produced by Additive Manufacturing, to be used as a gas target for the measurement program at n_TOF -- Multiple Argon Experiments (MArEX)</a></div></td>
-<td>D. Cortis et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01168">2601.01168</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04232.html">Exploring Metal Additive Manufacturing in Martian Atmospheric Environments</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Zane Mebruer et al.</td>
-<td><a href="http://arxiv.org/abs/2601.04232">2601.04232</a></td>
 </tr>
 </tbody></table>

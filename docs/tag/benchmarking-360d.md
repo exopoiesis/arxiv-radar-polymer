@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>benchmarking — 360d</h1>
-  <span class="paper-count">178 papers</span>
+  <span class="paper-count">177 papers</span>
   <nav class="window-nav"><a href="benchmarking-7d.html">7d</a> <a href="benchmarking-30d.html">30d</a> <a href="benchmarking-90d.html">90d</a> <strong>360d</strong> <a href="benchmarking-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1076,11 +1076,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04172.html">Stochastic Path Compression for Spectral Tensor Networks on Cyclic Graphs</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
 <td>Ryan T. Grimm et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04172">2601.04172</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.10726.html">Learning Repetition-Invariant Representations for Polymer Informatics</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
-<td>Yihan Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2505.10726">2505.10726</a></td>
 </tr>
 </tbody></table>

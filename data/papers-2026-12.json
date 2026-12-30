@@ -5521,5 +5521,177 @@
    "Property Prediction & QSPR"
   ],
   "updated": "2026-12-26"
+ },
+ "2612.44589": {
+  "abstract": "We investigate experimentally and theoretically the self-organization of five hydrogel particles growing by hydration under quasi-two-dimensional square confinement. The system undergoes a pronounced rearrangement from a metastable amorphous-like configuration to a more ordered crystalline-like one. We describe this behavior using an elastic model involving two interconnected networks: an entropic network representing geometrical excluded-volume constraints and an energetic network arising from elastic particle-particle and particle-wall contacts. Initially, particle rearrangements and progressive excluded-volume overlap create geometrical constraints and cages, mapping the system onto the configurational landscape of five confined hard disks. At larger particle sizes, elastic contacts form a system-spanning network capable of storing elastic energy. The competition between geometrical constraints and elastic deformation opens mechanical pathways between structural configurations, enabling the observed rearrangement. These results illustrate how particle deformability and confinement modify the geometrically constrained configurational landscape and promote structural reorganization in confined soft-particle systems.",
+  "authors": [
+   "A. Huerta",
+   "A. Trokhymchuk"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "21 pages, 10 figures",
+  "first_author": "A. Huerta",
+  "pdf_url": "http://arxiv.org/pdf/2612.44589",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-28",
+  "tags": [
+   "hydrogels"
+  ],
+  "title": "Energy landscape and structural transitions of confined hydrogel particles",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45304": {
+  "abstract": "Copolymer growth often depends on the local sequence near the growing tip, which influences both attachment and detachment event probabilities. We study a class of stochastic copolymerization models in which blocks of $b$ monomers attach or detach at rates depending on the block involved and the $a$ monomers immediately preceding it. We introduce an overlapping-block representation and formulate the dynamics as a continuous-time Markov chain on an infinite rooted tree with finitely many cone types. We characterize positive recurrence, null recurrence, and transience in terms of the spectral radius of a finite matrix constructed from the reaction rates. In the transient regime, we establish almost-sure convergence of the monomer proportions and polymer growth velocity, and give formulas for both quantities using an associated finite Markov chain. We illustrate the general framework with a model of persistent polymer copying, recovering its recurrence criteria, limiting composition, and asymptotic growth velocity for the process.",
+  "authors": [
+   "Jingyi Ma",
+   "Praful Gagrani"
+  ],
+  "categories": [
+   "math.PR",
+   "math-ph",
+   "q-bio.MN",
+   "q-bio.QM"
+  ],
+  "comment": "44 pages, 2 figures, 2 tables",
+  "first_author": "Jingyi Ma",
+  "pdf_url": "http://arxiv.org/pdf/2612.45304",
+  "primary_category": "math.PR",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "Stochastic Copolymerization with Finite Memory and Block Reactions",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45437": {
+  "abstract": "In loop quantum cosmology (LQC) the big bang is replaced by a big bounce, but an asymmetry has been built in from the start. Geometry is polymer quantized, while matter is kept in the Schrödinger representation. This is a structural gap, since LQC itself shows that the choice of representation can decide the fate of the singularity. We close this gap for a massless scalar field in a spatially flat universe by polymerizing matter along with geometry. Polymerized geometry and matter each set an upper bound on the energy density, and the ratio of the two bounds organizes the possible histories in a phase diagram. When the bound from geometry is lower, the universe undergoes the big bounce of LQC. When the bound from matter is lower, the big bounce is absent and the universe can approach static states of finite volume and vanishing energy density. The expanding universe then tends to the largest of these states in the infinite past, which results in a non-singular emergent universe without spatial curvature or tuning of initial data. A small perturbation turns this past into a loitering bounce if its energy is negative, and into a loitering passage through a sequence of static states if its energy is positive. Near these states the scalar field behaves as a phantom fluid at larger volume and as an ekpyrotic fluid at smaller volume, without any potential. When the two bounds are equal, new static states appear at the maximum density of LQC, and a small perturbation of either sign leads to a bounce at macroscopic volume. If the matter scale is set by the area gap, as in standard LQC for geometry, the big bounce is replaced by the emergent universe and, once perturbed, by the loitering passage or the loitering bounce. The big bounce, the emergent universe and the loitering bounce are thus different regimes of a single theory.",
+  "authors": [
+   "Bao-Fei Li",
+   "Sahil Saini",
+   "Parampreet Singh"
+  ],
+  "categories": [
+   "gr-qc"
+  ],
+  "comment": "36 pages, 12 figures",
+  "first_author": "Bao-Fei Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.45437",
+  "primary_category": "gr-qc",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "From Big Bounce to Loitering Bounce: A Phase Diagram for Polymerized Geometry and Matter",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45519": {
+  "abstract": "Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, we selected the checkpoint with the lowest diffusion validation loss from a single training run. The selected checkpoints differed in the number of optimiser updates. Each model generated 100 ligands per pocket for 530 matched pockets from the PDBbind v2020 refined set. Before relaxation, the mean Wasserstein-1 distance between generated and native bond-length distributions decreased from 0.155742 angstroms with DiffSBDD to 0.081435 angstroms with ScattSBDD, a reduction of 47.71% (95% paired bootstrap confidence interval 47.02-48.40%). The corresponding reduction for bond angles was 15.30% (95% confidence interval 14.55-16.05%). RDKit validity increased from 88.07% to 90.34%. In a separate exploratory SELFIES study, adding scattering similarity to synthetic accessibility (SA) scoring increased the proportion of candidates meeting both similarity and SA thresholds from 15.19% to 25.31% for four lower-SA references (16 matched reference-seed pairs). This proportion remained near zero for three higher-SA references. On PDBbind, the ScattSBDD checkpoint improved bond-length agreement in all 530 pockets. The reduction in mean distance remained at least 45.16% after excluding any 100 pockets.",
+  "authors": [
+   "Abdeljalil Zoubir",
+   "Badr Missaoui"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Abdeljalil Zoubir",
+  "pdf_url": "http://arxiv.org/pdf/2612.45519",
+  "primary_category": "cs.AI",
+  "published": "2026-12-28",
+  "tags": [
+   "diffusion-model",
+   "selfies"
+  ],
+  "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+  "topics": [
+   "Representation & Foundation Models"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.46138": {
+  "abstract": "A classical approach to account for material degradation is to define constitutive equations that impose isotropic softening. However, material softening can be anisotropic and is generally dependent on the loading history. For example, the Mullins effect, a stress-softening phenomenon observed in elastomers and other polymeric materials, can induce loading-history-dependent anisotropy in the material response. Here, we propose a new data-driven framework to account for this type of response. Damage is represented by a second-order integrity tensor that acts directly on the strain measures and evolves according to a damage surface and a damage flow potential. The approach is consistent with the principles of constitutive modeling in continuum mechanics. Specifically, objectivity and polyconvexity are built into the energy representation. The structure of the damage potential, along with a new set of mixed-invariants of the integrity tensor and thermodynamic force, fulfills the non-negative dissipation rate and the irreversibility conditions by construction. For training, a new decoupled scheme is proposed in which the Helmholtz free energy and latent integrity histories are first learned, followed by decoupled training of the loading function and damage flow potential, and joint fine-tuning at the end. To highlight the features of the method, we evaluate the model using three synthetic datasets, test the model against multiaxial cyclic experimental data on a double-network hydrogel, and use the model in a mixed finite element analysis of a notched plate coupling with two nonlocal damage fields.",
+  "authors": [
+   "Amirhossein Amiri-Hezaveh",
+   "Aryan Tyagi",
+   "Jan N. Fuhg",
+   "Adrian Buganza Tepole"
+  ],
+  "categories": [
+   "physics.app-ph"
+  ],
+  "comment": "35 pages, 18 figures. Supplementary CSV file included as ancillary material",
+  "first_author": "Amirhossein Amiri-Hezaveh",
+  "pdf_url": "http://arxiv.org/pdf/2612.46138",
+  "primary_category": "physics.app-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "hydrogels",
+   "polymer-degradation"
+  ],
+  "title": "A Tensorial Data-Driven Approach for Damage-Induced Anisotropy",
+  "topics": [
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46201": {
+  "abstract": "{Graph neural networks that represent atoms as nodes can accurately describe soft matter systems, but their computational cost often imposes a trade-off between predictive accuracy and system size. Here we present EquiCG, an equivariant coarse-grained architecture for molecular systems. Each rigid or semi-rigid group of atoms, such as a molecule, a building block or a polymer fragment, is represented as a single grain. An atomistic graph neural network encodes the internal structure of each grain, and the resulting atomic features are pooled into tensor-valued grain embeddings. Message passing is then performed between grains using these tensor embeddings. We evaluate EquiCG across three tasks, including property prediction for molecular crystals, interatomic potential development for molecular liquids, polymers and amorphous and crystalline organic materials, and diffusion-model-based structure generation for metal--organic frameworks. Across all these tasks, EquiCG matches or outperforms state-of-the-art models with about 10--50 times fewer parameters.",
+  "authors": [
+   "Jingwoong Chae",
+   "Gihyeon Jeon",
+   "Sungwoo Kang"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Jingwoong Chae",
+  "pdf_url": "http://arxiv.org/pdf/2612.46201",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-29",
+  "tags": [
+   "coarse-grained",
+   "gnn",
+   "soft-matter"
+  ],
+  "title": "Universal coarse-grained models with equivariant tensor embeddings",
+  "topics": [
+   "Generative Design & Inverse Design",
+   "Representation & Foundation Models"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46449": {
+  "abstract": "The slow structural dynamics of macromolecules is often beyond the reach of molecular dynamics (MD) simulations. Enhanced-sampling methods based on biasing forces greatly accelerate the exploration, but require prior knowledge of the slow collective variables (CVs). Here, we develop an active-learning scheme that requires neither biasing forces nor CVs. First, configuration space is explored by Intrinsic Map Dynamics (IMapD), in iterations of many short unbiased MD trajectories: at each iteration, the diffusion map, a principled low-dimensional representation of the configurations sampled so far, is learned from the data and used to decide where to start the next trajectories. Next, a Bayesian analysis of these trajectories infers the free energy and the position-dependent diffusion tensor on the diffusion map. From these, we obtain the equilibrium distribution, by reweighting the configurations generated by IMapD, and a multi-dimensional coarse-grained Langevin dynamics. We show that the statistical error of this scheme does not grow with the height of the free-energy barriers, so that its advantage over plain MD grows exponentially with the barrier height. With about 45 GPU hours, we recover the free-energy landscape and the folding mechanism of a miniproteins obtained on the Anton supercomputer. In the human prion protein, the method identifies a near-native metastable state that hosts a known druggable pocket.",
+  "authors": [
+   "Pietro Faccioli"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.stat-mech",
+   "physics.bio-ph"
+  ],
+  "comment": "Main manuscript and SI in a single document",
+  "first_author": "Pietro Faccioli",
+  "pdf_url": "http://arxiv.org/pdf/2612.46449",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "coarse-grained",
+   "molecular-dynamics"
+  ],
+  "title": "Active Learning of Macromolecular Free-Energy Landscapes",
+  "topics": [
+   "Generative Design & Inverse Design",
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-29"
  }
 }
