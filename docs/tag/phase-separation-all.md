@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-separation — all</h1>
-  <span class="paper-count">591 papers</span>
+  <span class="paper-count">595 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <a href="phase-separation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47861.html">Competing phases in a quadratic spin-Holstein model</a></div></td>
+<td>Yi-Fan Qu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47861">2612.47861</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44388.html">Vanishing tension selects and chirality twists scalar active networks</a></div></td>
+<td>Mintu Karmakar</td>
+<td><a href="http://arxiv.org/abs/2612.44388">2612.44388</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43884.html">Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
+<td>Aaron Brunk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43884">2612.43884</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div></td>
@@ -98,6 +116,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24359.html">Formation of hexagonal binary crystals in additive hard disk mixtures</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Appala Naidu Rayavarapu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24359">2612.24359</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43734.html">Mech-JEPA: Predicting instead of training physics-constrained models that describe the mechanics of materials</a></div></td>
+<td>Marius Tacke et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43734">2612.43734</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>

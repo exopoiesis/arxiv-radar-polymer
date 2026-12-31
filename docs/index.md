@@ -5,15 +5,75 @@ title: "Polymer arxiv-radar"
 
 # Polymer arxiv-radar
 
-_Updated 2026-12-30._
+_Updated 2026-12-31._
 
-**4014** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**4037** polymer-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47793.html">Finite electrohydrodynamic deformation of drops with viscous interfaces</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Ali Gürbüz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47793">2612.47793</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47861.html">Competing phases in a quadratic spin-Holstein model</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Yi-Fan Qu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47861">2612.47861</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48080.html">Thermally emergent tension in a quartic elastic line and the aging limit on creep measurements: a driven magnetic skyrmion chain</a></div></td>
+<td>Rodrigo C. Silva et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48080">2612.48080</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48199.html">Controlling disorder in monolayers of self-assembled block copolymer micelles</a></div><div class="paper-tags"><a href="tag/block-copolymer-30d.html">block-copolymer</a></div></td>
+<td>Arash Pirouz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48199">2612.48199</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48415.html">Conformation and Dynamics of Semiflexible Gaussian Chains with Finite-Range Nonreciprocal Interactions</a></div></td>
+<td>Wen-de Tian</td>
+<td><a href="http://arxiv.org/abs/2612.48415">2612.48415</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48476.html">Asymptotic thermoplastic singular fields in laser additive manufacturing</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
+<td>Ignacio Romero et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48476">2612.48476</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48705.html">Ground-Level Signatures of Gamma- and Proton-Induced Extensive Air Showers in the PeV Range</a></div><div class="paper-tags"><a href="tag/monte-carlo-30d.html">monte-carlo</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Luis Recabarren Vergara et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48705">2612.48705</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48784.html">Impact dynamics of particle suspension droplets on nonwetting surfaces: a mesoscopic study</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a></div></td>
+<td>Geng Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48784">2612.48784</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48841.html">More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
+<td>Jackson Habala et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48841">2612.48841</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46045.html">Geometry-Weighted Cut Entropies of Finite Ising Tensor Networks</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/membranes-30d.html">membranes</a></div></td>
+<td>Jiang Zhang</td>
+<td><a href="http://arxiv.org/abs/2612.46045">2612.46045</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46138.html">A Tensorial Data-Driven Approach for Damage-Induced Anisotropy</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a> · <a href="tag/polymer-degradation-30d.html">polymer-degradation</a></div></td>
@@ -33,6 +93,36 @@ _Updated 2026-12-30._
 <td><a href="http://arxiv.org/abs/2612.46449">2612.46449</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46676.html">Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>A. Ponticelli et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46676">2612.46676</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47132.html">Doping-Controlled Ultrafast Nonlinear Dynamics in Organic Conductive Polymers</a></div><div class="paper-tags"><a href="tag/conducting-polymers-30d.html">conducting-polymers</a> · <a href="tag/pedot-pss-30d.html">pedot-pss</a></div></td>
+<td>W. Jaffray et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47132">2612.47132</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47175.html">Full-path overlap for directed polymers in strong disorder</a></div></td>
+<td>Zi&#x27;an Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47175">2612.47175</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47346.html">Contact in strain gradient elasticity: The rigid flat punch problem</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
+<td>P. A. Gourgiotis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47346">2612.47346</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.44388.html">Vanishing tension selects and chirality twists scalar active networks</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Mintu Karmakar</td>
+<td><a href="http://arxiv.org/abs/2612.44388">2612.44388</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-28</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.44589.html">Energy landscape and structural transitions of confined hydrogel particles</a></div><div class="paper-tags"><a href="tag/hydrogels-30d.html">hydrogels</a></div></td>
 <td>A. Huerta et al.</td>
@@ -40,9 +130,33 @@ _Updated 2026-12-30._
 </tr>
 <tr class="paper">
 <td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.44831.html">Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
+<td>Fumiaki Nakai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44831">2612.44831</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.44857.html">A Generalized Rouse Model for Semiflexible Gaussian Chains with Nonreciprocal Interactions</a></div></td>
+<td>Tian Wen-de</td>
+<td><a href="http://arxiv.org/abs/2612.44857">2612.44857</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45265.html">Statistical Mechanics of Supramolecular Chirality: The Collective Origin of Slow Dynamics</a></div></td>
+<td>Biman Bagchi</td>
+<td><a href="http://arxiv.org/abs/2612.45265">2612.45265</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45304.html">Stochastic Copolymerization with Finite Memory and Block Reactions</a></div></td>
 <td>Jingyi Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2612.45304">2612.45304</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45419.html">Holographic equilibration, Part I: Conserved Charges and Beyond Membrane Theory</a></div></td>
+<td>Dmitry S. Ageev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45419">2612.45419</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-28</td>
@@ -57,6 +171,18 @@ _Updated 2026-12-30._
 <td><a href="http://arxiv.org/abs/2612.45519">2612.45519</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.43884.html">Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
+<td>Aaron Brunk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43884">2612.43884</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.43973.html">Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension</a></div><div class="paper-tags"><a href="tag/additive-manufacturing-30d.html">additive-manufacturing</a> · <a href="tag/composites-30d.html">composites</a></div></td>
+<td>V. S. Maduri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43973">2612.43973</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
 <td>Ryuta Ito et al.</td>
@@ -67,131 +193,5 @@ _Updated 2026-12-30._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42726.html">Drift-Wave Turbulence in Strongly Coupled Dusty Plasma</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
 <td>Sandesh Darjee et al.</td>
 <td><a href="http://arxiv.org/abs/2612.42726">2612.42726</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41692.html">Experimental Validation of Detecting a 1% Change in Permittivity Enabled by Effective-Permittivity Model and Volumetric Slotted 1-D Photonic Crystal Resonator</a></div><div class="paper-tags"><a href="tag/dielectric-properties-30d.html">dielectric-properties</a></div></td>
-<td>Ali Alhaj Abbas et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41692">2612.41692</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42187.html">Global well-posedness and optimal decay rates for the three-dimensional compressible viscoelastic two-fluid system</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Yong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.42187">2612.42187</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Mrityunjay Kothari</td>
-<td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.42427.html">Transmission Lens for Ultrasound Focusing in Water</a></div></td>
-<td>Mariia Krasikova et al.</td>
-<td><a href="http://arxiv.org/abs/2612.42427">2612.42427</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40153.html">Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Satoru Hayami et al.</td>
-<td><a href="http://arxiv.org/abs/2612.40153">2612.40153</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40800.html">The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Ivano Colombaro et al.</td>
-<td><a href="http://arxiv.org/abs/2612.40800">2612.40800</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41050.html">Generalized Pinching-Antenna Systems: A Radio-over-Fiber (RoF)-Inspired Framework</a></div></td>
-<td>Hao Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41050">2612.41050</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41062.html">Transport closures for charged porous materials</a></div><div class="paper-tags"><a href="tag/inverse-design-30d.html">inverse-design</a> · <a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Ankur Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41062">2612.41062</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a> · <a href="tag/composites-30d.html">composites</a></div></td>
-<td>Durdimurod Durdiev et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41212.html">Reactivation of Forbidden Patterns in Parrondian Chaotic Maps</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a></div></td>
-<td>Marcelo S. Souza et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41212">2612.41212</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38269.html">Chemically sustained turbulence in active emulsions</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Yuxuan Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38269">2612.38269</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38328.html">Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks</a></div><div class="paper-tags"><a href="tag/composites-30d.html">composites</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Quoc Bao Bo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38328">2612.38328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38616.html">Macroscopic fluctuation theory of local time in lattice gases: universal relations and a new case of exact integrability</a></div><div class="paper-tags"><a href="tag/coarse-grained-30d.html">coarse-grained</a></div></td>
-<td>Baruch Meerson et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38616">2612.38616</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38622.html">Elasticity-driven mode selection in three-dimensional instabilities of falling viscoelastic films</a></div></td>
-<td>Weiyang Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38622">2612.38622</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38652.html">An adaptive entropy-weighted sequential quadratic Hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Madhu Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38652">2612.38652</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38921.html">Fluid-Structure interaction for a fully deformable Viscoelastic Shell: Well-posedness in critical Besov spaces</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>Dominic Breit et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38921">2612.38921</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39118.html">Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Nishwal Gora et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39118">2612.39118</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39216.html">Luttinger&#x27;s theorem and bipolaron phase separation in the adiabatic Holstein model</a></div><div class="paper-tags"><a href="tag/phase-separation-30d.html">phase-separation</a></div></td>
-<td>Matheus de Sousa</td>
-<td><a href="http://arxiv.org/abs/2612.39216">2612.39216</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39460.html">When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures</a></div><div class="paper-tags"><a href="tag/mechanical-properties-30d.html">mechanical-properties</a></div></td>
-<td>João F. C. Mota et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39460">2612.39460</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39561.html">Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect</a></div><div class="paper-tags"><a href="tag/polymer-morphology-30d.html">polymer-morphology</a></div></td>
-<td>Muhittin Mungan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39561">2612.39561</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39576.html">PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning</a></div><div class="paper-tags"><a href="tag/benchmarking-30d.html">benchmarking</a></div></td>
-<td>Haoran Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39576">2612.39576</a></td>
 </tr>
 </tbody></table>

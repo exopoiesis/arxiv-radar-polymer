@@ -5522,6 +5522,106 @@
   ],
   "updated": "2026-12-26"
  },
+ "2612.43734": {
+  "abstract": "While machine learning at large moves towards ever more general models, machine learning in many physics-oriented research fields has specialized into comparatively small models. One example is constitutive modeling, the modeling of the mechanical behavior of materials. Here, constitutive artificial neural networks (CANNs) build physical knowledge directly into their architecture, so that a few dozen weights describe a material. The weights of a CANN can therefore be read as a compact code of the mechanical behavior of a material. Joint-embedding predictive architectures (JEPAs) predict codes of this kind, which they call embeddings: vectors into which an encoder condenses whatever input it is given. In this work, we consider the weights of a physics-constrained CANN as a latent space and adapt JEPA to connect two very different modalities: from an image of the heterogeneous structure of a material, its pattern, JEPA predicts the weights of the CANN that describes this material. In such a material, phases with different properties, for example stiff inclusions in a soft matrix, are arranged in a pattern, and every new arrangement behaves differently and would otherwise need a model of its own. JEPA thus acts as a hypernetwork: the CANNs are never trained themselves but entirely predicted. We test our approach for simulated patterns from phase separation and for printed plates with a digit-shaped inclusion. The predicted CANNs are highly accurate, physically valid by construction and extrapolate well even to real experiments, where they reproduce the measured forces almost as well as a simulation of the plate itself. To our knowledge, a complete constitutive model has not been predicted from an image of the structure before, and JEPA has not been used to predict the weights of a model at all.",
+  "authors": [
+   "Marius Tacke",
+   "Matthias Busch",
+   "Kian Abdolazizi",
+   "Roland Aydin",
+   "Christian Cyron"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Marius Tacke",
+  "pdf_url": "http://arxiv.org/pdf/2612.43734",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Mech-JEPA: Predicting instead of training physics-constrained models that describe the mechanics of materials",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.43884": {
+  "abstract": "We present two fully discrete, energy-stable finite element schemes for a viscoelastic Cahn--Hilliard--Navier--Stokes model with unmatched densities, in which the elastic energy density may depend on the phase-field variable. The first scheme applies to general energy densities that are strictly convex in the left Cauchy--Green tensor, while the second is tailored to separable energies and uses a transport term that satisfies a discrete chain rule. Both schemes are based on implicit time integration and standard finite elements. We prove that their solutions conserve the phase mass and satisfy a discrete energy dissipation inequality. Numerical experiments indicate second-order convergence in space in the $L^2$-norm and confirm the structure-preserving properties. We further apply the schemes to two-phase flows with an Oldroyd-B phase, namely the relaxation of a deformed droplet, the coalescence of two droplets and phase separation, and illustrate the influence of elastic stresses on the interface dynamics.",
+  "authors": [
+   "Aaron Brunk",
+   "Dennis Trautwein"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Aaron Brunk",
+  "pdf_url": "http://arxiv.org/pdf/2612.43884",
+  "primary_category": "math.NA",
+  "published": "2026-12-27",
+  "tags": [
+   "mechanical-properties",
+   "phase-separation"
+  ],
+  "title": "Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.43973": {
+  "abstract": "When does a self-equilibrated residual-stress field impede a crack, and when does it promote its growth? This question arises in brittle solids manufactured by thermal treatment, coating deposition, phase transformation, sintering, peening, and additive manufacturing, and in composites affected by cure shrinkage, anisotropic contraction, and constituent mismatch. Previous phase-field studies have reported toughening, acceleration, arrest, and deflection in particular configurations, but they do not provide a general criterion for separating the effects of the initial stress state from those of applied loading. We address this gap through a variational formulation integrating phase-field fracture, configurational mechanics, and diffuse virtual crack extension. The phase field captures crack initiation and evolving geometry without explicit interface tracking; configurational mechanics supplies an energetic measure of propagation; and virtual crack extension partitions this measure according to the origin of its contributions. The proposed framework thus provides a mechanics-based diagnostic for isolating residual-stress effects and distinguishing them from other sources of variability in numerical predictions and experimental observations.",
+  "authors": [
+   "V. S. Maduri",
+   "K. B. Nakshatrala"
+  ],
+  "categories": [
+   "math.NA",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "V. S. Maduri",
+  "pdf_url": "http://arxiv.org/pdf/2612.43973",
+  "primary_category": "math.NA",
+  "published": "2026-12-27",
+  "tags": [
+   "additive-manufacturing",
+   "composites"
+  ],
+  "title": "Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.44388": {
+  "abstract": "A scalar theory of active phase separation was found to form filament networks that stop coarsening. We explain when and why. The line tension of a thin strand follows in closed form and is negative only if two active terms act together. Such strands buckle, move and thin until their tension nearly vanishes. This predicts their density without fitted parameters and agrees with networks grown from random states. A chiral current cannot move a strand at linear order, but turns all junctions the same way. Edges become S-shaped with one handedness, and strong chirality tears the network apart.",
+  "authors": [
+   "Mintu Karmakar"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "6 pages, 3 figures, including End Matter. Code and data as ancillary files",
+  "first_author": "Mintu Karmakar",
+  "pdf_url": "http://arxiv.org/pdf/2612.44388",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-28",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Vanishing tension selects and chirality twists scalar active networks",
+  "topics": [
+   "Microstructure, Morphology & Characterization",
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-28"
+ },
  "2612.44589": {
   "abstract": "We investigate experimentally and theoretically the self-organization of five hydrogel particles growing by hydration under quasi-two-dimensional square confinement. The system undergoes a pronounced rearrangement from a metastable amorphous-like configuration to a more ordered crystalline-like one. We describe this behavior using an elastic model involving two interconnected networks: an entropic network representing geometrical excluded-volume constraints and an energetic network arising from elastic particle-particle and particle-wall contacts. Initially, particle rearrangements and progressive excluded-volume overlap create geometrical constraints and cages, mapping the system onto the configurational landscape of five confined hard disks. At larger particle sizes, elastic contacts form a system-spanning network capable of storing elastic energy. The competition between geometrical constraints and elastic deformation opens mechanical pathways between structural configurations, enabling the observed rearrangement. These results illustrate how particle deformability and confinement modify the geometrically constrained configurational landscape and promote structural reorganization in confined soft-particle systems.",
   "authors": [
@@ -5542,6 +5642,75 @@
   "title": "Energy landscape and structural transitions of confined hydrogel particles",
   "topics": [
    "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44831": {
+  "abstract": "Amorphous solids can lose mechanical stability as a single vibrational mode softens. How does this microscopic change affect macroscopic viscoelasticity? We simulate frictionless particle packings under small oscillatory stresses. As yielding approaches, the strain amplitude and phase lag increase at low frequencies, and the peak in loss compliance shifts to lower frequencies. We observe these changes under shear in different directions and under compression. We establish the critical scaling of these responses and identify a single slow relaxation mode as their common microscopic origin.",
+  "authors": [
+   "Fumiaki Nakai",
+   "Michio Otsuki"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.dis-nn",
+   "cond-mat.mtrl-sci",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "35 pages, 8 figures, including Supplemental Material",
+  "first_author": "Fumiaki Nakai",
+  "pdf_url": "http://arxiv.org/pdf/2612.44831",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-28",
+  "tags": [
+   "mechanical-properties"
+  ],
+  "title": "Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44857": {
+  "abstract": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain. We develop a statistical theory of semiflexible Gaussian polymers to determine how nonreciprocal interactions modify these relations and affect translational diffusion. The theory distinguishes two effects of nonreciprocity: irreversible motion in conformation space and the generation of a net force by internal deformations. We show that conformational memory remains directly related to static mechanical response even when equilibrium fluctuation-response relations break down. Enhanced diffusion depends on both the magnitude and persistence of net force fluctuations and can be determined from the translational response to a suitably distributed external force. Consequently, polymers with identical conformational statistics can diffuse at different rates.",
+  "authors": [
+   "Tian Wen-de"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "physics.bio-ph",
+   "physics.chem-ph"
+  ],
+  "comment": "37 pages, 6 figures,",
+  "first_author": "Tian Wen-de",
+  "pdf_url": "http://arxiv.org/pdf/2612.44857",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "A Generalized Rouse Model for Semiflexible Gaussian Chains with Nonreciprocal Interactions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45265": {
+  "abstract": "Chirality develops over weeks in some supramolecular assemblies. In benzene-1,3,5-tricarboxamide polymers, circular dichroism nearly doubles over four weeks, while the helical wave number increases by only $7\\%$ and molecular exchange slows. We develop a statistical-mechanical theory coupling local chiral packing to orientational twist, the spatial rotation of the mean molecular orientation, distinct from the backbone twist of individual polymers. This coupling reduces the collective restoring force, producing critical slowing down despite finite uncoupled relaxation times. The theory also describes spontaneous chiral ordering and enhanced chiral susceptibility. Assuming quasi-equilibrium and circular dichroism proportional to chiral order, aging data imply a $1.9$-fold increase in the ratio of twist stiffness to chiral coupling. Polyacetylene experiments indicate amplification factors of order $10^3$. Absolute relaxation times remain unexplained.",
+  "authors": [
+   "Biman Bagchi"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "52 pages, 1 Figure",
+  "first_author": "Biman Bagchi",
+  "pdf_url": "http://arxiv.org/pdf/2612.45265",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "Statistical Mechanics of Supramolecular Chirality: The Collective Origin of Slow Dynamics",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-28"
  },
@@ -5566,6 +5735,31 @@
   "title": "Stochastic Copolymerization with Finite Memory and Block Reactions",
   "topics": [
    "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45419": {
+  "abstract": "In this paper we study how the initial thermal state influences the approach to local equilibrium following a homogeneous quench in a holographic conformal field theory with a conserved \\(U(1)\\) charge. We classify admissible transitions between thermal states and follow the evolution of entanglement entropy, spatial Wilson loops and two-point functions of neutral and charged operators from early times to saturation. To generalize the membrane description of entanglement growth to other nonlocal observables, we reformulate the macroscopic dynamics of the dual extremal surfaces in momentum space. Their critical configurations trace out a single curve in the plane of spatial and temporal momenta, even when the membrane tension is multivalued. The final state determines the curve, while the initial state selects a point on it. The geometry of the curve unifies the description of growth and saturation and reveals the relation between the characteristic velocities of equilibration and the butterfly velocity. For charged correlators, we find that the quasinormal spectrum of the final black hole defines an analogous momentum curve, with the initial screening momentum selecting a point on it.",
+  "authors": [
+   "Dmitry S. Ageev",
+   "Vladimir A. Bykov"
+  ],
+  "categories": [
+   "hep-th",
+   "cond-mat.stat-mech",
+   "cond-mat.str-el",
+   "gr-qc",
+   "quant-ph"
+  ],
+  "comment": "106 pages, 17 figures; comments and references are welcome",
+  "first_author": "Dmitry S. Ageev",
+  "pdf_url": "http://arxiv.org/pdf/2612.45419",
+  "primary_category": "hep-th",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "Holographic equilibration, Part I: Conserved Charges and Beyond Membrane Theory",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
   ],
   "updated": "2026-12-28"
  },
@@ -5614,6 +5808,29 @@
    "Representation & Foundation Models"
   ],
   "updated": "2026-12-28"
+ },
+ "2612.46045": {
+  "abstract": "Passing from two to three dimensions (2D to 3D) in Ising tensor networks replaces line cuts by fluctuating membranes, sharply raising contraction cost and altering loop redundancies. Meanwhile, Euclidean geometry in Strassen's tensor spectrum prices sharing one coherent bit across spatial sites by the first intrinsic volume of their convex hull---half the perimeter in 2D, yet still linear in system size in 3D. Here we study what physical and computational structure is captured by averaging bipartite entanglement entropy across isotropic hyperplane cuts of finite 2D and 3D Ising networks. Although not an additive spectral invariant, this directional average equals half the first intrinsic volume of a spatially projected entanglement polytope, coupling multipartite correlations directly to open-leg geometry. Stretching a probe cuboid at a fixed 3D state drives the normalized cost across the single-bit benchmark, revealing a joint response of state and geometry rather than a standalone phase indicator. Across frustrated spin-glass slabs with matched mid-cut dimensions, 3D membranes suffer far larger truncation errors than 2D cuts, showing positive within-group correlation (comparable to uniform cut averages) versus negative correlation in 2D. Exact directional weights further calibrate tensor renormalization and loop filtering, finite-ring central-charge extraction, and spin-glass crossovers.",
+  "authors": [
+   "Jiang Zhang"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "26 pages, 7 figures",
+  "first_author": "Jiang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.46045",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-29",
+  "tags": [
+   "benchmarking",
+   "membranes"
+  ],
+  "title": "Geometry-Weighted Cut Entropies of Finite Ising Tensor Networks",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-29"
  },
  "2612.46138": {
   "abstract": "A classical approach to account for material degradation is to define constitutive equations that impose isotropic softening. However, material softening can be anisotropic and is generally dependent on the loading history. For example, the Mullins effect, a stress-softening phenomenon observed in elastomers and other polymeric materials, can induce loading-history-dependent anisotropy in the material response. Here, we propose a new data-driven framework to account for this type of response. Damage is represented by a second-order integrity tensor that acts directly on the strain measures and evolves according to a damage surface and a damage flow potential. The approach is consistent with the principles of constitutive modeling in continuum mechanics. Specifically, objectivity and polyconvexity are built into the energy representation. The structure of the damage potential, along with a new set of mixed-invariants of the integrity tensor and thermodynamic force, fulfills the non-negative dissipation rate and the irreversibility conditions by construction. For training, a new decoupled scheme is proposed in which the Helmholtz free energy and latent integrity histories are first learned, followed by decoupled training of the loading function and damage flow potential, and joint fine-tuning at the end. To highlight the features of the method, we evaluate the model using three synthetic datasets, test the model against multiaxial cyclic experimental data on a double-network hydrogel, and use the model in a mixed finite element analysis of a notched plate coupling with two nonlocal damage fields.",
@@ -5690,8 +5907,396 @@
   "title": "Active Learning of Macromolecular Free-Energy Landscapes",
   "topics": [
    "Generative Design & Inverse Design",
+   "Informatics & Data Infrastructure",
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46676": {
+  "abstract": "The nature of the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model has remained controversial, in particular regarding the role of topological excitations and the interpretation of different definitions of the helicity modulus. For nonzero ferromagnetic interlayer coupling, we identify the stiffness relevant to the transition through a common twist applied to both layers, consistent with the surviving symmetry under simultaneous phase rotations. Monte Carlo simulations support a transition driven by the unbinding of composite vortices and antivortices, each formed by same-sign vortices locked across the two layers. The stiffness is consistent with a universal jump that, when normalized per spin, is half the standard single-layer prediction at the same temperature. The critical temperatures extracted from stiffness and correlation-length scaling agree within numerical uncertainties throughout the investigated coupling range. Suppressing coincident same-sign interlayer vortices removes the observed transition signatures over the investigated temperature range, revealing the sensitivity of critical behavior to local constraints on vortex configurations. Together with the confinement of single-layer vortices, these results provide a microscopic test of the composite-vortex mechanism, with implications for coupled layered superfluids and superconductors.",
+  "authors": [
+   "A. Ponticelli",
+   "L. Salasnich",
+   "A. De Candia",
+   "G. De Filippis",
+   "V. Cataudella",
+   "C. A. Perroni"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "6 pages, 4 figures; Supplemental Material: 5 pages, 1 figure",
+  "first_author": "A. Ponticelli",
+  "pdf_url": "http://arxiv.org/pdf/2612.46676",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-29",
+  "tags": [
+   "composites",
+   "monte-carlo"
+  ],
+  "title": "Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46907": {
+  "abstract": "Lipid membranes phase-separate into compositionally distinct domains whose size and shape are governed by the line tension of their boundary, so controlling domains means controlling line tension at the constitutive level. We show that composition-gradient elasticity---the dependence of a membrane's composition stiffness on the composition itself---provides such a control: the equilibrium line tension is the minimum path cost in composition space, not the cost of any prescribed composition profile. An exactly solvable ternary model makes this quantitative. A single stiffness parameter raises the line tension by 40% while leaving the coexisting compositions and the coexistence potential unchanged, and the interface width and the line tension scale in lockstep with a universal ratio, so a measured interface width fixes the line tension. The same parameter change contracts a circular membrane domain by about 3.4% and increases its bending deflection. This composition-controlled tension is mechanically distinct from the boundary work of Gaussian-rigidity contrast, which acts through a line bending moment and a normal force; three natural transmission conditions at a smooth interface keep the two contributions separate. The results form a quantitative constitutive chain from a measurable composition stiffness to line tension and then to domain shape, offering a design route for multi-component membranes and model cell systems.",
+  "authors": [
+   "Hao Wu"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "physics.bio-ph",
+   "physics.chem-ph"
+  ],
+  "comment": "18 pages, 7 figures, 2 tables",
+  "first_author": "Hao Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.46907",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-25",
+  "tags": [
+   "membranes"
+  ],
+  "title": "Exact composition-space control of multicomponent membrane domains",
+  "topics": [
+   "Microstructure, Morphology & Characterization",
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-25"
+ },
+ "2612.47132": {
+  "abstract": "Ultrafast control of refractive index is a key requirement for time-varying photonics, optical switching, and high-speed modulation. Epsilon-near-zero materials offer a powerful route to enhance light-matter interactions, but their nonlinear dynamics have been explored primarily in inorganic transparent conducting oxides, where control over the material response after fabrication remains limited. Organic conducting polymers provide a distinct opportunity: their carrier density, conductivity, and dielectric function can be chemically reconfigured. Here, we show that this material tunability enables direct control of the speed and strength of ultrafast refractive-index modulation in PEDOT:PSS near its epsilon-near-zero region. By comparing pristine and ethylene-glycol-treated films, we establish how doping reshapes the electronic response and carrier relaxation pathways, producing a faster, stronger and broader-band nonlinear modulation. We further show that pump tuning provides an additional optical control parameter, allowing the magnitude and spectral profile of the transient dielectric response to be selected. These results identify PEDOT:PSS as a dynamically tailorable nonlinear medium in which chemical processing and optical excitation jointly define the timescale, amplitude, and spectral character of the response. Organic conducting polymers therefore emerge as complementary epsilon-near-zero platforms for transparent, solution-processable, and ultrafast time-varying photonic systems.",
+  "authors": [
+   "W. Jaffray",
+   "S. Stengel",
+   "D. de Ceglia",
+   "P. Franceschini",
+   "V. M. Demartis",
+   "M. Gherardi",
+   "M. Bollani",
+   "Z. M. Kovacs-Vajna",
+   "A. Tognazzi",
+   "L. Carletti",
+   "M. Scalora",
+   "C. De Angelis",
+   "F. Torricelli",
+   "M. Ferrera",
+   "M. A. Vincenti"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": null,
+  "first_author": "W. Jaffray",
+  "pdf_url": "http://arxiv.org/pdf/2612.47132",
+  "primary_category": "physics.optics",
+  "published": "2026-12-29",
+  "tags": [
+   "conducting-polymers",
+   "pedot-pss"
+  ],
+  "title": "Doping-Controlled Ultrafast Nonlinear Dynamics in Organic Conductive Polymers",
+  "topics": [
+   "Conducting, Responsive & Compartment Polymers",
+   "Sustainability & Functional Applications"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47175": {
+  "abstract": "The directed polymer model is a disordered system in which a Gibbs change of measure for a random walk favours paths that collect large values from an i.i.d. space-time random environment. The model undergoes a transition from a weak disorder phase with diffusive paths to a strong disorder phase, where paths are expected to be superdiffusive, but two paths sampled independently in the same environment should collide at a positive fraction of times. Such full-path overlap results have previously been proved by Chatterjee (2019, arXiv:1806.04220) for a family of bounded disorder laws at low temperature, and by Bates and Chatterjee (2020, arXiv:1906.05502) for Gaussian disorder under a condition on the free energy. We extend these results to the entire strong disorder phase for disorder with finite exponential moments near zero. We also prove full-path overlap whenever the annealed free energy is infinite.",
+  "authors": [
+   "Zi'an Li",
+   "Rongfeng Sun",
+   "Ran Wei",
+   "Hang Zhang"
+  ],
+  "categories": [
+   "math.PR",
+   "math-ph"
+  ],
+  "comment": "36 pages. All results have been formalized in Lean 4. See https://github.com/DirectedPolymerLEAN/Full-Path-Overlap-Lean and the supporting Lean library https://github.com/DirectedPolymerLEAN/DirectedPolymer-SHF-KPZ-Lean",
+  "first_author": "Zi'an Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.47175",
+  "primary_category": "math.PR",
+  "published": "2026-12-29",
+  "tags": [],
+  "title": "Full-path overlap for directed polymers in strong disorder",
+  "topics": [
    "Informatics & Data Infrastructure"
   ],
   "updated": "2026-12-29"
+ },
+ "2612.47346": {
+  "abstract": "This work revisits the classical flat-punch indentation problem within the framework of Mindlin's form-II strain-gradient elasticity, uncovering new phenomena driven by the interplay between contact geometry and material length scale. The analysis is carried out under plane strain conditions, and the corresponding mixed boundary value problem is solved using integral equation techniques. Two distinct contact regimes are examined. In the first, assuming full contact beneath the rigid indenter, the pressure distribution exhibits hypersingular behavior with tensile (adhesive-like) tractions near the contact edges. These arise purely from kinematic constraints, without invoking any cohesive law or surface energy. The second regime emerges by relaxing the flatness assumption, allowing for partial separation beneath the punch. In this case, contact is sustained only within a central region, flanked by separation gaps near the edges and balanced by concentrated edge reactions. The resulting pressure is entirely positive and exhibits a classical square-root singularity. Both the contact width and edge forces are shown to depend sensitively on Poisson's ratio and the material length scale. Beyond a critical length, the contact region collapses, and the problem reduces to the superposition of two Flamant-type concentrated contact solutions. These findings reveal a rich class of indentation responses naturally captured by strain gradient elasticity - phenomena inaccessible to classical continuum models. They may have important implications for nano/micro-indentation experiments on materials with pronounced internal length scales, such as polymers, ceramics, composites, cellular solids, masonry, and biological tissues.",
+  "authors": [
+   "P. A. Gourgiotis",
+   "Th. Zisis",
+   "A. E. Giannakopoulos",
+   "H. G. Georgiadis"
+  ],
+  "categories": [
+   "math-ph"
+  ],
+  "comment": "35 pages, 9 figures. Accepted manuscript; Fig. 6a corrected with respect to the published version (see footnote on p. 18)",
+  "first_author": "P. A. Gourgiotis",
+  "pdf_url": "http://arxiv.org/pdf/2612.47346",
+  "primary_category": "math-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "composites"
+  ],
+  "title": "Contact in strain gradient elasticity: The rigid flat punch problem",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47793": {
+  "abstract": "The deformation of a liquid drop by an electric field is a longstanding problem in interfacial fluid mechanics. In many natural and engineered systems, fluid interfaces carry adsorbed proteins, lipids, polymers, or colloidal particles and can sustain appreciable interfacial viscous stresses. The present work represents a first step toward a systematic numerical investigation of the effects of surface shear and dilatational viscosities on the electrohydrodynamics of drops undergoing finite deformation. We couple the Taylor-Melcher leaky-dielectric model with the Boussinesq-Scriven constitutive equation for the interface and solve the resulting electrohydrodynamic problem using a three-dimensional spectral boundary integral method. We benchmark our numerical approach against existing small-deformation theory for viscous interfaces and previous numerical simulations of clean drops. We then extend the investigation to the finite-deformation regime, where nonlinear coupling among drop shape, electric stresses, and interfacial flow becomes significant. Three canonical configurations are considered: prolate drops with equator-to-pole circulation, prolate drops with pole-to-equator circulation, and oblate drops. Across these configurations, we examine the individual and combined effects of the two surface viscosities on drop deformation. Our results reveal the distinct roles of surface shear and dilatational viscosities in regulating electrohydrodynamic circulation and drop deformation. We further examine the extent to which the physical mechanisms identified through small-deformation theory can account for the observed behavior at finite deformations.",
+  "authors": [
+   "Ali Gürbüz",
+   "Debasish Das",
+   "Y. N. Young",
+   "Herve Nganguia",
+   "On Shun Pak"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cond-mat.soft"
+  ],
+  "comment": "22 pages, 9 figures",
+  "first_author": "Ali Gürbüz",
+  "pdf_url": "http://arxiv.org/pdf/2612.47793",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-30",
+  "tags": [
+   "benchmarking"
+  ],
+  "title": "Finite electrohydrodynamic deformation of drops with viscous interfaces",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.47861": {
+  "abstract": "Quadratic electron-phonon interactions have recently been shown to substantially influence electronic phenomena, including polaron formation, bipolaron binding, and light-induced superconductivity. Motivated by advances in experimental quantum simulation, we study a quadratic spin-Holstein model that may be realized with one-dimensional chains of trapped ions and that is related through a Jordan-Wigner transformation to spinless fermions with quadratic electron-phonon interaction. Using a variational non-Gaussian state ansatz, we access strongly correlated regimes and map out the ground-state phase diagram at half filling, identifying charge density wave (CDW), phase separation (PS), and bond order wave (BOW) phases. The uniform superconducting branch is metastable both at and away from half filling within the regimes studied. Simulations with open boundary conditions, relevant for experimental implementations, reveal strong edge depletion and bulk states with coexisting CDW and BOW signatures. Our results underscore the computational challenges of simulating such non-linearly interacting systems, particularly at strong coupling where competing orders and correlated phases emerge, and position trapped ions as a promising platform for exploring fermion-boson physics beyond linear interactions.",
+  "authors": [
+   "Yi-Fan Qu",
+   "Johannes Knörzer",
+   "Tao Shi",
+   "Eugene Demler"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": "14 pages, 7 figures",
+  "first_author": "Yi-Fan Qu",
+  "pdf_url": "http://arxiv.org/pdf/2612.47861",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-30",
+  "tags": [
+   "phase-separation"
+  ],
+  "title": "Competing phases in a quadratic spin-Holstein model",
+  "topics": [
+   "Microstructure, Morphology & Characterization"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48080": {
+  "abstract": "We study the effects of quartic elasticity on the thermally activated motion of dipolar skyrmion chains in disordered media. For a purely quartic elastic line, thermal fluctuations generate an effective tension given exactly by ($σ_{\\mathrm{eff}}=[Γ(1/4)/Γ(3/4)]\\sqrt{λ_q k_BT}/a$), in agreement with stochastic simulations. At low driving forces, the chain exhibits aging, with a velocity that decays as ($v\\sim t^{-θ_{\\mathrm{age}}}$). The associated logarithmic growth of activation barriers imposes an observability limit, ($U_0/k_BT\\leq(1-θ_{\\mathrm{age}})\\ln(t/τ_0)$), which prevents direct measurements of the asymptotic creep exponent in the strong-pinning regime studied here. Equilibrium transfer-matrix calculations yield ($ζ=0.67\\pm0.01$) and ($θ=0.34\\pm0.01$), consistent with directed-polymer universality. No distinct quartic scaling regime is observed over the investigated length scales. These equilibrium exponents predict a creep exponent of ($μ=0.26\\pm0.01$) in the weak-collective-pinning regime, despite the nonharmonic microscopic elasticity.",
+  "authors": [
+   "Rodrigo C. Silva",
+   "Ricardo L. Silva"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.mes-hall"
+  ],
+  "comment": "11 pages, 7 figures",
+  "first_author": "Rodrigo C. Silva",
+  "pdf_url": "http://arxiv.org/pdf/2612.48080",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "Thermally emergent tension in a quartic elastic line and the aging limit on creep measurements: a driven magnetic skyrmion chain",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48199": {
+  "abstract": "Between perfect order and randomness lies correlated disorder, a hidden form of structural organization that underpins the optical, wetting and biological functions of many natural surfaces. Yet engineered nanopatterns are still described almost entirely by pitch and feature size, and their degree of order is rarely controlled or quantified. Here we show that the degree of order in block copolymer micelle monolayers can be set in solution, before the film forms. For a single polystyrene-block-poly(2-vinylpyridine) of a fixed molecular weight (Mn 195-b-165 kg/mol) in m-xylene, the dissolution temperature (Tdiss) sets the equilibrium micelle size (mean radii 27-49 nm) and dispersity, while concentration sets their areal density, together determining how the micelles pack. Spin-coating the cooled solution yields monolayers with pitches of 86-247 nm and order ranging from glassy packing to positional correlations extending over about eight pitches, without substrate functionalization, metal infiltration or post-assembly annealing. We introduce a dimensionless order metric that ranks processing conditions by the intermediate-range order they produce, and show that six of nine conditions suppress large-scale density fluctuations, consistent with class III hyperuniformity. Order thus becomes a tunable, quantifiable design parameter alongside pitch and feature size, enabling systematic studies of how it shapes surface function.",
+  "authors": [
+   "Arash Pirouz",
+   "Ioannis Papakonstantinou",
+   "Martyna Michalska"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mtrl-sci",
+   "physics.app-ph"
+  ],
+  "comment": "33 pages, 7 figures, Supplementary Information included",
+  "first_author": "Arash Pirouz",
+  "pdf_url": "http://arxiv.org/pdf/2612.48199",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-30",
+  "tags": [
+   "block-copolymer"
+  ],
+  "title": "Controlling disorder in monolayers of self-assembled block copolymer micelles",
+  "topics": [
+   "Informatics & Data Infrastructure"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48415": {
+  "abstract": "How do nonreciprocal interactions acting over a finite distance along a polymer contour affect the conformation and dynamics of the entire chain? We address this question using a generalized Rouse model for an open semiflexible Gaussian chain. We show that finite-range nonreciprocal interactions can enhance tangent correlations between segments separated by contour distances well beyond the interaction range. The competition between this enhancement and the suppression of short-range tangent correlations determines whether the chain contracts or swells. At fixed driving strength and interaction range, increasing the bending rigidity can induce two successive conformational reversals, from contraction to swelling and back to contraction relative to a passive chain of the same rigidity. Varying the interaction range alone can induce multiple reversals. At intermediate rigidity, increasing the driving strength induces a crossover from contraction to swelling, accompanied by a continuous decrease in the correlation times of both the end-to-end vector and the fluctuations in the radius of gyration. Nonreciprocal coupling to faster internal modes shortens the memory of the dominant conformational fluctuation. The same interactions generate a net propulsive force determined by the relative displacement of the two end regions of the chain. Increasing the interaction range can enhance center-of-mass diffusion even as the mean-square propulsive force decreases, because the force remains correlated for longer.",
+  "authors": [
+   "Wen-de Tian"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "physics.bio-ph",
+   "physics.chem-ph"
+  ],
+  "comment": "22 pages, 8 figures",
+  "first_author": "Wen-de Tian",
+  "pdf_url": "http://arxiv.org/pdf/2612.48415",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "Conformation and Dynamics of Semiflexible Gaussian Chains with Finite-Range Nonreciprocal Interactions",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48476": {
+  "abstract": "This paper develops local similarity solutions for a moving laser heat source in a power-law, rate-sensitive, thermally softening, incompressible-plastic solid. The formulation separates the temperature field, controlled asymptotically by nonlinear heat conduction, from the quasi-static mechanical and plastic-work fields driven by the moving source. Closed-form scaling exponents are obtained for three-dimensional point-source and two-dimensional line-source geometries, including the logarithmic special case of Fourier conduction in two dimensions. The resulting boundary-layer equations provide compact estimates of stress and plastic-work singularities near the laser track, identify when thermal softening regularizes the stress field, and furnish reduced benchmark problems for finite-element and process-scale models of residual stress in metal additive manufacturing. Reproducible programs are supplied as supplementary material.",
+  "authors": [
+   "Ignacio Romero",
+   "Michael Ortiz"
+  ],
+  "categories": [
+   "math-ph"
+  ],
+  "comment": null,
+  "first_author": "Ignacio Romero",
+  "pdf_url": "http://arxiv.org/pdf/2612.48476",
+  "primary_category": "math-ph",
+  "published": "2026-12-30",
+  "tags": [
+   "additive-manufacturing",
+   "benchmarking"
+  ],
+  "title": "Asymptotic thermoplastic singular fields in laser additive manufacturing",
+  "topics": [
+   "Informatics & Data Infrastructure",
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48705": {
+  "abstract": "The features that extensive air showers (EAS) imprint on the ground encode the nature of the primary particle and underpin its reconstruction by wide-field, ground-based particle detector arrays. We present a systematic characterization of these ground-level signatures for gamma- and proton-induced showers in the PeV range, through Monte Carlo simulations performed with CORSIKA v7.4100, for fixed primary energies from 70 TeV to 7 PeV and zenith angles of 15° and 35° at a high-altitude (4770 m a.s.l.) SWGO-like site. We study the energy and lateral distributions of muons, electrons and photons at the ground, the footprint morphology and its evolution with zenith angle, and the muon lateral containment. While the electromagnetic component is comparable for the two primaries, proton showers contain about one order of magnitude more muons than gamma showers of the same energy. As a direct application, we show that the ratio of the muon density to the electromagnetic particle density provides a clean gamma/hadron discriminator across the two decades in primary energy and at both zenith angles, and that this separation is retained under a realistic 5% sampling of the shower footprint, representative of the sparse outer region of water-Cherenkov detector arrays. We further show that the energetic muons are not produced independently of one another: their per-shower multiplicity is overdispersed with respect to a Poisson distribution of the same mean, and the height of the first interaction accounts for about half of this excess variance in proton showers but for none of it in gamma showers, whose energetic muons instead arrive in bunches from a single rare photonuclear interaction. We finally discuss the residual overlap between muon-rich gamma and muon-poor proton showers and its implications for hadronic interaction models in the context of the Muon Puzzle.",
+  "authors": [
+   "Luis Recabarren Vergara",
+   "Michele Doro",
+   "Cornelia Arcaro",
+   "Tommaso Dorigo",
+   "Tommaso Guercio",
+   "Riccardo Lui",
+   "Marinella Visentini"
+  ],
+  "categories": [
+   "astro-ph.HE"
+  ],
+  "comment": "32 pages, 21 figures. Published in Universe",
+  "first_author": "Luis Recabarren Vergara",
+  "pdf_url": "http://arxiv.org/pdf/2612.48705",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-30",
+  "tags": [
+   "monte-carlo",
+   "polymer-morphology"
+  ],
+  "title": "Ground-Level Signatures of Gamma- and Proton-Induced Extensive Air Showers in the PeV Range",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48784": {
+  "abstract": "Controlling the impact of particle suspension droplets on a substrate is essential for applications such as inkjet printing, additive manufacturing, and surface cleaning, yet how microscopic interactions among particles determine macroscopic behaviours of suspension droplets remains poorly understood. Here, we develop a coupled lattice Boltzmann and discrete element model that accounts for hydrodynamic, capillary and frictional interactions. We numerically investigate the impact dynamics of suspension droplets containing particle clusters on nonwetting surfaces. We show that varying particle volume fraction, initial gaps, and contact friction enables control of droplet impact outcomes, including bouncing, fast bouncing, and deposition. We find that small gaps strengthen normal contact loading, whereas increasing friction raises tangential loading towards saturation, promoting elastic energy storage and collective recoil. By quantifying the competition between elastic recovery and mechanical energy losses, we derive criteria distinguishing the three impact outcomes. An effective spring and damper model is further proposed to describe how particle arrangement changes collective recoil. Our findings may guide the design of suspension formulations for controlled deposition on nonwetting surfaces and rapid liquid detachment.",
+  "authors": [
+   "Geng Wang",
+   "Junyu Yang",
+   "Timan Lei",
+   "Jin Chen",
+   "Kai Li",
+   "Kai H. Luo"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Geng Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.48784",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-30",
+  "tags": [
+   "additive-manufacturing"
+  ],
+  "title": "Impact dynamics of particle suspension droplets on nonwetting surfaces: a mesoscopic study",
+  "topics": [
+   "Processing, Manufacturing & Composites"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48841": {
+  "abstract": "Animals with six or more legs constitute much of terrestrial animal diversity, yet the pursuit of agility in robotics has largely focused on machines with two or four legs. The benefits of additional legs are commonly attributed to stability and robustness, leaving fundamental questions unresolved: Can additional legs make robots faster and more adaptable, and how do these benefits depend on environmental conditions? Here, we develop a physics-designed control framework integrating geometric and statistical mechanics to uncover controllers that emerge with increasing morphological complexity. We demonstrate that conventional control symmetries constrain the locomotor benefits of additional legs and that breaking these symmetries fundamentally changes how locomotion speed scales with leg number. On flat terrain, appropriately coordinating contralateral and ipsilateral asymmetries enables approximately linear growth in speed with leg number over the investigated range, with an 8-legged robot moving at more than double the speed of a 4-legged robot, whereas symmetric controllers exhibit diminishing returns. The optimal asymmetries are environment-dependent. Our framework regulates these asymmetries, allowing a hexapod to maintain or even exceed its flat-terrain speed across challenging environments, including shallow granular media, dense vegetation, and blown-in attic insulation. By comparison, a simulation-trained reinforcement learning policy and conventional symmetric controllers degrade substantially on previously uncharacterized terrain. Coupling these physics principles with machine learning enables adaptive gait selection on unfamiliar terrain. These findings identify limb coordination as a key determinant of how morphological complexity translates into locomotor performance, establishing a predictive foundation for environment-specific co-design of robot morphology and control.",
+  "authors": [
+   "Jackson Habala",
+   "Chen Mo",
+   "Guijing Duan",
+   "Andrei Zamfiroiu",
+   "Xiyuan Wang",
+   "Sihan Wang",
+   "Yaohao Long",
+   "Shaoshu Su",
+   "Joseph Fleitz",
+   "Patrick Krueger",
+   "Malachi Walker",
+   "Killian Lekoubou",
+   "Elliott Regan",
+   "Pratyush Bhatt",
+   "Naheel Naeem",
+   "Juntao He",
+   "Chen Wang",
+   "Di Luo",
+   "Baxi Chong"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": null,
+  "first_author": "Jackson Habala",
+  "pdf_url": "http://arxiv.org/pdf/2612.48841",
+  "primary_category": "cs.RO",
+  "published": "2026-12-30",
+  "tags": [
+   "polymer-morphology"
+  ],
+  "title": "More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion",
+  "topics": [
+   "Molecular Dynamics & Multiscale Modeling"
+  ],
+  "updated": "2026-12-30"
  }
 }

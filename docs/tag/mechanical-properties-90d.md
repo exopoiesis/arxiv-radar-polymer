@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>mechanical-properties — 90d</h1>
-  <span class="paper-count">144 papers</span>
+  <span class="paper-count">140 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <strong>90d</strong> <a href="mechanical-properties-360d.html">360d</a> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44831.html">Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin</a></div></td>
+<td>Fumiaki Nakai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44831">2612.44831</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43884.html">Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies</a></div><div class="paper-tags"><a href="phase-separation-90d.html">phase-separation</a></div></td>
+<td>Aaron Brunk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43884">2612.43884</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42726.html">Drift-Wave Turbulence in Strongly Coupled Dusty Plasma</a></div></td>
@@ -842,41 +854,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03317.html">Fully mixed finite element methods for the coupling of viscoelasticity and reaction-diffusion models</a></div><div class="paper-tags"><a href="benchmarking-90d.html">benchmarking</a></div></td>
 <td>Alonso J. Bustos et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03317">2610.03317</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.00892.html">Polymer viscoelasticity from an orientational closure with implicit stretch</a></div></td>
-<td>Souta Miyamoto et al.</td>
-<td><a href="http://arxiv.org/abs/2610.00892">2610.00892</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01015.html">Initial condition recovery in nonlinear damped viscous photoacoustic tomography using a convolutional neural network-guided gradient-free optimization framework</a></div></td>
-<td>Madhu Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01015">2610.01015</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01258.html">ColoACT: Multi-Cue Action Chunking for Smooth Autonomous Colon Navigation on a Self-Propelled Endoscopic Robot</a></div></td>
-<td>Jian Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01258">2610.01258</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01487.html">The Vanishing-Diffusion Limit of an Incompressible Visco-Morphoelastic System: Weak Solutions and a Jaumann Defect</a></div></td>
-<td>Swarupananda Banerjee et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01487">2610.01487</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02026.html">Interpreting effective homogeneous rheologies through a local differential map with application to the Moon</a></div><div class="paper-tags"><a href="rheology-90d.html">rheology</a></div></td>
-<td>Yeva Gevorgyan</td>
-<td><a href="http://arxiv.org/abs/2610.02026">2610.02026</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02474.html">Linear stability of electroconvection in a viscoelastic electrolyte: polymeric-work pathways and eigenmode selection</a></div></td>
-<td>Minyoung Kim</td>
-<td><a href="http://arxiv.org/abs/2610.02474">2610.02474</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,24 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47861.html">Competing phases in a quadratic spin-Holstein model</a></div></td>
+<td>Yi-Fan Qu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47861">2612.47861</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44388.html">Vanishing tension selects and chirality twists scalar active networks</a></div></td>
+<td>Mintu Karmakar</td>
+<td><a href="http://arxiv.org/abs/2612.44388">2612.44388</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43884.html">Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies</a></div><div class="paper-tags"><a href="mechanical-properties-7d.html">mechanical-properties</a></div></td>
+<td>Aaron Brunk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43884">2612.43884</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42656.html">Anomalous domain coarsening with interfacial singularities in a spinor Bose-Einstein condensate</a></div></td>
 <td>Ryuta Ito et al.</td>
@@ -26,23 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42251.html">Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory</a></div><div class="paper-tags"><a href="composites-7d.html">composites</a></div></td>
 <td>Mrityunjay Kothari</td>
 <td><a href="http://arxiv.org/abs/2612.42251">2612.42251</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38269.html">Chemically sustained turbulence in active emulsions</a></div></td>
-<td>Yuxuan Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38269">2612.38269</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39118.html">Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States</a></div></td>
-<td>Nishwal Gora et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39118">2612.39118</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39216.html">Luttinger&#x27;s theorem and bipolaron phase separation in the adiabatic Holstein model</a></div></td>
-<td>Matheus de Sousa</td>
-<td><a href="http://arxiv.org/abs/2612.39216">2612.39216</a></td>
 </tr>
 </tbody></table>
