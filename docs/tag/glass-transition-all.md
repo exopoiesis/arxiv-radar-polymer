@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>glass-transition — all</h1>
-  <span class="paper-count">162 papers</span>
+  <span class="paper-count">159 papers</span>
   <nav class="window-nav"><a href="glass-transition-7d.html">7d</a> <a href="glass-transition-30d.html">30d</a> <a href="glass-transition-90d.html">90d</a> <a href="glass-transition-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -968,23 +968,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.04598.html">Chondrites as thermal and mechanical archives of accretion processes in the Solar protoplanetary disk</a></div></td>
 <td>Anthony Seret et al.</td>
 <td><a href="http://arxiv.org/abs/2412.04598">2412.04598</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06461.html">A fast transferable method for predicting the glass transition temperature of polymers from chemical structure</a></div><div class="paper-tags"><a href="qspr-all.html">qspr</a></div></td>
-<td>Sebastian Brierley-Croft et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06461">2411.06461</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13444.html">Three state random energy model</a></div></td>
-<td>Sumedha et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13444">2410.13444</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00531.html">Transmission of mobility via cooperative mechanisms in soft active matter</a></div></td>
-<td>Victor Teboul</td>
-<td><a href="http://arxiv.org/abs/2411.00531">2411.00531</a></td>
 </tr>
 </tbody></table>

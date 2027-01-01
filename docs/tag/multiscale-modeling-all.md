@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>multiscale-modeling — all</h1>
-  <span class="paper-count">35 papers</span>
+  <span class="paper-count">33 papers</span>
   <nav class="window-nav"><a href="multiscale-modeling-7d.html">7d</a> <a href="multiscale-modeling-30d.html">30d</a> <a href="multiscale-modeling-90d.html">90d</a> <a href="multiscale-modeling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -212,17 +212,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.11728.html">Double-tough ceramics: Optimization-supported multiscale computational design</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Jian Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2501.11728">2501.11728</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01402.html">Homogenization of a multiscale model for water transport in vegetated soil</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Andrew Mair et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01402">2411.01402</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01541.html">Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Haoxiang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01541">2411.01541</a></td>
 </tr>
 </tbody></table>

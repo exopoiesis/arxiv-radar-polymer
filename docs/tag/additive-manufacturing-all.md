@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>additive-manufacturing — all</h1>
-  <span class="paper-count">384 papers</span>
+  <span class="paper-count">371 papers</span>
   <nav class="window-nav"><a href="additive-manufacturing-7d.html">7d</a> <a href="additive-manufacturing-30d.html">30d</a> <a href="additive-manufacturing-90d.html">90d</a> <a href="additive-manufacturing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2240,83 +2240,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03674.html">Performance-driven Computational Design of Multi-terminal Compositionally Graded Alloy Structures using Graphs</a></div></td>
 <td>Marshall D. Allen et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03674">2412.03674</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08655.html">Analysis of $(3+1)D$ and $(2+1)D$ nonlinear ultrasonic waves using conformal invariance</a></div><div class="paper-tags"><a href="spectroscopy-all.html">spectroscopy</a></div></td>
-<td>Sadataka Furui et al.</td>
-<td><a href="http://arxiv.org/abs/2412.08655">2412.08655</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18638.html">Effects of isotherm patterns on cellular interface morphologies of melt pool origin</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Saurabh Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18638">2411.18638</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13108.html">Demonstrating the Suitability of Neuromorphic, Event-Based, Dynamic Vision Sensors for In Process Monitoring of Metallic Additive Manufacturing and Welding</a></div></td>
-<td>David Mascareñas et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13108">2411.13108</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13234.html">Extremum and Nash Equilibrium Seeking with Delays and PDEs: Designs &amp; Applications</a></div></td>
-<td>Tiago Roux Oliveira et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13234">2411.13234</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11734.html">Joint-Space Control of a Structurally Elastic Humanoid Robot</a></div></td>
-<td>Connor W. Herron et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11734">2411.11734</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10822.html">A Data-Efficient Sequential Learning Framework for Melt Pool Defect Classification in Laser Powder Bed Fusion</a></div><div class="paper-tags"><a href="enhanced-sampling-all.html">enhanced-sampling</a></div></td>
-<td>Ahmed Shoyeb Raihan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10822">2411.10822</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10887.html">Practitioner Paper: Decoding Intellectual Property: Acoustic and Magnetic Side-channel Attack on a 3D Printer</a></div></td>
-<td>Amirhossein Jamarani et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10887">2411.10887</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.08821.html">Drying of Soft Colloidal Films</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a> · <a href="membranes-all.html">membranes</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Keumkyung Kuk et al.</td>
-<td><a href="http://arxiv.org/abs/2407.08821">2407.08821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22496.html">Resolving thermal gradients and solidification velocities during laser melting of a refractory alloy</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Hyunggon Park et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22496">2410.22496</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08326.html">On the application of components manufactured with stereolithographic 3D printing in high vacuum systems</a></div></td>
-<td>Aleksandar Radic et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08326">2406.08326</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02810.html">Leveraging Vision-Language Models for Manufacturing Feature Recognition in CAD Designs</a></div></td>
-<td>Muhammad Tayyab Khan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02810">2411.02810</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.00877.html">Digital Twins in Additive Manufacturing: A Systematic Review</a></div></td>
-<td>Md Manjurul Ahsan et al.</td>
-<td><a href="http://arxiv.org/abs/2409.00877">2409.00877</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00960.html">Scalable AI Framework for Defect Detection in Metal Additive Manufacturing</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Duy Nhat Phan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00960">2411.00960</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>enhanced-sampling — all</h1>
-  <span class="paper-count">20 papers</span>
+  <span class="paper-count">19 papers</span>
   <nav class="window-nav"><a href="enhanced-sampling-7d.html">7d</a> <a href="enhanced-sampling-30d.html">30d</a> <a href="enhanced-sampling-90d.html">90d</a> <a href="enhanced-sampling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -128,11 +128,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00436.html">Insights into Dermal Permeation of Skin Oil Oxidation Products from Enhanced Sampling Molecular Dynamics Simulation</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Rinto Thomas et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00436">2412.00436</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10822.html">A Data-Efficient Sequential Learning Framework for Melt Pool Defect Classification in Laser Powder Bed Fusion</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a></div></td>
-<td>Ahmed Shoyeb Raihan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10822">2411.10822</a></td>
 </tr>
 </tbody></table>

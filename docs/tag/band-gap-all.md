@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>band-gap — all</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">20 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <a href="band-gap-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -134,17 +134,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07609.html">Optical studies of melanin films as a material for solar light absorbers</a></div><div class="paper-tags"><a href="conducting-polymers-all.html">conducting-polymers</a></div></td>
 <td>T. Obukhova et al.</td>
 <td><a href="http://arxiv.org/abs/2412.07609">2412.07609</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13986.html">On the applicability of CCSD(T) for dispersion interactions in large conjugated systems</a></div><div class="paper-tags"><a href="benchmarking-all.html">benchmarking</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>S. Lambie et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13986">2411.13986</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03218.html">Suppression of Phase Separation in AlGaInAs Compositionally Graded Buffers for 1550 nm Photovoltaic Converters on GaAs</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a> · <a href="tem-all.html">tem</a></div></td>
-<td>Kevin L. Schulte et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03218">2411.03218</a></td>
 </tr>
 </tbody></table>

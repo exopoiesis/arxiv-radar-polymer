@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>catalyst-design — all</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="catalyst-design-7d.html">7d</a> <a href="catalyst-design-30d.html">30d</a> <a href="catalyst-design-90d.html">90d</a> <a href="catalyst-design-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,11 +140,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.05751.html">Evaluation of tetracycline photocatalytic degradation using NiFe2O4/CeO2/GO nanocomposite for environmental remediation: In silico molecular docking, Antibacterial performance, degradation pathways, and DFT calculations</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="crystallinity-all.html">crystallinity</a> · <a href="nanocomposites-all.html">nanocomposites</a> · <a href="polymer-degradation-all.html">polymer-degradation</a></div></td>
 <td>Misbah latif et al.</td>
 <td><a href="http://arxiv.org/abs/2503.05751">2503.05751</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14732.html">Constant-Potential Machine Learning Molecular Dynamics Simulations Reveal Potential-Regulated Cu Cluster Formation on MoS$_{2}$</a></div><div class="paper-tags"><a href="mlff-all.html">mlff</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Jingwen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14732">2411.14732</a></td>
 </tr>
 </tbody></table>

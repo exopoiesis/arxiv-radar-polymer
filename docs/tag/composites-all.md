@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>composites — all</h1>
-  <span class="paper-count">300 papers</span>
+  <span class="paper-count">293 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <a href="composites-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1772,47 +1772,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01321.html">Physically Constrained 3D Diffusion for Inverse Design of Fiber-reinforced Polymer Composite Materials</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="inverse-design-all.html">inverse-design</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
 <td>Pei Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01321">2412.01321</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14492.html">Hierarchical multiscale fracture modeling of carbon-nitride nanosheet reinforced composites by combining cohesive phase-field and molecular dynamics</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="nanocomposites-all.html">nanocomposites</a></div></td>
-<td>Qinghua Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14492">2411.14492</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12613.html">The mean field approximation for a system of triplet bosons in nickelates</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>V. S. Ryumshin et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12613">2411.12613</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10044.html">Comprehensive creep compliance characterization of orthotropic materials using a cost-effective automated system</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Jonas M. Maas et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10044">2411.10044</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07571.html">A Composite Hydrogel of Porous Gold Nanorods and Gelatin: Nanoscale Structure and Rheo-Mechanical Properties</a></div><div class="paper-tags"><a href="hydrogels-all.html">hydrogels</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Irfan Khan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07571">2411.07571</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.16057.html">Corner Charge Fluctuations and Many-Body Quantum Geometry</a></div></td>
-<td>Xiao-Chuan Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.16057">2408.16057</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11887.html">Inverse Diffusion Approximation for Extraction of Scattering and Absorption Coefficients in Highly Scattering Media</a></div></td>
-<td>Lingxi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11887">2411.11887</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01541.html">Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling</a></div><div class="paper-tags"><a href="multiscale-modeling-all.html">multiscale-modeling</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Haoxiang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01541">2411.01541</a></td>
 </tr>
 </tbody></table>

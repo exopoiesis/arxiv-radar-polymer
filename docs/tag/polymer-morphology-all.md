@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>polymer-morphology — all</h1>
-  <span class="paper-count">391 papers</span>
+  <span class="paper-count">378 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <a href="polymer-morphology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2282,83 +2282,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03190.html">Phase field simulations of thermal annealing for all-small molecule organic solar cells</a></div><div class="paper-tags"><a href="organic-photovoltaics-all.html">organic-photovoltaics</a> · <a href="phase-separation-all.html">phase-separation</a></div></td>
 <td>Yasin Ameslon et al.</td>
 <td><a href="http://arxiv.org/abs/2408.03190">2408.03190</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19599.html">Hierarchical domain structures in buckled ferroelectric free sheets</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>David Pesquera et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19599">2411.19599</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15833.html">A review of geometric modeling methods in microstructure design and manufacturing</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Qiang Zou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15833">2411.15833</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18638.html">Effects of isotherm patterns on cellular interface morphologies of melt pool origin</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a></div></td>
-<td>Saurabh Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18638">2411.18638</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13853.html">On the geometry of topological defects in glasses</a></div></td>
-<td>Zhen Wei Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13853">2411.13853</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12809.html">Evolution of Supernova Remnants in a Cloudy Multiphase Interstellar Medium</a></div></td>
-<td>Minghao Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12809">2411.12809</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10518.html">DECaPS and SMA discovery of a highly-inclined class I YSO with an outflow: IRAS 08235-4316</a></div></td>
-<td>Joshua Bennett Lovell et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10518">2411.10518</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08812.html">A combined diffusion/rate equation model to describe charge generation in phase-separated donor-acceptor blends</a></div><div class="paper-tags"><a href="organic-photovoltaics-all.html">organic-photovoltaics</a></div></td>
-<td>Phillip Teschner et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08812">2411.08812</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div><div class="paper-tags"><a href="mlff-all.html">mlff</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Micah Nichols et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.08821.html">Drying of Soft Colloidal Films</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="coarse-grained-all.html">coarse-grained</a> · <a href="membranes-all.html">membranes</a></div></td>
-<td>Keumkyung Kuk et al.</td>
-<td><a href="http://arxiv.org/abs/2407.08821">2407.08821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22496.html">Resolving thermal gradients and solidification velocities during laser melting of a refractory alloy</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a></div></td>
-<td>Hyunggon Park et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22496">2410.22496</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15519.html">Convolution tensor decomposition for efficient high-resolution solutions to the Allen-Cahn equation</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a></div></td>
-<td>Ye Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15519">2410.15519</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01402.html">Homogenization of a multiscale model for water transport in vegetated soil</a></div><div class="paper-tags"><a href="multiscale-modeling-all.html">multiscale-modeling</a></div></td>
-<td>Andrew Mair et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01402">2411.01402</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01541.html">Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="multiscale-modeling-all.html">multiscale-modeling</a></div></td>
-<td>Haoxiang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01541">2411.01541</a></td>
 </tr>
 </tbody></table>

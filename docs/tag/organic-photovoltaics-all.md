@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>organic-photovoltaics — all</h1>
-  <span class="paper-count">37 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="organic-photovoltaics-7d.html">7d</a> <a href="organic-photovoltaics-30d.html">30d</a> <a href="organic-photovoltaics-90d.html">90d</a> <a href="organic-photovoltaics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -224,17 +224,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03190.html">Phase field simulations of thermal annealing for all-small molecule organic solar cells</a></div><div class="paper-tags"><a href="phase-separation-all.html">phase-separation</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Yasin Ameslon et al.</td>
 <td><a href="http://arxiv.org/abs/2408.03190">2408.03190</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08812.html">A combined diffusion/rate equation model to describe charge generation in phase-separated donor-acceptor blends</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Phillip Teschner et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08812">2411.08812</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.20839.html">Exciton dissociation in organic solar cells: An embedded charge transfer state model</a></div></td>
-<td>Jouda Jemaa Khabthani et al.</td>
-<td><a href="http://arxiv.org/abs/2407.20839">2407.20839</a></td>
 </tr>
 </tbody></table>

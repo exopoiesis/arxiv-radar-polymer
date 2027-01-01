@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>thermal-conductivity — all</h1>
-  <span class="paper-count">93 papers</span>
+  <span class="paper-count">91 papers</span>
   <nav class="window-nav"><a href="thermal-conductivity-7d.html">7d</a> <a href="thermal-conductivity-30d.html">30d</a> <a href="thermal-conductivity-90d.html">90d</a> <a href="thermal-conductivity-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -560,17 +560,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.09336.html">Thermal effects on the lifetime of evaporating drops on fibers</a></div></td>
 <td>Marie Corpart et al.</td>
 <td><a href="http://arxiv.org/abs/2412.09336">2412.09336</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16212.html">Mesoscale simulation model for odd fluids</a></div><div class="paper-tags"><a href="coarse-grained-all.html">coarse-grained</a></div></td>
-<td>Yuxing Jiao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16212">2411.16212</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12737.html">Effects of Neutron Radiation on the Thermal Conductivity of Highly Oriented Pyrolitic Graphite</a></div></td>
-<td>Marcilei A. Guazzelli et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12737">2411.12737</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>nanocomposites — all</h1>
-  <span class="paper-count">86 papers</span>
+  <span class="paper-count">82 papers</span>
   <nav class="window-nav"><a href="nanocomposites-7d.html">7d</a> <a href="nanocomposites-30d.html">30d</a> <a href="nanocomposites-90d.html">90d</a> <a href="nanocomposites-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -506,29 +506,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02516.html">Ultrafast Superradiant Scintillation from Weakly Confined CsPbBr3 Nanocrystals</a></div></td>
 <td>Matteo L. Zaffalon et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02516">2412.02516</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17259.html">Resurfaced CsPbBr3 Nanocrystals Enable Free Radical Thermal Polymerization of Efficient Ultrafast Polyvinyl Styrene Nanocomposite Scintillators</a></div><div class="paper-tags"><a href="polymerization-all.html">polymerization</a></div></td>
-<td>Francesco Carulli et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17259">2411.17259</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07785.html">Gold diamond Nanocomposites Efficiently Generate Hydrated Electrons upon Absorption of Visible Light</a></div></td>
-<td>Silvia Orlanducci et al.</td>
-<td><a href="http://arxiv.org/abs/2412.07785">2412.07785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14492.html">Hierarchical multiscale fracture modeling of carbon-nitride nanosheet reinforced composites by combining cohesive phase-field and molecular dynamics</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="mechanical-properties-all.html">mechanical-properties</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Qinghua Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14492">2411.14492</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11367.html">Proposal for an electrically controlled terahertz micro-oscillator</a></div></td>
-<td>V. G. Bordo</td>
-<td><a href="http://arxiv.org/abs/2411.11367">2411.11367</a></td>
 </tr>
 </tbody></table>

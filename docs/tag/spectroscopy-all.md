@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>spectroscopy — all</h1>
-  <span class="paper-count">127 papers</span>
+  <span class="paper-count">125 papers</span>
   <nav class="window-nav"><a href="spectroscopy-7d.html">7d</a> <a href="spectroscopy-30d.html">30d</a> <a href="spectroscopy-90d.html">90d</a> <a href="spectroscopy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -764,17 +764,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14675.html">Quantum dynamics of photophysical aggregates in conjugated polymers</a></div></td>
 <td>Henry J. Kantrow et al.</td>
 <td><a href="http://arxiv.org/abs/2411.14675">2411.14675</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08655.html">Analysis of $(3+1)D$ and $(2+1)D$ nonlinear ultrasonic waves using conformal invariance</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a></div></td>
-<td>Sadataka Furui et al.</td>
-<td><a href="http://arxiv.org/abs/2412.08655">2412.08655</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06226.html">Terahertz-permittivity of Carbon Nitrides: Revealing humidity-enhanced dielectric properties on the picosecond timescales relevant for charge carrier photogeneration</a></div><div class="paper-tags"><a href="dielectric-properties-all.html">dielectric-properties</a></div></td>
-<td>Reehab Jahangir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06226">2411.06226</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hydrogels — all</h1>
-  <span class="paper-count">185 papers</span>
+  <span class="paper-count">178 papers</span>
   <nav class="window-nav"><a href="hydrogels-7d.html">7d</a> <a href="hydrogels-30d.html">30d</a> <a href="hydrogels-90d.html">90d</a> <a href="hydrogels-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1082,47 +1082,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02404.html">Ultra low-cost fabrication of homogeneous alginate hydrogel microspheres in symmetry designed microfluidic device</a></div></td>
 <td>Qing Qin et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02404">2412.02404</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13306.html">Flexible electrical impedance tomography for tactile interfaces</a></div></td>
-<td>Huazhi Dong et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13306">2411.13306</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.00011.html">Bayesian optimal design accelerates discovery of material properties from bubble dynamics</a></div><div class="paper-tags"><a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Tianyi Chu et al.</td>
-<td><a href="http://arxiv.org/abs/2409.00011">2409.00011</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07571.html">A Composite Hydrogel of Porous Gold Nanorods and Gelatin: Nanoscale Structure and Rheo-Mechanical Properties</a></div><div class="paper-tags"><a href="composites-all.html">composites</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Irfan Khan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07571">2411.07571</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05891.html">Impacts of poroelastic spheres</a></div></td>
-<td>Gorin Benjamin et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05891">2411.05891</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02619.html">Tracking Tumors under Deformation from Partial Point Clouds using Occupancy Networks</a></div></td>
-<td>Pit Henrich et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02619">2411.02619</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00693.html">Pattern Formation in Crumpled Hydrogel upon Rapid Dehydration with Acetone</a></div></td>
-<td>George T. Fortune et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00693">2411.00693</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00740.html">Dye Attenuation Without Dye: Quantifying Concentration Fields with Short-wave Infrared Imaging</a></div></td>
-<td>George T. Fortune et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00740">2411.00740</a></td>
 </tr>
 </tbody></table>

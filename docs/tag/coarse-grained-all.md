@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>coarse-grained — all</h1>
-  <span class="paper-count">346 papers</span>
+  <span class="paper-count">338 papers</span>
   <nav class="window-nav"><a href="coarse-grained-7d.html">7d</a> <a href="coarse-grained-30d.html">30d</a> <a href="coarse-grained-90d.html">90d</a> <a href="coarse-grained-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2042,53 +2042,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.06577.html">Effect of simple shear on knotted polymer coils and globules</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Andrey Milchev et al.</td>
 <td><a href="http://arxiv.org/abs/2412.06577">2412.06577</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16212.html">Mesoscale simulation model for odd fluids</a></div><div class="paper-tags"><a href="thermal-conductivity-all.html">thermal-conductivity</a></div></td>
-<td>Yuxing Jiao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16212">2411.16212</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13752.html">Coarse-Grained Simulation Model for Crystalline Polymer Solids by using Breakable Bonds</a></div><div class="paper-tags"><a href="crystallinity-all.html">crystallinity</a> · <a href="mechanical-properties-all.html">mechanical-properties</a></div></td>
-<td>Takashi Uneyama</td>
-<td><a href="http://arxiv.org/abs/2411.13752">2411.13752</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12596.html">Dynamics of micro and nanoscale systems in the weak-memory regime: A mathematical framework beyond the Markov approximation</a></div></td>
-<td>Kay Brandner</td>
-<td><a href="http://arxiv.org/abs/2411.12596">2411.12596</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11991.html">Spectral Coarse-Graining and Rescaling for Preserving Structural and Dynamical Properties in Graphs</a></div></td>
-<td>M. Schmidt et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11991">2411.11991</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.07127.html">Universal non-thermal power-law distribution functions from the self-consistent evolution of collisionless electrostatic plasmas</a></div></td>
-<td>Uddipan Banik et al.</td>
-<td><a href="http://arxiv.org/abs/2408.07127">2408.07127</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06818.html">Mechanism of the Nonequilibrium Phase Transition in Self-Propelled Particles with Alignment</a></div></td>
-<td>Ruizhe Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06818">2411.06818</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.08821.html">Drying of Soft Colloidal Films</a></div><div class="paper-tags"><a href="additive-manufacturing-all.html">additive-manufacturing</a> · <a href="membranes-all.html">membranes</a> · <a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
-<td>Keumkyung Kuk et al.</td>
-<td><a href="http://arxiv.org/abs/2407.08821">2407.08821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00378.html">Two-dimensional ASEP model to study density profiles in CVD growth</a></div></td>
-<td>Gagan Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00378">2411.00378</a></td>
 </tr>
 </tbody></table>

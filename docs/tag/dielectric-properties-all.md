@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dielectric-properties — all</h1>
-  <span class="paper-count">25 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><a href="dielectric-properties-7d.html">7d</a> <a href="dielectric-properties-30d.html">30d</a> <a href="dielectric-properties-90d.html">90d</a> <a href="dielectric-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -158,11 +158,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.04911.html">Dynamics of Aggregation Processes and Electrophysical Properties of Transformer Oil-Based Magnetic Fluids</a></div><div class="paper-tags"><a href="polymer-morphology-all.html">polymer-morphology</a></div></td>
 <td>Alexander D. Kurilov et al.</td>
 <td><a href="http://arxiv.org/abs/2412.04911">2412.04911</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06226.html">Terahertz-permittivity of Carbon Nitrides: Revealing humidity-enhanced dielectric properties on the picosecond timescales relevant for charge carrier photogeneration</a></div><div class="paper-tags"><a href="spectroscopy-all.html">spectroscopy</a></div></td>
-<td>Reehab Jahangir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06226">2411.06226</a></td>
 </tr>
 </tbody></table>
