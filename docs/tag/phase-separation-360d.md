@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-separation — 360d</h1>
-  <span class="paper-count">285 papers</span>
+  <span class="paper-count">284 papers</span>
   <nav class="window-nav"><a href="phase-separation-7d.html">7d</a> <a href="phase-separation-30d.html">30d</a> <a href="phase-separation-90d.html">90d</a> <strong>360d</strong> <a href="phase-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1718,11 +1718,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04172.html">Stochastic Path Compression for Spectral Tensor Networks on Cyclic Graphs</a></div><div class="paper-tags"><a href="benchmarking-360d.html">benchmarking</a></div></td>
 <td>Ryan T. Grimm et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04172">2601.04172</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.12621.html">Collective bacterial motion drives interfacial waves and shape dynamics in phase-separated droplets</a></div><div class="paper-tags"><a href="polymer-morphology-360d.html">polymer-morphology</a></div></td>
-<td>Kan Chang et al.</td>
-<td><a href="http://arxiv.org/abs/2511.12621">2511.12621</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>composites — 360d</h1>
-  <span class="paper-count">167 papers</span>
+  <span class="paper-count">166 papers</span>
   <nav class="window-nav"><a href="composites-7d.html">7d</a> <a href="composites-30d.html">30d</a> <a href="composites-90d.html">90d</a> <strong>360d</strong> <a href="composites-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1010,11 +1010,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04021.html">Probing optical and acoustic phonons in heated nano-Si/epoxy composites</a></div><div class="paper-tags"><a href="glass-transition-360d.html">glass-transition</a> · <a href="mechanical-properties-360d.html">mechanical-properties</a> · <a href="nanocomposites-360d.html">nanocomposites</a> · <a href="spectroscopy-360d.html">spectroscopy</a> · <a href="thermal-conductivity-360d.html">thermal-conductivity</a></div></td>
 <td>Bayan Kurbanova et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04021">2601.04021</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.16740.html">EFT meets CFT: Multiloop renormalization of higher-dimensional operators in general $φ^4$ theories</a></div></td>
-<td>Johan Henriksson et al.</td>
-<td><a href="http://arxiv.org/abs/2511.16740">2511.16740</a></td>
 </tr>
 </tbody></table>

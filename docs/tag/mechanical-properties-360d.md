@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mechanical-properties — 360d</h1>
-  <span class="paper-count">508 papers</span>
+  <span class="paper-count">506 papers</span>
   <nav class="window-nav"><a href="mechanical-properties-7d.html">7d</a> <a href="mechanical-properties-30d.html">30d</a> <a href="mechanical-properties-90d.html">90d</a> <strong>360d</strong> <a href="mechanical-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3050,17 +3050,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04113.html">Microbubble surface instabilities in a strain stiffening viscoelastic material</a></div><div class="paper-tags"><a href="hydrogels-360d.html">hydrogels</a></div></td>
 <td>Sawyer Remillard et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04113">2601.04113</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01752.html">Energy decay of a viscoelastic wave equation with variable exponent logarithmic nonlinearity and weak damping</a></div></td>
-<td>Qingqing Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01752">2601.01752</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02142.html">Spectral Analysis of Weighted Weyl Fractional Operators: Aging, Infinite Memory, and the Amnesia Effect</a></div></td>
-<td>Gustavo Dorrego</td>
-<td><a href="http://arxiv.org/abs/2601.02142">2601.02142</a></td>
 </tr>
 </tbody></table>

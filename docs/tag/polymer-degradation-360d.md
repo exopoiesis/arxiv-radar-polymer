@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-degradation — 360d</h1>
-  <span class="paper-count">43 papers</span>
+  <span class="paper-count">40 papers</span>
   <nav class="window-nav"><a href="polymer-degradation-7d.html">7d</a> <a href="polymer-degradation-30d.html">30d</a> <a href="polymer-degradation-90d.html">90d</a> <strong>360d</strong> <a href="polymer-degradation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -254,23 +254,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02869.html">Interplay of Structure and Dynamics in Solid Polymer Electrolytes: a Molecular Dynamics Study of LiPF6/polypropylene carbonate</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="polymer-electrolytes-360d.html">polymer-electrolytes</a></div></td>
 <td>Amaury Coste et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02869">2601.02869</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17122.html">Secondary Species formed from ionic liquid electrospray ion plume impacts with propellant thin films</a></div></td>
-<td>Giuliana Caramella Hofheins et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17122">2512.17122</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02146.html">Investigating the impact of copper-PEDOT:PSS matrix towards non-enzymatic electrochemical creatinine detection</a></div><div class="paper-tags"><a href="pedot-pss-360d.html">pedot-pss</a></div></td>
-<td>Chirantan Das et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02146">2601.02146</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02519.html">Polymer-Iron Oxide Hybrid Films for Controlling Electrokinetic Properties</a></div><div class="paper-tags"><a href="membranes-360d.html">membranes</a> · <a href="spectroscopy-360d.html">spectroscopy</a></div></td>
-<td>Austin Dick et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02519">2601.02519</a></td>
 </tr>
 </tbody></table>

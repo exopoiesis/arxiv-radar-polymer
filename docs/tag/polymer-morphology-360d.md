@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-morphology — 360d</h1>
-  <span class="paper-count">210 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="polymer-morphology-7d.html">7d</a> <a href="polymer-morphology-30d.html">30d</a> <a href="polymer-morphology-90d.html">90d</a> <strong>360d</strong> <a href="polymer-morphology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1262,17 +1262,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05179.html">Local Multimodal Dynamics in Mixed Ionic-Electronic Conductors and Their Fingerprints in Organic Electrochemical Transistor Operation</a></div><div class="paper-tags"><a href="oect-360d.html">oect</a></div></td>
 <td>Shubham Tanwar et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05179">2601.05179</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.12621.html">Collective bacterial motion drives interfacial waves and shape dynamics in phase-separated droplets</a></div><div class="paper-tags"><a href="phase-separation-360d.html">phase-separation</a></div></td>
-<td>Kan Chang et al.</td>
-<td><a href="http://arxiv.org/abs/2511.12621">2511.12621</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02327.html">Multi-Fidelity Predictive Model for Shock Response of Energetic Materials Using Conditional U-Net</a></div></td>
-<td>Brian H. Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02327">2601.02327</a></td>
 </tr>
 </tbody></table>

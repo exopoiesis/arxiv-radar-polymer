@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>monte-carlo — 90d</h1>
-  <span class="paper-count">33 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <strong>90d</strong> <a href="monte-carlo-360d.html">360d</a> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -206,11 +206,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.06498.html">Self-assembly Monte Carlo reveals localized entanglement in giant polymer melts</a></div></td>
 <td>Enrico Fornasa et al.</td>
 <td><a href="http://arxiv.org/abs/2610.06498">2610.06498</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03893.html">Efficient Quantum Monte Carlo through Cluster Expansions</a></div></td>
-<td>Jorge Sánchez-Segovia et al.</td>
-<td><a href="http://arxiv.org/abs/2610.03893">2610.03893</a></td>
 </tr>
 </tbody></table>
