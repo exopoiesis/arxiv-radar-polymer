@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>polymer-electrolytes — 360d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="polymer-electrolytes-7d.html">7d</a> <a href="polymer-electrolytes-30d.html">30d</a> <a href="polymer-electrolytes-90d.html">90d</a> <strong>360d</strong> <a href="polymer-electrolytes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,11 +86,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.17595.html">Discovery of Polymer Electrolytes with Bayesian Optimization and High-Throughput Molecular Dynamics simulations</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="benchmarking-360d.html">benchmarking</a> · <a href="high-throughput-screening-360d.html">high-throughput-screening</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Antonia S. Kuhn et al.</td>
 <td><a href="http://arxiv.org/abs/2602.17595">2602.17595</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02869.html">Interplay of Structure and Dynamics in Solid Polymer Electrolytes: a Molecular Dynamics Study of LiPF6/polypropylene carbonate</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="polymer-degradation-360d.html">polymer-degradation</a></div></td>
-<td>Amaury Coste et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02869">2601.02869</a></td>
 </tr>
 </tbody></table>

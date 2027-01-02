@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">118 papers</span>
+  <span class="paper-count">117 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -716,11 +716,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05917.html">First-principles study of hydrogen diffusion in polycrystalline Nickel</a></div><div class="paper-tags"><a href="multiscale-modeling-360d.html">multiscale-modeling</a></div></td>
 <td>Bhanuj Jain et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05917">2601.05917</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02654.html">Thermalized buckling of extensible, semiflexible polymers</a></div></td>
-<td>Richard Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02654">2601.02654</a></td>
 </tr>
 </tbody></table>

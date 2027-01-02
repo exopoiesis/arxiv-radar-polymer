@@ -4,7 +4,7 @@
   total: 932
   group: properties
 - name: coarse-grained
-  count: 28
+  count: 27
   total: 338
   group: simulation
 - name: phase-separation
@@ -12,7 +12,7 @@
   total: 577
   group: morphology
 - name: benchmarking
-  count: 23
+  count: 22
   total: 261
   group: informatics
 - name: composites
@@ -20,17 +20,17 @@
   total: 293
   group: processing
 - name: additive-manufacturing
-  count: 17
+  count: 16
   total: 371
   group: processing
-- name: polymer-morphology
-  count: 15
-  total: 378
-  group: morphology
 - name: molecular-dynamics
   count: 14
   total: 275
   group: simulation
+- name: polymer-morphology
+  count: 14
+  total: 378
+  group: morphology
 - name: monte-carlo
   count: 12
   total: 208
